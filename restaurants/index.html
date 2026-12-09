@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مكتبة مواقع المطاعم — iComputer Urban Tech DZ</title>
+<meta name="description" content="40 موقعاً جاهزاً لمطاعم الجزائر العاصمة — قابلة للتخصيص والنشر، من إنجاز iComputer Urban Tech DZ.">
+<meta name="theme-color" content="#3a241c">
+<style>
+/* ============================================================
+   iComputer Urban Tech DZ — Restaurant sites index
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Tahoma, Arial, sans-serif;
+  color: #241b17;
+  background: #fbf7f1;
+  line-height: 1.7;
+  -webkit-text-size-adjust: 100%;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .4;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; }
+svg { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid #b07a3c; outline-offset: 3px; }
+::selection { background: #b07a3c; color: #fff; }
+
+.wrap { width: min(1220px, 90%); margin-inline: auto; position: relative; z-index: 1; }
+
+/* Header */
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(251, 247, 241, .86);
+  backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 1px solid rgba(36, 27, 23, .1);
+}
+.top-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 14px 0;
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand-mark {
+  width: 44px; height: 44px; flex: none;
+  display: grid; place-items: center;
+  border-radius: 13px;
+  background: #3a241c;
+  color: #fbf7f1;
+  font-family: Cambria, Georgia, serif;
+  font-weight: 700;
+  font-size: .95rem;
+  letter-spacing: .02em;
+}
+.brand-name { display: block; font-weight: 800; font-size: .98rem; line-height: 1.2; }
+.brand-sub { display: block; font-size: .68rem; color: #8a776b; letter-spacing: .12em; text-transform: uppercase; }
+[dir="rtl"] .brand-sub { letter-spacing: .02em; }
+.top-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid rgba(36,27,23,.14);
+  background: #fff;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: .8rem;
+  font-weight: 700;
+}
+.top-badge b { color: #b07a3c; }
+
+/* Hero */
+.hero { padding: 74px 0 46px; position: relative; }
+.hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 40px; align-items: end; }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: .72rem; font-weight: 800; letter-spacing: .22em;
+  text-transform: uppercase; color: #8a5a28; margin-bottom: 16px;
+}
+[dir="rtl"] .eyebrow { letter-spacing: .04em; }
+.eyebrow::before { content: ""; width: 28px; height: 1px; background: #b07a3c; }
+h1 {
+  font-family: Cambria, Georgia, "Times New Roman", serif;
+  font-size: clamp(2.3rem, 5vw, 4.1rem);
+  line-height: 1.05;
+  letter-spacing: -.02em;
+  margin: 0 0 18px;
+  font-weight: 600;
+}
+h1 em { font-style: italic; color: #8a5a28; }
+.hero p { color: #6d5b50; font-size: 1.05rem; max-width: 56ch; margin: 0 0 24px; }
+.hero-stats { display: flex; flex-wrap: wrap; gap: 10px; }
+.stat-pill {
+  border: 1px solid rgba(36,27,23,.12);
+  background: #fff;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: .8rem;
+  color: #6d5b50;
+}
+.stat-pill b { color: #241b17; font-size: .95rem; margin-inline-end: 4px; }
+
+.hero-card {
+  background: #3a241c;
+  color: #f7ede3;
+  border-radius: 22px;
+  padding: 26px;
+  box-shadow: 0 30px 60px -40px rgba(36,27,23,.8);
+  position: relative;
+  overflow: hidden;
+}
+.hero-card::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: -30px;
+  bottom: -50px;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.16);
+}
+.hero-card small { display: block; font-size: .68rem; letter-spacing: .18em; text-transform: uppercase; color: #d9b48a; margin-bottom: 10px; }
+[dir="rtl"] .hero-card small { letter-spacing: .02em; }
+.hero-card strong { display: block; font-family: Cambria, Georgia, serif; font-size: 1.5rem; line-height: 1.25; font-weight: 600; }
+.hero-card p { color: rgba(247,237,227,.68); font-size: .84rem; margin: 10px 0 0; }
+.hero-card .chip {
+  display: inline-flex; margin-top: 16px;
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: .7rem;
+  color: #f0dcc8;
+}
+
+/* Toolbar */
+.toolbar { padding: 26px 0 8px; }
+.toolbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid rgba(36,27,23,.1);
+  border-radius: 18px;
+  box-shadow: 0 18px 40px -34px rgba(36,27,23,.6);
+}
+.search {
+  position: relative;
+  flex: 1 1 280px;
+  min-width: 220px;
+}
+.search svg { position: absolute; inset-inline-start: 14px; top: 50%; transform: translateY(-50%); width: 17px; height: 17px; color: #8a776b; }
+.search input {
+  width: 100%;
+  border: 1px solid rgba(36,27,23,.14);
+  background: #fbf7f1;
+  border-radius: 12px;
+  padding: 12px 14px;
+  padding-inline-start: 42px;
+  font: inherit;
+  font-size: .9rem;
+  color: #241b17;
+}
+.search input::placeholder { color: #9c8b80; }
+.search input:focus { outline: none; border-color: #b07a3c; background: #fff; box-shadow: 0 0 0 3px rgba(176,122,60,.14); }
+.filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.filter {
+  border: 1px solid rgba(36,27,23,.14);
+  background: transparent;
+  border-radius: 999px;
+  padding: 9px 16px;
+  font-size: .8rem;
+  font-weight: 700;
+  color: #6d5b50;
+  cursor: pointer;
+  transition: all .2s;
+}
+.filter:hover { border-color: #b07a3c; color: #8a5a28; }
+.filter.active { background: #3a241c; border-color: #3a241c; color: #fbf7f1; }
+.filter b { opacity: .7; font-weight: 600; }
+
+.result-line {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 18px 2px 12px;
+  font-size: .82rem; color: #8a776b;
+}
+.result-line b { color: #241b17; }
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(285px, 1fr));
+  gap: 20px;
+  padding-bottom: 30px;
+}
+.card {
+  background: #fff;
+  border: 1px solid rgba(36,27,23,.1);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform .25s, box-shadow .25s, border-color .25s;
+}
+.card:hover { transform: translateY(-5px); border-color: rgba(176,122,60,.4); box-shadow: 0 26px 50px -32px rgba(36,27,23,.55); }
+.card-cover {
+  position: relative;
+  padding: 20px;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fff;
+  isolation: isolate;
+  overflow: hidden;
+}
+.card-cover::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(255,255,255,.28), transparent 46%),
+    linear-gradient(145deg, var(--brand), var(--deep));
+}
+.card-cover::after {
+  content: "";
+  position: absolute;
+  inset-inline-end: -34px;
+  top: -44px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.18);
+}
+.card-cover .cup {
+  position: absolute;
+  inset-inline-end: 18px;
+  bottom: 10px;
+  width: 74px;
+  opacity: .22;
+  z-index: -1;
+}
+.card-cover .cup svg { width: 100%; height: auto; }
+.cover-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.mono {
+  width: 46px; height: 46px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  background: rgba(255,255,255,.16);
+  border: 1px solid rgba(255,255,255,.26);
+  font-family: Cambria, Georgia, serif;
+  font-weight: 700;
+  font-size: 1rem;
+  backdrop-filter: blur(4px);
+}
+.cover-badge {
+  font-size: .64rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: rgba(0,0,0,.12);
+}
+[dir="rtl"] .cover-badge { letter-spacing: .02em; }
+.cover-name {
+  font-family: Cambria, Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  line-height: 1.15;
+  font-weight: 600;
+  margin: 22px 0 0;
+  text-shadow: 0 2px 18px rgba(0,0,0,.18);
+}
+.card-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.addr { display: flex; gap: 8px; align-items: flex-start; color: #6d5b50; font-size: .82rem; min-height: 38px; }
+.addr svg { width: 15px; height: 15px; flex: none; margin-top: 4px; color: #b07a3c; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; }
+.pill {
+  font-size: .68rem;
+  font-weight: 700;
+  color: #6d5b50;
+  background: #f7f1e8;
+  border-radius: 999px;
+  padding: 4px 9px;
+}
+.pill.gold { background: #f4e6cf; color: #8a5a28; }
+.card-foot {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(36,27,23,.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.card-foot span { font-size: .7rem; color: #9c8b80; }
+.go {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: .8rem; font-weight: 800; color: #8a5a28;
+}
+.go svg { width: 15px; height: 15px; transition: transform .2s; }
+.card:hover .go svg { transform: translateX(3px); }
+[dir="rtl"] .card:hover .go svg { transform: translateX(-3px) scaleX(-1); }
+[dir="rtl"] .go svg { transform: scaleX(-1); }
+
+.empty {
+  display: none;
+  text-align: center;
+  padding: 60px 20px;
+  color: #8a776b;
+  border: 1px dashed rgba(36,27,23,.18);
+  border-radius: 18px;
+  background: rgba(255,255,255,.5);
+}
+.empty.show { display: block; }
+
+/* Guide */
+.guide { padding: 60px 0 80px; }
+.guide-head { max-width: 620px; margin-bottom: 30px; }
+.guide h2 {
+  font-family: Cambria, Georgia, serif;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+.guide p { color: #6d5b50; margin: 0; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.step {
+  background: #fff;
+  border: 1px solid rgba(36,27,23,.1);
+  border-radius: 18px;
+  padding: 22px;
+}
+.step-num {
+  display: grid; place-items: center;
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: #f4e6cf;
+  color: #8a5a28;
+  font-weight: 800;
+  font-size: .82rem;
+  margin-bottom: 14px;
+}
+.step h3 { margin: 0 0 6px; font-size: .98rem; }
+.step p { font-size: .84rem; color: #6d5b50; margin: 0; }
+
+/* Footer */
+.footer {
+  border-top: 1px solid rgba(36,27,23,.1);
+  padding: 30px 0;
+  color: #8a776b;
+  font-size: .78rem;
+}
+.footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.footer a { color: #8a5a28; }
+
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-card { max-width: 420px; }
+  .steps { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .hero { padding-top: 52px; }
+  .top-badge { display: none; }
+  .toolbar-inner { padding: 12px; }
+  .grid { grid-template-columns: 1fr; }
+  .result-line { padding-top: 14px; }
+}
+
+</style>
+<!-- PROMO-BAR:CSS -->
+<link rel="stylesheet" href="assets/promo-bar.css">
+<!-- /PROMO-BAR:CSS -->
+</head>
+<body class="has-promo-bar" data-promo-generic>
+<!-- PROMO-BAR START -->
+<div class="promo-bar" id="promoBar" role="region" aria-label="Démonstration — موقع تجريبي" dir="ltr">
+  <div class="promo-bar__inner">
+    <span class="promo-bar__badge" aria-hidden="true"><b>DEMO</b><span>موقع تجريبي</span></span>
+    <div class="promo-bar__viewport">
+      <div class="promo-bar__track">
+        <span class="promo-bar__group">
+          <span class="promo-bar__msg">
+            <span class="promo-bar__fr" dir="ltr">Démo — envie d'un site professionnel pour <b data-promo-name-fr>votre restaurant</b> ? Contactez-moi sur WhatsApp.</span>
+            <span class="promo-bar__sep" aria-hidden="true">•</span>
+            <span class="promo-bar__ar" dir="rtl">موقع تجريبي — تريد موقعاً احترافياً لـ<b data-promo-name-ar>مطعمك</b>؟ تواصل معي عبر واتساب.</span>
+          </span>
+        </span>
+        <span class="promo-bar__group" aria-hidden="true">
+          <span class="promo-bar__msg">
+            <span class="promo-bar__fr" dir="ltr">Démo — envie d'un site professionnel pour <b data-promo-name-fr>votre restaurant</b> ? Contactez-moi sur WhatsApp.</span>
+            <span class="promo-bar__sep" aria-hidden="true">•</span>
+            <span class="promo-bar__ar" dir="rtl">موقع تجريبي — تريد موقعاً احترافياً لـ<b data-promo-name-ar>مطعمك</b>؟ تواصل معي عبر واتساب.</span>
+          </span>
+        </span>
+      </div>
+    </div>
+    <a class="promo-bar__cta" id="promoBarCta" href="https://wa.me/rai.med.elamine" target="_blank" rel="noopener" aria-label="WhatsApp — demander un site professionnel">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.2 0-.3.1-.4l.4-.5c.1-.2.1-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.2 5.2 0 0 0 1.1 2.8 11.7 11.7 0 0 0 4.5 4 5.3 5.3 0 0 0 3.2.7 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.2-.3-.2-.5-.3Z"/></svg>
+      <span class="promo-bar__cta-label">WhatsApp</span>
+    </a>
+  </div>
+</div>
+<!-- PROMO-BAR END -->
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">iC</span>
+      <span>
+        <span class="brand-name">iComputer Site Maker</span>
+        <span class="brand-sub">Restaurant vitrines · Alger</span>
+      </span>
+    </a>
+    <span class="top-badge">🍽️ <b>40</b> موقعاً جاهزاً</span>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">مكتبة المواقع</span>
+        <h1>40 موقعاً جاهزاً <em>لمطاعم الجزائر</em></h1>
+        <p>نسخة كاملة لكل مطعم من ملف Google: هوية بصرية، قائمة حسب نوع المطبخ، أوقات العمل، التقييم وآراء الزبائن وزر الاتجاهات إلى Google Maps. كل موقع مستقل، يعمل دون إنترنت وجاهز للنشر.</p>
+        <div class="hero-stats">
+          <span class="stat-pill"><b>40</b> مطعم</span>
+          <span class="stat-pill"><b>6</b> أنواع مطبخ</span>
+          <span class="stat-pill"><b>6</b> هويات بصرية</span>
+          <span class="stat-pill"><b>FR / AR</b> لغتان</span>
+          <a class="stat-pill" href="restaurants-sites.zip" download>⬇ تحميل الحزمة الكاملة</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <small>جاهز للتسليم</small>
+        <strong>موقع مستقل لكل زبون</strong>
+        <p>صفحة واحدة مكتملة: Hero، قائمة، آراء Google، معرض، خريطة، أوقات العمل وSEO. بدون قاعدة بيانات أو استضافة خاصة.</p>
+        <span class="chip">100% HTML / CSS / JS</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="toolbar">
+    <div class="wrap toolbar-inner">
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="searchInput" type="search" placeholder="ابحث باسم المطعم أو الشارع…" autocomplete="off" aria-label="بحث">
+      </label>
+      <div class="filters" role="group" aria-label="تصفية">
+        <button class="filter active" data-filter="all" aria-pressed="true">الكل <b>40</b></button>
+        <button class="filter" data-filter="algerian" aria-pressed="false">تقليدي جزائري <b>24</b></button>
+        <button class="filter" data-filter="sea" aria-pressed="false">مأكولات بحرية <b>4</b></button>
+        <button class="filter" data-filter="generic" aria-pressed="false">مطاعم متنوعة <b>8</b></button>
+        <button class="filter" data-filter="fast" aria-pressed="false">سريع وبيتزا <b>2</b></button>
+        <button class="filter" data-filter="tunisian" aria-pressed="false">تونسي <b>1</b></button>
+        <button class="filter" data-filter="french" aria-pressed="false">فرنسي <b>1</b></button>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="result-line">
+      <span><b id="resultCount">40</b> موقعاً معروضاً</span>
+      <span>انقر على البطاقة لفتح الموقع</span>
+    </div>
+    <div class="grid" id="grid">
+      <article class="card" data-cat="algerian" data-name="Restaurant 2 ème Restaurant 2 ème Restaurant 2 ème" data-address="Q3P5+CRQ, 24 Rue Abderrahmane Arbadji">
+  <a class="card-cover" href="restaurant-2eme/index.html" target="_blank" rel="noopener" style="--brand:#4A2C2A;--deep:#1C100D;--accent:#C8963E;" aria-label="Restaurant 2 ème">
+    <span class="cover-top">
+      <span class="mono">R2</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Restaurant 2 ème</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3P5+CRQ, 24 Rue Abderrahmane Arbadji</span></span>
+    <div class="meta"><span class="pill gold">★ 4,7</span><span class="pill">30 مراجعة</span><span class="pill" dir="ltr">1 000–2 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-2eme/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Dar el soltane Dar el soltane Dar el soltane" data-address="Q3P6+287">
+  <a class="card-cover" href="dar-el-soltane/index.html" target="_blank" rel="noopener" style="--brand:#14532D;--deep:#0D1F14;--accent:#C9A227;" aria-label="Dar el soltane">
+    <span class="cover-top">
+      <span class="mono">DE</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Dar el soltane</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3P6+287</span></span>
+    <div class="meta"><span class="pill gold">★ 4,1</span><span class="pill">249 مراجعة</span><span class="pill" dir="ltr">3 000–4 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="dar-el-soltane/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="sea" data-name="Restaurant Rendez-Vous du Port Restaurant Rendez-Vous du Port Restaurant Rendez-Vous du Port" data-address="Voute 71 port d">
+  <a class="card-cover" href="restaurant-rendez-vous-du-port/index.html" target="_blank" rel="noopener" style="--brand:#9A3412;--deep:#2A130A;--accent:#E0A458;" aria-label="Restaurant Rendez-Vous du Port">
+    <span class="cover-top">
+      <span class="mono">RR</span>
+      <span class="cover-badge">مأكولات بحرية</span>
+    </span>
+    <span class="cover-name">Restaurant Rendez-Vous du Port</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Voute 71 port d</span></span>
+    <div class="meta"><span class="pill gold">★ 4,2</span><span class="pill">44 مراجعة</span><span class="pill" dir="ltr">4 000–5 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-rendez-vous-du-port/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Restaurant la Sopa Restaurant la Sopa Restaurant la Sopa" data-address="Q3H5+RQM, Rue Abane Ramdane">
+  <a class="card-cover" href="restaurant-la-sopa/index.html" target="_blank" rel="noopener" style="--brand:#1E293B;--deep:#101722;--accent:#D4A373;" aria-label="Restaurant la Sopa">
+    <span class="cover-top">
+      <span class="mono">RL</span>
+      <span class="cover-badge">أطباق عائلية</span>
+    </span>
+    <span class="cover-name">Restaurant la Sopa</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3H5+RQM, Rue Abane Ramdane</span></span>
+    <div class="meta"><span class="pill gold">★ 4,5</span><span class="pill">37 مراجعة</span><span class="pill" dir="ltr">1–1 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-la-sopa/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Restaurant DARNA Restaurant DARNA Restaurant DARNA" data-address="15 Rue Abderrahmane Arbadji">
+  <a class="card-cover" href="restaurant-darna/index.html" target="_blank" rel="noopener" style="--brand:#3F4A2E;--deep:#1E2216;--accent:#D9A441;" aria-label="Restaurant DARNA">
+    <span class="cover-top">
+      <span class="mono">RD</span>
+      <span class="cover-badge">أطباق عائلية</span>
+    </span>
+    <span class="cover-name">Restaurant DARNA</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">15 Rue Abderrahmane Arbadji</span></span>
+    <div class="meta"><span class="pill gold">★ 4,6</span><span class="pill">23 مراجعة</span><span class="pill" dir="ltr">1–1 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-darna/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Dar Yemma Casbah Dar Yemma Casbah Dar Yemma Casbah" data-address="6 Rue Larbi Triki">
+  <a class="card-cover" href="dar-yemma-casbah/index.html" target="_blank" rel="noopener" style="--brand:#6B1D2F;--deep:#210B11;--accent:#D9A05B;" aria-label="Dar Yemma Casbah">
+    <span class="cover-top">
+      <span class="mono">DY</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Dar Yemma Casbah</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">6 Rue Larbi Triki</span></span>
+    <div class="meta"><span class="pill gold">★ 4,5</span><span class="pill">370 مراجعة</span><span class="pill" dir="ltr">1 000–2 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="dar-yemma-casbah/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Dar El Mahroussa Dar El Mahroussa Dar El Mahroussa" data-address="Q3P6+H26, 04 Rue Said AYADI">
+  <a class="card-cover" href="dar-el-mahroussa/index.html" target="_blank" rel="noopener" style="--brand:#4A2C2A;--deep:#1C100D;--accent:#C8963E;" aria-label="Dar El Mahroussa">
+    <span class="cover-top">
+      <span class="mono">DE</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Dar El Mahroussa</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3P6+H26, 04 Rue Said AYADI</span></span>
+    <div class="meta"><span class="pill gold">★ 4,7</span><span class="pill">67 مراجعة</span><span class="pill" dir="ltr">3 000–4 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="dar-el-mahroussa/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Dar el Chdjour Dar el Chdjour Dar el Chdjour" data-address="Q3P5+24J">
+  <a class="card-cover" href="dar-el-chdjour/index.html" target="_blank" rel="noopener" style="--brand:#14532D;--deep:#0D1F14;--accent:#C9A227;" aria-label="Dar el Chdjour">
+    <span class="cover-top">
+      <span class="mono">DE</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Dar el Chdjour</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3P5+24J</span></span>
+    <div class="meta"><span class="pill gold">★ 4,2</span><span class="pill">58 مراجعة</span><span class="pill" dir="ltr">4 000–5 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="dar-el-chdjour/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="tunisian" data-name="Restaurant tunisien Le Marhaba Restaurant tunisien Le Marhaba Restaurant tunisien Le Marhaba" data-address="Q3H5+58F, Pl. Emir Abdelkader">
+  <a class="card-cover" href="restaurant-tunisien-le-marhaba/index.html" target="_blank" rel="noopener" style="--brand:#9A3412;--deep:#2A130A;--accent:#E0A458;" aria-label="Restaurant tunisien Le Marhaba">
+    <span class="cover-top">
+      <span class="mono">RT</span>
+      <span class="cover-badge">مطبخ تونسي</span>
+    </span>
+    <span class="cover-name">Restaurant tunisien Le Marhaba</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3H5+58F, Pl. Emir Abdelkader</span></span>
+    <div class="meta"><span class="pill gold">★ 4,7</span><span class="pill">52 مراجعة</span><span class="pill" dir="ltr">1 000–3 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-tunisien-le-marhaba/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Ka3det zman Ka3det zman Ka3det zman" data-address="La kasbah alger">
+  <a class="card-cover" href="ka3det-zman/index.html" target="_blank" rel="noopener" style="--brand:#1E293B;--deep:#101722;--accent:#D4A373;" aria-label="Ka3det zman">
+    <span class="cover-top">
+      <span class="mono">KZ</span>
+      <span class="cover-badge">أطباق عائلية</span>
+    </span>
+    <span class="cover-name">Ka3det zman</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">La kasbah alger</span></span>
+    <div class="meta"><span class="pill gold">★ 5,0</span><span class="pill">2 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="ka3det-zman/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="generic" data-name="Restaurant le musée Restaurant le musée Restaurant le musée" data-address="Q3G5+MJH, Rue Tanger">
+  <a class="card-cover" href="restaurant-le-musee/index.html" target="_blank" rel="noopener" style="--brand:#3F4A2E;--deep:#1E2216;--accent:#D9A441;" aria-label="Restaurant le musée">
+    <span class="cover-top">
+      <span class="mono">RL</span>
+      <span class="cover-badge">مطعم</span>
+    </span>
+    <span class="cover-name">Restaurant le musée</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3G5+MJH, Rue Tanger</span></span>
+    <div class="meta"><span class="pill gold">★ 4,2</span><span class="pill">68 مراجعة</span><span class="pill" dir="ltr">2 000–3 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-le-musee/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="مطعم باب القصبة للأكلات التقليدية Restaurant Bab El Kasbah مطعم باب القصبة للأكلات التقليدية" data-address="Q3P6+JMG, Rue Bab El Oued">
+  <a class="card-cover" href="restaurant-bab-el-kasbah/index.html" target="_blank" rel="noopener" style="--brand:#6B1D2F;--deep:#210B11;--accent:#D9A05B;" aria-label="Restaurant Bab El Kasbah">
+    <span class="cover-top">
+      <span class="mono">RB</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">مطعم باب القصبة للأكلات التقليدية</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3P6+JMG, Rue Bab El Oued</span></span>
+    <div class="meta"><span class="pill gold">★ 4,7</span><span class="pill">30 مراجعة</span><span class="pill" dir="ltr">1–1 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-bab-el-kasbah/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="sea" data-name="Le Bon Sens, chez Azougli Le Bon Sens, chez Azougli Le Bon Sens, chez Azougli" data-address="19 Rue Ahmed Chaib">
+  <a class="card-cover" href="le-bon-sens-chez-azougli/index.html" target="_blank" rel="noopener" style="--brand:#4A2C2A;--deep:#1C100D;--accent:#C8963E;" aria-label="Le Bon Sens, chez Azougli">
+    <span class="cover-top">
+      <span class="mono">LB</span>
+      <span class="cover-badge">مطعم سمك</span>
+    </span>
+    <span class="cover-name">Le Bon Sens, chez Azougli</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">19 Rue Ahmed Chaib</span></span>
+    <div class="meta"><span class="pill gold">★ 4,7</span><span class="pill">40 مراجعة</span><span class="pill" dir="ltr">1 000–2 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="le-bon-sens-chez-azougli/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Sapori Sapori Sapori" data-address="20 Rpe Chasse Loup Laudat">
+  <a class="card-cover" href="sapori/index.html" target="_blank" rel="noopener" style="--brand:#14532D;--deep:#0D1F14;--accent:#C9A227;" aria-label="Sapori">
+    <span class="cover-top">
+      <span class="mono">S</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Sapori</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">20 Rpe Chasse Loup Laudat</span></span>
+    <div class="meta"><span class="pill gold">★ 4,2</span><span class="pill">511 مراجعة</span><span class="pill" dir="ltr">2 000–3 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="sapori/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Restaurant DARBA casbah Restaurant DARBA casbah Restaurant DARBA casbah" data-address="15 Rue Abderrahmane Arbadji">
+  <a class="card-cover" href="restaurant-darba-casbah/index.html" target="_blank" rel="noopener" style="--brand:#9A3412;--deep:#2A130A;--accent:#E0A458;" aria-label="Restaurant DARBA casbah">
+    <span class="cover-top">
+      <span class="mono">RD</span>
+      <span class="cover-badge">أطباق عائلية</span>
+    </span>
+    <span class="cover-name">Restaurant DARBA casbah</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">15 Rue Abderrahmane Arbadji</span></span>
+    <div class="meta"></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-darba-casbah/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Le Repère Le Repère Le Repère" data-address="Alger Centre, Alger">
+  <a class="card-cover" href="le-repere/index.html" target="_blank" rel="noopener" style="--brand:#1E293B;--deep:#101722;--accent:#D4A373;" aria-label="Le Repère">
+    <span class="cover-top">
+      <span class="mono">LR</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Le Repère</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Alger Centre, Alger</span></span>
+    <div class="meta"><span class="pill gold">★ 4,0</span><span class="pill">622 مراجعة</span><span class="pill" dir="ltr">1 000–2 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="le-repere/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="generic" data-name="Restaurant du Square Port Said Restaurant du Square Port Said Restaurant du Square Port Said" data-address="11 Bd Ernesto Che Guevara">
+  <a class="card-cover" href="restaurant-du-square-port-said/index.html" target="_blank" rel="noopener" style="--brand:#3F4A2E;--deep:#1E2216;--accent:#D9A441;" aria-label="Restaurant du Square Port Said">
+    <span class="cover-top">
+      <span class="mono">RD</span>
+      <span class="cover-badge">مطعم</span>
+    </span>
+    <span class="cover-name">Restaurant du Square Port Said</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">11 Bd Ernesto Che Guevara</span></span>
+    <div class="meta"><span class="pill gold">★ 4,5</span><span class="pill">72 مراجعة</span><span class="pill" dir="ltr">1 000–2 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-du-square-port-said/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="generic" data-name="Restaurant El Nour Chez Hassen Restaurant El Nour Chez Hassen مطعم النور عند حسان" data-address="Q3G5+XMX, Rue Asselah Hocine">
+  <a class="card-cover" href="restaurant-el-nour-chez-hassen/index.html" target="_blank" rel="noopener" style="--brand:#6B1D2F;--deep:#210B11;--accent:#D9A05B;" aria-label="Restaurant El Nour Chez Hassen">
+    <span class="cover-top">
+      <span class="mono">RE</span>
+      <span class="cover-badge">مطعم</span>
+    </span>
+    <span class="cover-name">Restaurant El Nour Chez Hassen</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3G5+XMX, Rue Asselah Hocine</span></span>
+    <div class="meta"><span class="pill gold">★ 4,2</span><span class="pill">6 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-el-nour-chez-hassen/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Restaurant Palais d&#x27;Hiver Restaurant Palais d&#x27;Hiver Restaurant Palais d&#x27;Hiver" data-address="Q3M6+XJJ, Rue AOUA Abdelkader">
+  <a class="card-cover" href="restaurant-palais-dhiver/index.html" target="_blank" rel="noopener" style="--brand:#4A2C2A;--deep:#1C100D;--accent:#C8963E;" aria-label="Restaurant Palais d&#x27;Hiver">
+    <span class="cover-top">
+      <span class="mono">RP</span>
+      <span class="cover-badge">أطباق عائلية</span>
+    </span>
+    <span class="cover-name">Restaurant Palais d&#x27;Hiver</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3M6+XJJ, Rue AOUA Abdelkader</span></span>
+    <div class="meta"><span class="pill gold">★ 4,6</span><span class="pill">7 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-palais-dhiver/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="And hafa And hafa And hafa" data-address="24a Rue Youghourta">
+  <a class="card-cover" href="and-hafa/index.html" target="_blank" rel="noopener" style="--brand:#14532D;--deep:#0D1F14;--accent:#C9A227;" aria-label="And hafa">
+    <span class="cover-top">
+      <span class="mono">AH</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">And hafa</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">24a Rue Youghourta</span></span>
+    <div class="meta"><span class="pill gold">★ 4,8</span><span class="pill">36 مراجعة</span><span class="pill" dir="ltr">1–1 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="and-hafa/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="fast" data-name="Restaurant ammi hamid Restaurant ammi hamid Restaurant ammi hamid" data-address="Q2PW+6WP">
+  <a class="card-cover" href="restaurant-ammi-hamid/index.html" target="_blank" rel="noopener" style="--brand:#9A3412;--deep:#2A130A;--accent:#E0A458;" aria-label="Restaurant ammi hamid">
+    <span class="cover-top">
+      <span class="mono">RA</span>
+      <span class="cover-badge">أكل سريع</span>
+    </span>
+    <span class="cover-name">Restaurant ammi hamid</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q2PW+6WP</span></span>
+    <div class="meta"><span class="pill gold">★ 4,8</span><span class="pill">32 مراجعة</span><span class="pill" dir="ltr">1–2 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-ammi-hamid/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="sea" data-name="Le Petit Pêcheur Baba aarodj Restaurant Le Petit Pêcheur Baba aarodj Restaurant Le Petit Pêcheur Baba aarodj Restaurant" data-address="Q3P4+2H">
+  <a class="card-cover" href="le-petit-pecheur-baba-aarodj/index.html" target="_blank" rel="noopener" style="--brand:#1E293B;--deep:#101722;--accent:#D4A373;" aria-label="Le Petit Pêcheur Baba aarodj Restaurant">
+    <span class="cover-top">
+      <span class="mono">LP</span>
+      <span class="cover-badge">مأكولات بحرية</span>
+    </span>
+    <span class="cover-name">Le Petit Pêcheur Baba aarodj Restaurant</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3P4+2H</span></span>
+    <div class="meta"><span class="pill gold">★ 4,1</span><span class="pill">281 مراجعة</span><span class="pill" dir="ltr">1 000–2 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="le-petit-pecheur-baba-aarodj/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Restaurant Ennoor Restaurant Ennoor Restaurant Ennoor" data-address="Q3F5+RM8, Rue BENCH">
+  <a class="card-cover" href="restaurant-ennoor/index.html" target="_blank" rel="noopener" style="--brand:#3F4A2E;--deep:#1E2216;--accent:#D9A441;" aria-label="Restaurant Ennoor">
+    <span class="cover-top">
+      <span class="mono">RE</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Restaurant Ennoor</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3F5+RM8, Rue BENCH</span></span>
+    <div class="meta"><span class="pill gold">★ 4,9</span><span class="pill">7 مراجعة</span><span class="pill" dir="ltr">1–1 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-ennoor/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Dar Bab Azzoun Dar Bab Azzoun Dar Bab Azzoun" data-address="11 rue Bab Azzoun">
+  <a class="card-cover" href="dar-bab-azzoun/index.html" target="_blank" rel="noopener" style="--brand:#6B1D2F;--deep:#210B11;--accent:#D9A05B;" aria-label="Dar Bab Azzoun">
+    <span class="cover-top">
+      <span class="mono">DB</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Dar Bab Azzoun</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">11 rue Bab Azzoun</span></span>
+    <div class="meta"><span class="pill gold">★ 4,0</span><span class="pill">170 مراجعة</span><span class="pill" dir="ltr">1 000–2 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="dar-bab-azzoun/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Sardines frites - Le Roi de la Loubia Sardines frites - Le Roi de la Loubia Sardines frites - Le Roi de la Loubia" data-address="Alger Centre, Alger">
+  <a class="card-cover" href="sardines-frites-le-roi-de-la-loubia/index.html" target="_blank" rel="noopener" style="--brand:#4A2C2A;--deep:#1C100D;--accent:#C8963E;" aria-label="Sardines frites - Le Roi de la Loubia">
+    <span class="cover-top">
+      <span class="mono">SF</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Sardines frites - Le Roi de la Loubia</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Alger Centre, Alger</span></span>
+    <div class="meta"><span class="pill gold">★ 4,1</span><span class="pill">548 مراجعة</span><span class="pill" dir="ltr">1–1 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="sardines-frites-le-roi-de-la-loubia/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Restaurant Badis Restaurant Badis Restaurant Badis" data-address="Q3P4+6V2, Rue Sidi Driss HAMIDOUCHE">
+  <a class="card-cover" href="restaurant-badis/index.html" target="_blank" rel="noopener" style="--brand:#14532D;--deep:#0D1F14;--accent:#C9A227;" aria-label="Restaurant Badis">
+    <span class="cover-top">
+      <span class="mono">RB</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Restaurant Badis</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3P4+6V2, Rue Sidi Driss HAMIDOUCHE</span></span>
+    <div class="meta"><span class="pill gold">★ 4,5</span><span class="pill">82 مراجعة</span><span class="pill" dir="ltr">1–1 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-badis/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="french" data-name="Restaurant Le Normand Restaurant Le Normand Restaurant Le Normand" data-address="Alger Centre, Alger">
+  <a class="card-cover" href="restaurant-le-normand/index.html" target="_blank" rel="noopener" style="--brand:#9A3412;--deep:#2A130A;--accent:#E0A458;" aria-label="Restaurant Le Normand">
+    <span class="cover-top">
+      <span class="mono">RL</span>
+      <span class="cover-badge">مطبخ فرنسي</span>
+    </span>
+    <span class="cover-name">Restaurant Le Normand</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Alger Centre, Alger</span></span>
+    <div class="meta"><span class="pill gold">★ 4,1</span><span class="pill">123 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-le-normand/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="generic" data-name="Restaurant la flèche d&#x27;or Restaurant la flèche d&#x27;or Restaurant la flèche d&#x27;or" data-address="16000 Alger">
+  <a class="card-cover" href="restaurant-la-fleche-dor/index.html" target="_blank" rel="noopener" style="--brand:#1E293B;--deep:#101722;--accent:#D4A373;" aria-label="Restaurant la flèche d&#x27;or">
+    <span class="cover-top">
+      <span class="mono">RL</span>
+      <span class="cover-badge">مطعم</span>
+    </span>
+    <span class="cover-name">Restaurant la flèche d&#x27;or</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">16000 Alger</span></span>
+    <div class="meta"><span class="pill gold">★ 4,5</span><span class="pill">11 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-la-fleche-dor/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="generic" data-name="Restaurant le Chebek Restaurant le Chebek Restaurant le Chebek" data-address="N°31 Quai Nord Port d">
+  <a class="card-cover" href="restaurant-le-chebek/index.html" target="_blank" rel="noopener" style="--brand:#3F4A2E;--deep:#1E2216;--accent:#D9A441;" aria-label="Restaurant le Chebek">
+    <span class="cover-top">
+      <span class="mono">RL</span>
+      <span class="cover-badge">مطعم</span>
+    </span>
+    <span class="cover-name">Restaurant le Chebek</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">N°31 Quai Nord Port d</span></span>
+    <div class="meta"><span class="pill gold">★ 4,4</span><span class="pill">17 مراجعة</span><span class="pill" dir="ltr">2 000–3 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-le-chebek/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="generic" data-name="Restaurant club des pins Restaurant club des pins Restaurant club des pins" data-address="station d’essence, N 11">
+  <a class="card-cover" href="restaurant-club-des-pins/index.html" target="_blank" rel="noopener" style="--brand:#6B1D2F;--deep:#210B11;--accent:#D9A05B;" aria-label="Restaurant club des pins">
+    <span class="cover-top">
+      <span class="mono">RC</span>
+      <span class="cover-badge">مطعم</span>
+    </span>
+    <span class="cover-name">Restaurant club des pins</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">station d’essence, N 11</span></span>
+    <div class="meta"><span class="pill gold">★ 4,7</span><span class="pill">3 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-club-des-pins/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Gala club restaurant Gala club restaurant Gala club restaurant" data-address="Q3G5+JMC, Boulevard M. Ben Boulaid">
+  <a class="card-cover" href="gala-club-restaurant/index.html" target="_blank" rel="noopener" style="--brand:#4A2C2A;--deep:#1C100D;--accent:#C8963E;" aria-label="Gala club restaurant">
+    <span class="cover-top">
+      <span class="mono">GC</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Gala club restaurant</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3G5+JMC, Boulevard M. Ben Boulaid</span></span>
+    <div class="meta"><span class="pill gold">★ 4,2</span><span class="pill">42 مراجعة</span><span class="pill" dir="ltr">1 000–6 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="gala-club-restaurant/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="generic" data-name="RESTAURANT LE PIGALLE ALGER CENTRE RESTAURANT LE PIGALLE ALGER CENTRE RESTAURANT LE PIGALLE ALGER CENTRE" data-address="Q3F5+XJH">
+  <a class="card-cover" href="restaurant-le-pigalle/index.html" target="_blank" rel="noopener" style="--brand:#14532D;--deep:#0D1F14;--accent:#C9A227;" aria-label="RESTAURANT LE PIGALLE ALGER CENTRE">
+    <span class="cover-top">
+      <span class="mono">RL</span>
+      <span class="cover-badge">مطعم</span>
+    </span>
+    <span class="cover-name">RESTAURANT LE PIGALLE ALGER CENTRE</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3F5+XJH</span></span>
+    <div class="meta"><span class="pill gold">★ 4,4</span><span class="pill">7 مراجعة</span><span class="pill" dir="ltr">1 000–6 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-le-pigalle/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Sardines Et Kebda Mchermla Sardines Et Kebda Mchermla Sardines Et Kebda Mchermla" data-address="Q3M5+PM4, Imp. Mustapha BACHA">
+  <a class="card-cover" href="sardines-et-kebda-mchermla/index.html" target="_blank" rel="noopener" style="--brand:#9A3412;--deep:#2A130A;--accent:#E0A458;" aria-label="Sardines Et Kebda Mchermla">
+    <span class="cover-top">
+      <span class="mono">SE</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Sardines Et Kebda Mchermla</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3M5+PM4, Imp. Mustapha BACHA</span></span>
+    <div class="meta"><span class="pill gold">★ 4,2</span><span class="pill">39 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="sardines-et-kebda-mchermla/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Restaurant Bayou Restaurant Bayou Restaurant Bayou" data-address="7 Rue Ahmed Chaib">
+  <a class="card-cover" href="restaurant-bayou/index.html" target="_blank" rel="noopener" style="--brand:#1E293B;--deep:#101722;--accent:#D4A373;" aria-label="Restaurant Bayou">
+    <span class="cover-top">
+      <span class="mono">RB</span>
+      <span class="cover-badge">أطباق عائلية</span>
+    </span>
+    <span class="cover-name">Restaurant Bayou</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">7 Rue Ahmed Chaib</span></span>
+    <div class="meta"><span class="pill gold">★ 4,2</span><span class="pill">13 مراجعة</span><span class="pill" dir="ltr">1–1 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-bayou/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Restaurant - Dar El Baraka Restaurant - Dar El Baraka Restaurant - Dar El Baraka" data-address="Q3P5+QMF Soleil, Unnamed Road">
+  <a class="card-cover" href="restaurant-dar-el-baraka/index.html" target="_blank" rel="noopener" style="--brand:#3F4A2E;--deep:#1E2216;--accent:#D9A441;" aria-label="Restaurant - Dar El Baraka">
+    <span class="cover-top">
+      <span class="mono">RD</span>
+      <span class="cover-badge">دار ضيافة</span>
+    </span>
+    <span class="cover-name">Restaurant - Dar El Baraka</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3P5+QMF Soleil, Unnamed Road</span></span>
+    <div class="meta"><span class="pill gold">★ 3,0</span><span class="pill">278 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-dar-el-baraka/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Restaurant El Safina (Muss) Restaurant El Safina (Muss) Restaurant El Safina (Muss)" data-address="Q3H5+882, Rue Ahmed Chaib">
+  <a class="card-cover" href="restaurant-el-safina/index.html" target="_blank" rel="noopener" style="--brand:#6B1D2F;--deep:#210B11;--accent:#D9A05B;" aria-label="Restaurant El Safina (Muss)">
+    <span class="cover-top">
+      <span class="mono">RE</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Restaurant El Safina (Muss)</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3H5+882, Rue Ahmed Chaib</span></span>
+    <div class="meta"><span class="pill gold">★ 5,0</span><span class="pill">4 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-el-safina/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="algerian" data-name="Restaurant l&#x27;Africa Restaurant l&#x27;Africa Restaurant l&#x27;Africa" data-address="Q3H5+8C9, Rue Ahmed Chaib">
+  <a class="card-cover" href="restaurant-lafrica/index.html" target="_blank" rel="noopener" style="--brand:#4A2C2A;--deep:#1C100D;--accent:#C8963E;" aria-label="Restaurant l&#x27;Africa">
+    <span class="cover-top">
+      <span class="mono">RL</span>
+      <span class="cover-badge">مطعم جزائري</span>
+    </span>
+    <span class="cover-name">Restaurant l&#x27;Africa</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3H5+8C9, Rue Ahmed Chaib</span></span>
+    <div class="meta"><span class="pill gold">★ 4,9</span><span class="pill">8 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-lafrica/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="fast" data-name="Cheguevara food Cheguevara food Cheguevara food" data-address="Alger Centre, Alger">
+  <a class="card-cover" href="cheguevara-food/index.html" target="_blank" rel="noopener" style="--brand:#14532D;--deep:#0D1F14;--accent:#C9A227;" aria-label="Cheguevara food">
+    <span class="cover-top">
+      <span class="mono">CF</span>
+      <span class="cover-badge">بيتزا</span>
+    </span>
+    <span class="cover-name">Cheguevara food</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Alger Centre, Alger</span></span>
+    <div class="meta"><span class="pill gold">★ 4,0</span><span class="pill">4 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="cheguevara-food/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="generic" data-name="Restaurant Barakat Al Bahr Restaurant Barakat Al Bahr Restaurant Barakat Al Bahr" data-address="Q3M7+8J3 Lapichri">
+  <a class="card-cover" href="restaurant-barakat-al-bahr/index.html" target="_blank" rel="noopener" style="--brand:#9A3412;--deep:#2A130A;--accent:#E0A458;" aria-label="Restaurant Barakat Al Bahr">
+    <span class="cover-top">
+      <span class="mono">RB</span>
+      <span class="cover-badge">مطعم</span>
+    </span>
+    <span class="cover-name">Restaurant Barakat Al Bahr</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Q3M7+8J3 Lapichri</span></span>
+    <div class="meta"><span class="pill gold">★ 3,0</span><span class="pill">2 مراجعة</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-barakat-al-bahr/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+<article class="card" data-cat="sea" data-name="Restaurant Le Dauphin Restaurant Le Dauphin Restaurant Le Dauphin" data-address="Alger Centre, Alger">
+  <a class="card-cover" href="restaurant-le-dauphin/index.html" target="_blank" rel="noopener" style="--brand:#1E293B;--deep:#101722;--accent:#D4A373;" aria-label="Restaurant Le Dauphin">
+    <span class="cover-top">
+      <span class="mono">RL</span>
+      <span class="cover-badge">مأكولات بحرية</span>
+    </span>
+    <span class="cover-name">Restaurant Le Dauphin</span>
+    <span class="cup"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></span>
+  </a>
+  <div class="card-body">
+    <span class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto">Alger Centre, Alger</span></span>
+    <div class="meta"><span class="pill gold">★ 3,6</span><span class="pill">444 مراجعة</span><span class="pill" dir="ltr">+ de 10 000 DA</span></div>
+    <div class="card-foot">
+      <span>موقع جاهز</span>
+      <a class="go" href="restaurant-le-dauphin/index.html" target="_blank" rel="noopener">زيارة الموقع <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</article>
+    </div>
+    <div class="empty" id="emptyState">لا توجد نتائج مطابقة. جرّب اسماً آخر أو أزل التصفية.</div>
+  </div>
+
+  <section class="guide">
+    <div class="wrap">
+      <div class="guide-head">
+        <span class="eyebrow">طريقة العمل</span>
+        <h2>من الملف إلى موقع جاهز في ثلاث خطوات</h2>
+        <p>كل مجلد يحتوي على ملف <code>index.html</code> واحد فقط: افتحه، خصّصه، ثم انشره.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>اختر المطعم</h3>
+          <p>افتح الموقع من البطاقة وتأكد من الاسم، العنوان، التقييم وأوقات العمل.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>خصّص المحتوى</h3>
+          <p>عدّل النصوص الفرنسية والعربية، القائمة والأسعار والألوان داخل الملف مباشرة.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>انشر الموقع</h3>
+          <p>اسحب المجلد إلى Netlify Drop أو ارفعه على أي استضافة ثابتة. لا حاجة لخادم.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>© <span id="year">2026</span> iComputer Urban Tech DZ — جميع الحقوق محفوظة.</span>
+    <span>مواقع تجريبية قابلة للتخصيص — الأسعار والقوائم إرشادية.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var input = document.getElementById('searchInput');
+  var filters = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var countEl = document.getElementById('resultCount');
+  var emptyEl = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function normalize(value) {
+    return String(value || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function apply() {
+    var query = normalize(input ? input.value : '').trim();
+    var shown = 0;
+
+    cards.forEach(function (card) {
+      var haystack = normalize(card.getAttribute('data-name') + ' ' + card.getAttribute('data-address'));
+      var matchesQuery = !query || haystack.indexOf(query) !== -1;
+      var matchesFilter = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var visible = matchesQuery && matchesFilter;
+      card.style.display = visible ? '' : 'none';
+      if (visible) shown += 1;
+    });
+
+    if (countEl) countEl.textContent = String(shown);
+    if (emptyEl) emptyEl.classList.toggle('show', shown === 0);
+  }
+
+  if (input) input.addEventListener('input', apply);
+
+  filters.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      currentFilter = btn.getAttribute('data-filter');
+      filters.forEach(function (b) {
+        var active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      apply();
+    });
+  });
+
+  apply();
+})();
+
+</script>
+<!-- PROMO-BAR:JS -->
+<script src="assets/promo-bar.js" defer></script>
+<!-- /PROMO-BAR:JS -->
+</body>
+</html>

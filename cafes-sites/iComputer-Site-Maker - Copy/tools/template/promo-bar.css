@@ -1,0 +1,212 @@
+/* ============================================================
+   iComputer Urban Tech DZ — Demo promo marquee
+   Shared by every cafe demo page. Mobile-first, no dependencies.
+   Source of truth: tools/template/promo-bar.css
+   Deployed copy:    sites/assets/promo-bar.css
+   ============================================================ */
+
+:root {
+  --promo-bar-h: 58px;
+  --promo-dark-900: #110801;
+  --promo-dark-700: #24170c;
+  --promo-cream: #fef0dd;
+  --promo-green: #05ac6e;
+  --promo-green-ink: #110801;
+}
+
+@media (min-width: 768px) {
+  :root { --promo-bar-h: 50px; }
+}
+
+/* Reserve the bar's height so it never covers the header or the hero. */
+body.has-promo-bar {
+  padding-top: var(--promo-bar-h);
+}
+
+/* Cafe pages use a fixed header; the gallery index uses a sticky one. */
+body.has-promo-bar .site-header,
+body.has-promo-bar .top {
+  top: var(--promo-bar-h) !important;
+}
+
+/* In-page anchors must clear both the bar and the header. */
+body.has-promo-bar .section,
+body.has-promo-bar main[id] {
+  scroll-margin-top: calc(92px + var(--promo-bar-h)) !important;
+}
+
+body.has-promo-bar .skip-link:focus {
+  top: calc(var(--promo-bar-h) + 12px) !important;
+}
+
+.promo-bar {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  z-index: 120;
+  height: var(--promo-bar-h);
+  display: flex;
+  align-items: stretch;
+  color: var(--promo-cream);
+  background: linear-gradient(90deg, var(--promo-dark-900), var(--promo-dark-700) 48%, var(--promo-dark-900));
+  border-bottom: 1px solid rgba(254, 240, 221, .18);
+  box-shadow: 0 8px 28px -16px rgba(17, 8, 1, .75);
+  font-family: "Segoe UI", system-ui, -apple-system, Tahoma, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.2;
+  direction: ltr; /* UI strip: each message isolates its own direction */
+}
+
+.promo-bar *,
+.promo-bar *::before,
+.promo-bar *::after { box-sizing: border-box; }
+
+.promo-bar__inner {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 8px;
+}
+
+.promo-bar__badge {
+  flex: none;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  padding: 3px 8px;
+  border: 1px solid rgba(254, 240, 221, .55);
+  border-radius: 6px;
+  background: rgba(17, 8, 1, .16);
+  text-align: center;
+  line-height: 1;
+  white-space: nowrap;
+}
+.promo-bar__badge b {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+.promo-bar__badge span {
+  font-size: 9px;
+  font-weight: 600;
+  opacity: .92;
+  direction: rtl;
+}
+
+.promo-bar__viewport {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 10px, #000 calc(100% - 10px), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 10px, #000 calc(100% - 10px), transparent 100%);
+}
+
+.promo-bar__track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  will-change: transform;
+  animation: promo-bar-scroll 38s linear infinite;
+}
+
+.promo-bar__group {
+  display: flex;
+  align-items: center;
+  flex: none;
+  padding-inline-end: 3rem;
+}
+
+.promo-bar__msg {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.promo-bar__fr,
+.promo-bar__ar {
+  display: inline-block;
+  unicode-bidi: isolate;
+}
+.promo-bar__fr { direction: ltr; }
+.promo-bar__ar { direction: rtl; }
+
+.promo-bar__fr b,
+.promo-bar__ar b {
+  font-weight: 800;
+  color: #fbb97c;
+}
+
+.promo-bar__sep {
+  color: rgba(254, 240, 221, .62);
+  font-size: 15px;
+}
+
+.promo-bar__cta {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--promo-green);
+  color: var(--promo-green-ink);
+  font-weight: 800;
+  font-size: 12px;
+  line-height: 1;
+  text-decoration: none;
+  box-shadow: 0 2px 0 rgba(17, 8, 1, .22);
+  transition: transform .15s ease, background .15s ease;
+}
+.promo-bar__cta:hover { background: #08bf79; }
+.promo-bar__cta:active { transform: translateY(1px); }
+.promo-bar__cta svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+@media (hover: hover) {
+  .promo-bar:hover .promo-bar__track { animation-play-state: paused; }
+}
+.promo-bar:focus-within .promo-bar__track { animation-play-state: paused; }
+
+@keyframes promo-bar-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 400px) {
+  .promo-bar__cta-label { display: none; }
+  .promo-bar__cta { width: 44px; padding: 0; }
+  .promo-bar__badge { padding: 3px 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .promo-bar__track {
+    animation: none !important;
+    transform: none !important;
+  }
+  .promo-bar__viewport {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .promo-bar__viewport::-webkit-scrollbar { display: none; }
+  .promo-bar__group[aria-hidden="true"] { display: none; }
+  .promo-bar__cta { transition: none; }
+}

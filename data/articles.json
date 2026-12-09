@@ -1,0 +1,356 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-01",
+  "articles": [
+    {
+      "slug": "meilleurs-logiciels-maintenance-pc-gratuits",
+      "status": "planned",
+      "date": null,
+      "readingTime": 8,
+      "category": "maintenance",
+      "categoryLabel": {
+        "ar": "صيانة الكمبيوتر",
+        "fr": "Maintenance PC",
+        "en": "PC Maintenance"
+      },
+      "title": {
+        "ar": "أفضل برامج صيانة الكمبيوتر المجانية",
+        "fr": "Meilleurs logiciels de maintenance PC gratuits",
+        "en": "Best free PC maintenance software"
+      },
+      "excerpt": {
+        "ar": "دليل عملي لأدوات فحص القرص والذاكرة والحرارة وتنظيف الملفات، مع شرح متى تستخدم كل أداة.",
+        "fr": "Un guide pratique des outils de diagnostic disque, mémoire et température, avec les bons réflexes.",
+        "en": "A practical guide to disk, memory and temperature tools, and when to use each one."
+      },
+      "keywords": [
+        "صيانة الكمبيوتر",
+        "برامج مجانية",
+        "maintenance PC",
+        "Alger"
+      ],
+      "relatedTools": [
+        "hwinfo",
+        "crystaldiskinfo",
+        "memtest86",
+        "bleachbit"
+      ],
+      "relatedService": "services/computer-maintenance.html"
+    },
+    {
+      "slug": "outils-technicien-informatique-algerie",
+      "status": "planned",
+      "date": null,
+      "readingTime": 10,
+      "category": "maintenance",
+      "categoryLabel": {
+        "ar": "أدوات التقني",
+        "fr": "Boîte à outils du technicien",
+        "en": "Technician toolkit"
+      },
+      "title": {
+        "ar": "أهم أدوات التقني في الجزائر",
+        "fr": "Les outils essentiels du technicien informatique en Algérie",
+        "en": "Essential IT technician tools in Algeria"
+      },
+      "excerpt": {
+        "ar": "حقيبة أدوات عملية للتقني: تشخيص العتاد، فحص الشبكة، النسخ الاحتياطي، وأدوات الإقلاع.",
+        "fr": "Une boîte à outils concrète : diagnostic matériel, réseau, sauvegarde et supports de démarrage.",
+        "en": "A concrete toolkit covering hardware diagnostics, networking, backup and boot media."
+      },
+      "keywords": [
+        "أدوات التقني",
+        "technicien informatique",
+        "diagnostic PC",
+        "Alger"
+      ],
+      "relatedTools": [
+        "hwinfo",
+        "ventoy",
+        "wireshark",
+        "clonezilla"
+      ],
+      "relatedService": "services/computer-maintenance.html"
+    },
+    {
+      "slug": "meilleurs-logiciels-pc-anciens",
+      "status": "planned",
+      "date": null,
+      "readingTime": 7,
+      "category": "maintenance",
+      "categoryLabel": {
+        "ar": "أجهزة ضعيفة",
+        "fr": "PC modestes",
+        "en": "Low-spec PCs"
+      },
+      "title": {
+        "ar": "أفضل برامج الكمبيوتر للأجهزة الضعيفة",
+        "fr": "Meilleurs logiciels pour PC anciens",
+        "en": "Best software for older PCs"
+      },
+      "excerpt": {
+        "ar": "بدائل خفيفة لنظام Windows والأدوات اليومية تقلل استهلاك الذاكرة وتُطيل عمر الجهاز.",
+        "fr": "Des alternatives légères pour Windows et les usages quotidiens, avec moins de RAM consommée.",
+        "en": "Lightweight Windows alternatives and daily tools that use less RAM and extend device life."
+      },
+      "keywords": [
+        "أجهزة ضعيفة",
+        "PC ancien",
+        "برامج خفيفة",
+        "Linux léger"
+      ],
+      "relatedTools": [
+        "linux-lite",
+        "mx-linux",
+        "linux-mint",
+        "bleachbit"
+      ],
+      "relatedService": "services/computer-maintenance.html"
+    },
+    {
+      "slug": "meilleurs-logiciels-sauvegarde",
+      "status": "planned",
+      "date": null,
+      "readingTime": 9,
+      "category": "business",
+      "categoryLabel": {
+        "ar": "النسخ الاحتياطي",
+        "fr": "Sauvegarde",
+        "en": "Backup"
+      },
+      "title": {
+        "ar": "أفضل برامج النسخ الاحتياطي",
+        "fr": "Meilleurs logiciels de sauvegarde",
+        "en": "Best backup software"
+      },
+      "excerpt": {
+        "ar": "كيف تبني نسخة احتياطية منظمة للملفات والمستندات، ومتى تختار النسخ المحلي أو السحابي.",
+        "fr": "Comment structurer une sauvegarde de fichiers et choisir entre local et cloud.",
+        "en": "How to structure file backups and choose between local and cloud storage."
+      },
+      "keywords": [
+        "النسخ الاحتياطي",
+        "sauvegarde données",
+        "backup",
+        "Alger"
+      ],
+      "relatedTools": [
+        "duplicati",
+        "freefilesync",
+        "syncthing",
+        "clonezilla"
+      ],
+      "relatedService": "services/backup-files.html"
+    },
+    {
+      "slug": "outils-diagnostic-reseau",
+      "status": "planned",
+      "date": null,
+      "readingTime": 8,
+      "category": "networking",
+      "categoryLabel": {
+        "ar": "تشخيص الشبكة",
+        "fr": "Diagnostic réseau",
+        "en": "Network diagnostics"
+      },
+      "title": {
+        "ar": "أدوات تشخيص الشبكة",
+        "fr": "Outils de diagnostic réseau",
+        "en": "Network diagnostic tools"
+      },
+      "excerpt": {
+        "ar": "من قياس السرعة إلى تتبع المسار وتحليل الحزم: ترتيب الأدوات حسب المشكلة التي تحلها.",
+        "fr": "Du test de débit au traçage de route en passant par l'analyse de paquets.",
+        "en": "From speed tests to traceroute and packet analysis, ordered by the problem they solve."
+      },
+      "keywords": [
+        "أدوات الشبكات",
+        "diagnostic réseau",
+        "Wi-Fi",
+        "Alger"
+      ],
+      "relatedTools": [
+        "wireshark",
+        "pingplotter",
+        "iperf3",
+        "nmap"
+      ],
+      "relatedService": "services/office-network.html"
+    },
+    {
+      "slug": "logiciels-pdf-gratuits",
+      "status": "planned",
+      "date": null,
+      "readingTime": 6,
+      "category": "useful-websites",
+      "categoryLabel": {
+        "ar": "ملفات PDF",
+        "fr": "PDF",
+        "en": "PDF"
+      },
+      "title": {
+        "ar": "برامج PDF مجانية",
+        "fr": "Logiciels PDF gratuits",
+        "en": "Free PDF tools"
+      },
+      "excerpt": {
+        "ar": "أدوات دمج وضغط وتحويل PDF، مع تنبيه واضح حول خصوصية الملفات التي تُرفع إلى مواقع خارجية.",
+        "fr": "Fusion, compression et conversion PDF, avec les précautions de confidentialité à connaître.",
+        "en": "Merge, compress and convert PDFs, with the privacy precautions to know before uploading."
+      },
+      "keywords": [
+        "برامج PDF",
+        "PDF gratuit",
+        "iLovePDF",
+        "PDF24"
+      ],
+      "relatedTools": [
+        "pdf24",
+        "ilovepdf",
+        "smallpdf",
+        "libreoffice"
+      ],
+      "relatedService": "services/office-support.html"
+    },
+    {
+      "slug": "meilleures-alternatives-gratuites",
+      "status": "planned",
+      "date": null,
+      "readingTime": 9,
+      "category": "web-development",
+      "categoryLabel": {
+        "ar": "بدائل مجانية",
+        "fr": "Alternatives gratuites",
+        "en": "Free alternatives"
+      },
+      "title": {
+        "ar": "أفضل البدائل المجانية",
+        "fr": "Meilleures alternatives gratuites",
+        "en": "Best free alternatives"
+      },
+      "excerpt": {
+        "ar": "بدائل مجانية أو مفتوحة المصدر لبرامج المكتب والتصميم والمونتاج والـPDF، دون التضحية بالجودة.",
+        "fr": "Des alternatives libres ou gratuites pour la bureautique, le design, la vidéo et le PDF.",
+        "en": "Free or open-source alternatives for office, design, video and PDF work."
+      },
+      "keywords": [
+        "بدائل مجانية",
+        "alternatives gratuites",
+        "open source",
+        "Alger"
+      ],
+      "relatedTools": [
+        "libreoffice",
+        "gimp",
+        "kdenlive",
+        "pdf24"
+      ],
+      "relatedService": "services/office-support.html"
+    },
+    {
+      "slug": "outils-creation-sites-web",
+      "status": "planned",
+      "date": null,
+      "readingTime": 11,
+      "category": "website-seo",
+      "categoryLabel": {
+        "ar": "إنشاء المواقع",
+        "fr": "Création de sites",
+        "en": "Website creation"
+      },
+      "title": {
+        "ar": "أدوات إنشاء المواقع",
+        "fr": "Outils de création de sites web",
+        "en": "Website creation tools"
+      },
+      "excerpt": {
+        "ar": "من اختيار الاستضافة إلى تحسين السرعة وSEO: خريطة أدوات لبناء موقع مكتب صغير.",
+        "fr": "De l'hébergement à la vitesse et au SEO : la boîte à outils d'un site de petite entreprise.",
+        "en": "From hosting to speed and SEO: the toolkit for a small business website."
+      },
+      "keywords": [
+        "إنشاء موقع",
+        "création site web",
+        "SEO",
+        "Alger"
+      ],
+      "relatedTools": [
+        "wordpress",
+        "cloudflare",
+        "google-search-console",
+        "lighthouse"
+      ],
+      "relatedService": "website-creation-alger.html"
+    },
+    {
+      "slug": "logiciels-linux-debutants",
+      "status": "planned",
+      "date": null,
+      "readingTime": 8,
+      "category": "linux-distributions",
+      "categoryLabel": {
+        "ar": "لينكس",
+        "fr": "Linux",
+        "en": "Linux"
+      },
+      "title": {
+        "ar": "برامج Linux للمبتدئين",
+        "fr": "Logiciels Linux pour débutants",
+        "en": "Linux software for beginners"
+      },
+      "excerpt": {
+        "ar": "توزيعات سهلة وأدوات أساسية تشرح كيف تبدأ مع Linux دون التخلي عن ملفاتك القديمة.",
+        "fr": "Des distributions accessibles et les outils de base pour démarrer avec Linux sereinement.",
+        "en": "Approachable distributions and core tools to start with Linux without losing old files."
+      },
+      "keywords": [
+        "Linux débutant",
+        "برامج Linux",
+        "Ubuntu",
+        "Linux Mint"
+      ],
+      "relatedTools": [
+        "linux-mint",
+        "ubuntu",
+        "timeshift",
+        "synaptic"
+      ],
+      "relatedService": "services/computer-maintenance.html"
+    },
+    {
+      "slug": "outils-intelligence-artificielle",
+      "status": "planned",
+      "date": null,
+      "readingTime": 10,
+      "category": "ai-local",
+      "categoryLabel": {
+        "ar": "الذكاء الاصطناعي",
+        "fr": "Intelligence artificielle",
+        "en": "Artificial intelligence"
+      },
+      "title": {
+        "ar": "أدوات الذكاء الاصطناعي",
+        "fr": "Outils d'intelligence artificielle",
+        "en": "AI tools"
+      },
+      "excerpt": {
+        "ar": "الفرق بين أدوات AI السحابية والمحلية، ومتطلبات الذاكرة وكرت الشاشة قبل تجربة النماذج المحلية.",
+        "fr": "La différence entre IA cloud et locale, et les prérequis RAM/GPU avant de tester un modèle local.",
+        "en": "Cloud vs local AI, and the RAM/GPU requirements before running a local model."
+      },
+      "keywords": [
+        "أدوات الذكاء الاصطناعي",
+        "IA locale",
+        "Ollama",
+        "GPU"
+      ],
+      "relatedTools": [
+        "chatgpt",
+        "ollama",
+        "lm-studio",
+        "stable-diffusion"
+      ],
+      "relatedService": "services/office-support.html"
+    }
+  ]
+}

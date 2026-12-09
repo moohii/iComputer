@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /thanks.html
+Disallow: /review.html
+Sitemap: https://icomputer.netlify.app/sitemap.xml

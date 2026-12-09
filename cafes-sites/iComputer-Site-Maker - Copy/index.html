@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iComputer Site Maker — iComputer Urban Tech DZ</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <h1>iComputer Site Maker</h1>
+        <span>iComputer Urban Tech DZ</span>
+      </div>
+      <nav class="nav-menu" id="sidebarNav">
+        <button class="nav-btn active" data-view="new-website">➕ <span data-i18n="navNew">New Website</span></button>
+        <button class="nav-btn" data-view="my-projects">📁 <span data-i18n="navProjects">My Projects</span></button>
+        <button class="nav-btn" data-view="templates">🎨 <span data-i18n="navTemplates">Templates</span></button>
+        <button class="nav-btn" data-view="editor">✏️ <span data-i18n="navEditor">Editor</span></button>
+        <button class="nav-btn" data-view="live-preview">👁️ <span data-i18n="navPreview">Live Preview</span></button>
+        <button class="nav-btn" data-view="export">📦 <span data-i18n="navExport">Export Website</span></button>
+        <button class="nav-btn" data-view="settings">⚙️ <span data-i18n="navSettings">Settings</span></button>
+      </nav>
+      <div class="sidebar-footer">
+        <div>Offline Local Studio v1.0</div>
+        <div>HTML • CSS • Vanilla JS</div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div>
+          <h2 class="topbar-title" id="topbarTitle">New Website</h2>
+          <small id="activeProjectBadge" style="color: var(--muted);"></small>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-sm" id="btnSaveProject" style="display:none;">💾 <span data-i18n="btnSave">حفظ المشروع</span></button>
+          <button class="btn btn-primary btn-sm" id="btnQuickExport" style="display:none;">📦 <span data-i18n="btnExportZip">تصدير ZIP</span></button>
+        </div>
+      </header>
+
+      <main class="content-view" id="viewContainer"></main>
+    </div>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div class="modal-backdrop" id="confirmModal">
+    <div class="modal-box">
+      <h3 id="confirmTitle" style="margin-top:0;">تأكيد الحذف</h3>
+      <p id="confirmMessage" style="color:var(--muted);"></p>
+      <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:18px;">
+        <button class="btn" id="confirmCancel">إلغاء</button>
+        <button class="btn btn-danger" id="confirmOk">تأكيد</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/zip-builder.js"></script>
+  <script src="js/templates.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/exporter.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
