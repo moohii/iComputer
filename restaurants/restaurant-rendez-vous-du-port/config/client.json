@@ -1,0 +1,191 @@
+{
+  "slug": "restaurant-rendez-vous-du-port",
+  "kind": "restaurant",
+  "template": "restaurant",
+  "name": "Restaurant Rendez-Vous du Port",
+  "name_fr": "Restaurant Rendez-Vous du Port",
+  "name_ar": "Restaurant Rendez-Vous du Port",
+  "category_fr": "Fruits de mer",
+  "category_ar": "مأكولات بحرية",
+  "cuisine_fr": "Fruits de mer",
+  "cuisine_ar": "مأكولات بحرية",
+  "phone": null,
+  "whatsapp": null,
+  "address": "Voute 71 port d",
+  "address_fr": "Voute 71 port d",
+  "address_ar": "Voute 71 port d",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Rendez-Vous+du+Port+Voute+71+port+d",
+  "rating": 4.2,
+  "reviews": 44,
+  "price_range": "4 000–5 000 DA",
+  "opens": "12:00",
+  "closes": null,
+  "hours_fr": "Ouvre à 12:00",
+  "hours_ar": "يفتح على 12:00",
+  "quote": "Très bonne cuisine et très belle décoration",
+  "palette": 2,
+  "tagline_fr": "Une adresse pour les amateurs de la mer, au cœur d'Alger.",
+  "tagline_ar": "عنوان لعشاق البحر في قلب الجزائر العاصمة.",
+  "about_fr": "À deux pas de Voute 71 port d, Restaurant Rendez-Vous du Port rassemble les habitués autour de sa poissons frais et fruits de mer. Une maison où l'on prend le temps de bien manger, simplement et avec le sourire.",
+  "about_ar": "على مقربة من Voute 71 port d، يجمع Restaurant Rendez-Vous du Port روّاده حول السمك الطازج والمأكولات البحرية؛ بيت يمنحك الوقت للأكل الجيد ببساطة وبابتسامة.",
+  "menu": {
+    "categories": [
+      {
+        "key": "entrees",
+        "label_fr": "Entrées",
+        "label_ar": "المقبلات",
+        "items": [
+          {
+            "name_fr": "Calamars marinés",
+            "name_ar": "حبار متبل",
+            "price": 900,
+            "description_fr": "Marinade au citron et aux herbes.",
+            "description_ar": "تتبيلة بالليمون والأعشاب."
+          },
+          {
+            "name_fr": "Assiette de crudités",
+            "name_ar": "طبق خضار طازجة",
+            "price": 450,
+            "description_fr": "Légumes croquants du marché.",
+            "description_ar": "خضار مقرمشة من السوق."
+          },
+          {
+            "name_fr": "Soupe de poissons",
+            "name_ar": "شوربة سمك",
+            "price": 800,
+            "description_fr": "Poissons du marché, safran et rouille.",
+            "description_ar": "سمك السوق مع الزعفران."
+          },
+          {
+            "name_fr": "Salade de la mer",
+            "name_ar": "سلطة البحر",
+            "price": 700,
+            "description_fr": "Crevettes, calamars et crudités fraîches.",
+            "description_ar": "قمرون وحبار وخضار طازجة."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Loup de mer grillé",
+            "name_ar": "قاروص مشوي",
+            "price": 1900,
+            "description_fr": "Grillé à la plancha, beurre aux herbes.",
+            "description_ar": "مشوي مع زبدة الأعشاب."
+          },
+          {
+            "name_fr": "Crevettes sautées",
+            "name_ar": "قمرون مقلي",
+            "price": 1600,
+            "description_fr": "Ail, persil et huile d'olive.",
+            "description_ar": "قمرون مع ثوم ومعدنوس وزيت زيتون."
+          },
+          {
+            "name_fr": "Plateau de fruits de mer",
+            "name_ar": "طبق مأكولات بحرية",
+            "price": 2400,
+            "description_fr": "Le meilleur du marché, pour deux personnes.",
+            "description_ar": "أفضل ما في السوق، لشخصين."
+          },
+          {
+            "name_fr": "Poisson du jour",
+            "name_ar": "سمك اليوم",
+            "price": 1700,
+            "description_fr": "Selon la pêche du matin, sauce au choix.",
+            "description_ar": "حسب صيد الصباح مع صلصة من اختيارك."
+          },
+          {
+            "name_fr": "Sardines frites",
+            "name_ar": "سردين مقلي",
+            "price": 800,
+            "description_fr": "Sardines fraîches, frites maison et salade.",
+            "description_ar": "سردين طازج مع بطاطس منزلية وسلطة."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Glace artisanale",
+            "name_ar": "مثلجات منزلية",
+            "price": 300,
+            "description_fr": "Parfums de saison, préparée sur place.",
+            "description_ar": "نكهات موسمية تحضر في المكان."
+          },
+          {
+            "name_fr": "Salade de fruits",
+            "name_ar": "سلطة فواكه",
+            "price": 350,
+            "description_fr": "Fruits frais de saison.",
+            "description_ar": "فواكه طازجة موسمية."
+          },
+          {
+            "name_fr": "Tarte aux pommes",
+            "name_ar": "تارت التفاح",
+            "price": 300,
+            "description_fr": "Pommes caramélisées, pâte sablée.",
+            "description_ar": "تفاح بالكراميل وعجينة رملية."
+          },
+          {
+            "name_fr": "Crème brûlée",
+            "name_ar": "كريم بروليه",
+            "price": 350,
+            "description_fr": "Crème vanillée, fine croûte caramélisée.",
+            "description_ar": "كريمة فانيليا مع طبقة سكر مكرمل."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Poisson du jour",
+      "label_ar": "سمك اليوم",
+      "icon": "fish",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Fruits de mer",
+      "label_ar": "مأكولات بحرية",
+      "icon": "plate",
+      "cls": ""
+    },
+    {
+      "label_fr": "Grillades du port",
+      "label_ar": "مشويات الميناء",
+      "icon": "cloche",
+      "cls": ""
+    },
+    {
+      "label_fr": "Terrasse face au port",
+      "label_ar": "تراس مطل على الميناء",
+      "icon": "terrace",
+      "cls": ""
+    },
+    {
+      "label_fr": "Douceurs",
+      "label_ar": "حلويات",
+      "icon": "cake",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Produits frais",
+      "label_ar": "منتجات طازجة",
+      "icon": "tagine",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Restaurant Rendez-Vous du Port",
+    "cuisine_key": "sea"
+  },
+  "folder": "restaurant-05-restaurant-rendez-vous-du-port"
+}

@@ -1,0 +1,184 @@
+{
+  "slug": "restaurant-le-musee",
+  "kind": "restaurant",
+  "template": "restaurant",
+  "name": "Restaurant le musée",
+  "name_fr": "Restaurant le musée",
+  "name_ar": "Restaurant le musée",
+  "category_fr": "Restaurant",
+  "category_ar": "مطعم",
+  "cuisine_fr": "Restaurant",
+  "cuisine_ar": "مطعم",
+  "phone": null,
+  "whatsapp": null,
+  "address": "Q3G5+MJH, Rue Tanger",
+  "address_fr": "Q3G5+MJH, Rue Tanger",
+  "address_ar": "Q3G5+MJH, Rue Tanger",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+le+mus%C3%A9e+Q3G5%2BMJH%2C+Rue+Tanger",
+  "rating": 4.2,
+  "reviews": 68,
+  "price_range": "2 000–3 000 DA",
+  "opens": null,
+  "closes": null,
+  "hours_fr": "Horaires variables",
+  "hours_ar": "مواعيد متغيرة",
+  "quote": "Déjeuner en famille très bonne ambiance très bonne cuisine BRAVO",
+  "palette": 4,
+  "tagline_fr": "On y vient pour le plat du jour, on y reste pour l'accueil.",
+  "tagline_ar": "نأتي لطبق اليوم ونبقى من أجل الاستقبال.",
+  "about_fr": "Niché au cœur d'Alger, Restaurant le musée est l'adresse idéale pour découvrir cuisine faite maison. On y vient pour des plats préparés à la commande, des produits frais du marché et un accueil qui donne envie de revenir.",
+  "about_ar": "في قلب الجزائر العاصمة، يمثّل Restaurant le musée العنوان المثالي لاكتشاف المطبخ المنزلي؛ أطباق تُحضّر عند الطلب بمنتجات طازجة من السوق واستقبال يدعوك للعودة.",
+  "menu": {
+    "categories": [
+      {
+        "key": "entrees",
+        "label_fr": "Entrées",
+        "label_ar": "المقبلات",
+        "items": [
+          {
+            "name_fr": "Soupe du jour",
+            "name_ar": "شوربة اليوم",
+            "price": 450,
+            "description_fr": "Légumes du marché, préparée le matin.",
+            "description_ar": "خضار السوق تحضر في الصباح."
+          },
+          {
+            "name_fr": "Assiette de crudités",
+            "name_ar": "طبق خضار طازجة",
+            "price": 400,
+            "description_fr": "Légumes croquants et sauce aux herbes.",
+            "description_ar": "خضار مقرمشة مع صلصة الأعشاب."
+          },
+          {
+            "name_fr": "Salade composée",
+            "name_ar": "سلطة مشكلة",
+            "price": 500,
+            "description_fr": "Crudités fraîches et vinaigrette maison.",
+            "description_ar": "خضار طازجة وصلصة منزلية."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Poulet rôti",
+            "name_ar": "دجاج مشوي",
+            "price": 1100,
+            "description_fr": "Poulet mariné, grillé aux herbes.",
+            "description_ar": "دجاج متبل مشوي بالأعشاب."
+          },
+          {
+            "name_fr": "Grillades mixtes",
+            "name_ar": "مشويات مشكلة",
+            "price": 1500,
+            "description_fr": "Viandes grillées, frites et salade.",
+            "description_ar": "لحوم مشوية مع بطاطس وسلطة."
+          },
+          {
+            "name_fr": "Plat du jour",
+            "name_ar": "طبق اليوم",
+            "price": 1000,
+            "description_fr": "Selon le marché, servi avec salade.",
+            "description_ar": "حسب السوق، يُقدّم مع سلطة."
+          },
+          {
+            "name_fr": "Pâtes fraîches",
+            "name_ar": "معكرونة طازجة",
+            "price": 900,
+            "description_fr": "Sauce tomate basilic ou crème.",
+            "description_ar": "صوص طماطم بالريحان أو كريمة."
+          },
+          {
+            "name_fr": "Burger maison",
+            "name_ar": "برغر منزلي",
+            "price": 850,
+            "description_fr": "Pain brioché, viande hachée, frites.",
+            "description_ar": "خبز بريوش، لحم مفروم وبطاطس."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Tarte aux pommes",
+            "name_ar": "تارت التفاح",
+            "price": 300,
+            "description_fr": "Pommes caramélisées, pâte sablée.",
+            "description_ar": "تفاح بالكراميل وعجينة رملية."
+          },
+          {
+            "name_fr": "Tiramisu",
+            "name_ar": "تيراميسو",
+            "price": 380,
+            "description_fr": "Mascarpone, café et cacao.",
+            "description_ar": "ماسكربوني وقهوة وكاكاو."
+          },
+          {
+            "name_fr": "Crème brûlée",
+            "name_ar": "كريم بروليه",
+            "price": 350,
+            "description_fr": "Crème vanillée, fine croûte caramélisée.",
+            "description_ar": "كريمة فانيليا مع سكر مكرمل."
+          },
+          {
+            "name_fr": "Salade de fruits",
+            "name_ar": "سلطة فواكه",
+            "price": 300,
+            "description_fr": "Fruits frais de saison.",
+            "description_ar": "فواكه طازجة موسمية."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Plat du jour",
+      "label_ar": "طبق اليوم",
+      "icon": "cloche",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Fait maison",
+      "label_ar": "منزلي الصنع",
+      "icon": "plate",
+      "cls": ""
+    },
+    {
+      "label_fr": "Salle conviviale",
+      "label_ar": "قاعة ودية",
+      "icon": "lamp",
+      "cls": ""
+    },
+    {
+      "label_fr": "Douceurs",
+      "label_ar": "حلويات",
+      "icon": "cake",
+      "cls": ""
+    },
+    {
+      "label_fr": "Terrasse",
+      "label_ar": "التراس",
+      "icon": "terrace",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Produits du marché",
+      "label_ar": "منتجات السوق",
+      "icon": "tagine",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Restaurant le musée",
+    "cuisine_key": "generic"
+  },
+  "folder": "restaurant-13-restaurant-le-musee"
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "restaurant-darba-casbah",
+  "kind": "restaurant",
+  "template": "restaurant",
+  "name": "Restaurant DARBA casbah",
+  "name_fr": "Restaurant DARBA casbah",
+  "name_ar": "Restaurant DARBA casbah",
+  "category_fr": "Plats familiaux",
+  "category_ar": "أطباق عائلية",
+  "cuisine_fr": "Plats familiaux",
+  "cuisine_ar": "أطباق عائلية",
+  "phone": null,
+  "whatsapp": null,
+  "address": "15 Rue Abderrahmane Arbadji",
+  "address_fr": "15 Rue Abderrahmane Arbadji",
+  "address_ar": "15 Rue Abderrahmane Arbadji",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+DARBA+casbah+15+Rue+Abderrahmane+Arbadji",
+  "rating": null,
+  "reviews": null,
+  "price_range": null,
+  "opens": null,
+  "closes": null,
+  "hours_fr": "Ferme à 06:00",
+  "hours_ar": "يغلق على 06:00",
+  "quote": null,
+  "palette": 2,
+  "tagline_fr": "Les recettes de la maison, préparées chaque jour avec des produits du marché.",
+  "tagline_ar": "وصفات البيت تُحضّر كل يوم بمنتجات السوق الطازجة.",
+  "about_fr": "À deux pas de 15 Rue Abderrahmane Arbadji, Restaurant DARBA casbah rassemble les habitués autour de sa cuisine algérienne familiale. Une maison où l'on prend le temps de bien manger, simplement et avec le sourire.",
+  "about_ar": "على مقربة من 15 Rue Abderrahmane Arbadji، يجمع Restaurant DARBA casbah روّاده حول المطبخ الجزائري العائلي؛ بيت يمنحك الوقت للأكل الجيد ببساطة وبابتسامة.",
+  "menu": {
+    "categories": [
+      {
+        "key": "entrees",
+        "label_fr": "Entrées",
+        "label_ar": "المقبلات",
+        "items": [
+          {
+            "name_fr": "Bourek au fromage",
+            "name_ar": "بوراك بالجبن",
+            "price": 300,
+            "description_fr": "Feuille croustillante, fromage fondant.",
+            "description_ar": "ورقة مقرمشة وجبن ذائب."
+          },
+          {
+            "name_fr": "Hmiss",
+            "name_ar": "حميس",
+            "price": 450,
+            "description_fr": "Poivrons grillés, tomate, ail et huile d'olive.",
+            "description_ar": "فلفل مشوي، طماطم وثوم وزيت زيتون."
+          },
+          {
+            "name_fr": "Salade mechouia",
+            "name_ar": "سلطة مشوية",
+            "price": 500,
+            "description_fr": "Poivrons et tomates grillés au feu.",
+            "description_ar": "فلفل وطماطم مشوية على النار."
+          },
+          {
+            "name_fr": "Salade algérienne",
+            "name_ar": "سلطة جزائرية",
+            "price": 400,
+            "description_fr": "Tomate, concombre, oignon et olives.",
+            "description_ar": "طماطم، خيار، بصل وزيتون."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Loubia maison",
+            "name_ar": "لوبيا منزلية",
+            "price": 800,
+            "description_fr": "Haricots blancs mijotés comme à la maison.",
+            "description_ar": "لوبيا بيضاء مطهية على طريقة البيت."
+          },
+          {
+            "name_fr": "Kebda mchermla",
+            "name_ar": "كبدة مشرملة",
+            "price": 900,
+            "description_fr": "Foie de veau en sauce pimentée et cumin.",
+            "description_ar": "كبدة عجل في صلصة حارة بالكمون."
+          },
+          {
+            "name_fr": "Chakhchoukha",
+            "name_ar": "شخشوخة",
+            "price": 1100,
+            "description_fr": "Semoule, sauce pimentée et viande tendre.",
+            "description_ar": "فتات بالصلصة الحارة واللحم الطري."
+          },
+          {
+            "name_fr": "Plat du jour",
+            "name_ar": "طبق اليوم",
+            "price": 1000,
+            "description_fr": "Selon le marché, servi avec salade.",
+            "description_ar": "حسب السوق، يُقدّم مع سلطة."
+          },
+          {
+            "name_fr": "Couscous traditionnel",
+            "name_ar": "كسكس تقليدي",
+            "price": 1200,
+            "description_fr": "Semoule fine, légumes du marché et viande au choix.",
+            "description_ar": "كسكس رقيق، خضار السوق ولحم حسب الاختيار."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Zlabia",
+            "name_ar": "زلابية",
+            "price": 250,
+            "description_fr": "Beignets dorés au miel.",
+            "description_ar": "زلابية ذهبية بالعسل."
+          },
+          {
+            "name_fr": "Assida beurre et miel",
+            "name_ar": "عصيدة بالزبدة والعسل",
+            "price": 350,
+            "description_fr": "Semoule chaude, beurre fondu et miel.",
+            "description_ar": "سميد ساخن مع زبدة ذائبة وعسل."
+          },
+          {
+            "name_fr": "Makroud",
+            "name_ar": "مقروط",
+            "price": 250,
+            "description_fr": "Dattes et semoule, miel et cannelle.",
+            "description_ar": "تمر وسميد مع عسل وقرفة."
+          },
+          {
+            "name_fr": "Kalb el louz",
+            "name_ar": "قلب اللوز",
+            "price": 300,
+            "description_fr": "Gâteau fondant au sirop d'amandes.",
+            "description_ar": "حلوى لوزية طرية في الشربات."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Tajine de la maison",
+      "label_ar": "طاجين البيت",
+      "icon": "tagine",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Couscous traditionnel",
+      "label_ar": "كسكس تقليدي",
+      "icon": "cloche",
+      "cls": ""
+    },
+    {
+      "label_fr": "Salle familiale",
+      "label_ar": "قاعة عائلية",
+      "icon": "lamp",
+      "cls": ""
+    },
+    {
+      "label_fr": "Douceurs orientales",
+      "label_ar": "حلويات شرقية",
+      "icon": "cake",
+      "cls": ""
+    },
+    {
+      "label_fr": "Terrasse",
+      "label_ar": "التراس",
+      "icon": "terrace",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Produits du marché",
+      "label_ar": "منتجات السوق",
+      "icon": "plate",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Restaurant DARBA casbah",
+    "cuisine_key": "algerian"
+  },
+  "folder": "restaurant-17-restaurant-darba-casbah"
+}

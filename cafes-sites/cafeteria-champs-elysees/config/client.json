@@ -1,0 +1,324 @@
+{
+  "slug": "cafeteria-champs-elysees",
+  "kind": "cafe",
+  "template": "cafe",
+  "name": "Cafétéria - Champs Élysées",
+  "name_fr": "Cafétéria - Champs Élysées",
+  "name_ar": "Cafétéria - Champs Élysées",
+  "category_fr": "Café de quartier",
+  "category_ar": "مقهى الحي",
+  "cuisine_fr": "Café de quartier",
+  "cuisine_ar": "مقهى الحي",
+  "phone": null,
+  "whatsapp": null,
+  "address": "84 Rue Didouche Mourad",
+  "address_fr": "84 Rue Didouche Mourad",
+  "address_ar": "84 Rue Didouche Mourad",
+  "maps": "https://www.google.com/maps/search/?api=1&query=36.7654357,3.0499992",
+  "rating": null,
+  "reviews": 332,
+  "price_range": "1 000–2 000 DA",
+  "opens": null,
+  "closes": null,
+  "hours_fr": "Horaires variables",
+  "hours_ar": "مواعيد متغيرة",
+  "quote": "Cafétéria parisienne avec fond de musique Algéroise c’est top!",
+  "palette": 4,
+  "tagline_fr": "Un café de quartier, des pâtisseries fraîches et une terrasse pour ralentir le temps.",
+  "tagline_ar": "مقهى الحي، حلويات طازجة وتراس يمنحك وقتاً أبطأ.",
+  "about_fr": "Niché au cœur d'Alger, Cafétéria - Champs Élysées est l'adresse idéale pour une pause gourmande. On y vient pour l'espresso soigné, les pâtisseries fraîches et une ambiance chaleureuse qui invite à rester un peu plus longtemps.",
+  "about_ar": "في قلب الجزائر العاصمة، يمثّل Cafétéria - Champs Élysées العنوان المثالي لاستراحة لذيذة؛ قهوة محضّرة بعناية، حلويات طازجة وجو دافئ يدعوك للبقاء أطول.",
+  "menu": {
+    "categories": [
+      {
+        "key": "hot",
+        "label_fr": "Chauds",
+        "label_ar": "ساخنة",
+        "items": [
+          {
+            "name_fr": "Espresso",
+            "name_ar": "إسبريسو",
+            "price": 100,
+            "description_fr": "Court, intense, torréfaction locale.",
+            "description_ar": "قصير، مركّز، تحميص محلي.",
+            "sizes": [
+              {
+                "label_fr": "Normal",
+                "label_ar": "عادي",
+                "price": 100
+              },
+              {
+                "label_fr": "Grand",
+                "label_ar": "كبير",
+                "price": 200
+              }
+            ]
+          },
+          {
+            "name_fr": "Café crème",
+            "name_ar": "قهوة بالحليب",
+            "price": 150,
+            "description_fr": "Lait micro-moussé, arôme de noisette.",
+            "description_ar": "حليب رغوي، نكهة البندق.",
+            "sizes": [
+              {
+                "label_fr": "Normal",
+                "label_ar": "عادي",
+                "price": 150
+              },
+              {
+                "label_fr": "Grand",
+                "label_ar": "كبير",
+                "price": 250
+              }
+            ]
+          },
+          {
+            "name_fr": "Cappuccino",
+            "name_ar": "كابتشينو",
+            "price": 250,
+            "description_fr": "Mousse onctueuse et cacao amer.",
+            "description_ar": "رغوة ناعمة وكاكاو مر.",
+            "sizes": [
+              {
+                "label_fr": "Normal",
+                "label_ar": "عادي",
+                "price": 250
+              },
+              {
+                "label_fr": "Grand",
+                "label_ar": "كبير",
+                "price": 350
+              }
+            ]
+          },
+          {
+            "name_fr": "Café turc",
+            "name_ar": "قهوة تركية",
+            "price": 120,
+            "description_fr": "Préparé à la casserole, cardamome.",
+            "description_ar": "محضّرة في الكنكة مع الهيل.",
+            "sizes": [
+              {
+                "label_fr": "Normal",
+                "label_ar": "عادي",
+                "price": 120
+              },
+              {
+                "label_fr": "Grand",
+                "label_ar": "كبير",
+                "price": 220
+              }
+            ]
+          },
+          {
+            "name_fr": "Chocolat chaud",
+            "name_ar": "شوكولاتة ساخنة",
+            "price": 300,
+            "description_fr": "Chocolat noir fondu, crème fraîche.",
+            "description_ar": "شوكولاتة داكنة ذائبة مع كريمة.",
+            "sizes": [
+              {
+                "label_fr": "Normal",
+                "label_ar": "عادي",
+                "price": 300
+              },
+              {
+                "label_fr": "Grand",
+                "label_ar": "كبير",
+                "price": 400
+              }
+            ]
+          },
+          {
+            "name_fr": "Thé à la menthe",
+            "name_ar": "شاي بالنعناع",
+            "price": 150,
+            "description_fr": "Thé vert et menthe fraîche.",
+            "description_ar": "شاي أخضر ونعناع طازج.",
+            "sizes": [
+              {
+                "label_fr": "Normal",
+                "label_ar": "عادي",
+                "price": 150
+              },
+              {
+                "label_fr": "Grand",
+                "label_ar": "كبير",
+                "price": 250
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "cold",
+        "label_fr": "Froids",
+        "label_ar": "باردة",
+        "items": [
+          {
+            "name_fr": "Eau minérale",
+            "name_ar": "مياه معدنية",
+            "price": 50,
+            "description_fr": "Bouteille 50 cl, fraîche.",
+            "description_ar": "قارورة 50 سل، باردة.",
+            "sizes": [
+              {
+                "label_fr": "Normal",
+                "label_ar": "عادي",
+                "price": 50
+              },
+              {
+                "label_fr": "Grand",
+                "label_ar": "كبير",
+                "price": 150
+              }
+            ]
+          },
+          {
+            "name_fr": "Citronnade maison",
+            "name_ar": "ليموناضة منزلية",
+            "price": 250,
+            "description_fr": "Citron pressé, menthe, un peu de miel.",
+            "description_ar": "ليمون طازج، نعناع وقليل من العسل.",
+            "sizes": [
+              {
+                "label_fr": "Normal",
+                "label_ar": "عادي",
+                "price": 250
+              },
+              {
+                "label_fr": "Grand",
+                "label_ar": "كبير",
+                "price": 350
+              }
+            ]
+          },
+          {
+            "name_fr": "Jus d'orange frais",
+            "name_ar": "عصير برتقال طازج",
+            "price": 300,
+            "description_fr": "Pressé à la commande.",
+            "description_ar": "يُعصر عند الطلب.",
+            "sizes": [
+              {
+                "label_fr": "Normal",
+                "label_ar": "عادي",
+                "price": 300
+              },
+              {
+                "label_fr": "Grand",
+                "label_ar": "كبير",
+                "price": 400
+              }
+            ]
+          },
+          {
+            "name_fr": "Iced latte",
+            "name_ar": "آيس لاتيه",
+            "price": 350,
+            "description_fr": "Espresso, lait froid, glace pilée.",
+            "description_ar": "إسبريسو، حليب بارد وثلج مجروش.",
+            "sizes": [
+              {
+                "label_fr": "Normal",
+                "label_ar": "عادي",
+                "price": 350
+              },
+              {
+                "label_fr": "Grand",
+                "label_ar": "كبير",
+                "price": 450
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "sweet",
+        "label_fr": "Douceurs",
+        "label_ar": "حلويات",
+        "items": [
+          {
+            "name_fr": "Tarte aux pommes",
+            "name_ar": "تارت التفاح",
+            "price": 300,
+            "description_fr": "Pommes caramélisées, pâte sablée.",
+            "description_ar": "تفاح بالكراميل وعجينة رملية."
+          },
+          {
+            "name_fr": "Millefeuille",
+            "name_ar": "ميل فوي",
+            "price": 320,
+            "description_fr": "Crème pâtissière vanillée.",
+            "description_ar": "كريمة باتيسيير بالفانيليا."
+          },
+          {
+            "name_fr": "Croissant pur beurre",
+            "name_ar": "كرواسون بالزبدة",
+            "price": 90,
+            "description_fr": "Feuilleté doré, sorti du four le matin.",
+            "description_ar": "مورّق ذهبي يخرج من الفرن صباحاً."
+          },
+          {
+            "name_fr": "Pain au chocolat",
+            "name_ar": "بان أو شوكولا",
+            "price": 110,
+            "description_fr": "Deux barres de chocolat noir.",
+            "description_ar": "قطعتا شوكولاتة داكنة."
+          },
+          {
+            "name_fr": "Cheesecake",
+            "name_ar": "تشيز كيك",
+            "price": 350,
+            "description_fr": "Base biscuitée, coulis de fruits rouges.",
+            "description_ar": "قاعدة بسكويت مع صوص الفواكه الحمراء."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Espresso",
+      "label_ar": "إسبريسو",
+      "icon": "cup",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Pâtisseries",
+      "label_ar": "حلويات",
+      "icon": "cake",
+      "cls": ""
+    },
+    {
+      "label_fr": "Notre terrasse",
+      "label_ar": "تراسنا",
+      "icon": "terrace",
+      "cls": ""
+    },
+    {
+      "label_fr": "Grains de spécialité",
+      "label_ar": "حبوب مختصة",
+      "icon": "beans",
+      "cls": ""
+    },
+    {
+      "label_fr": "Intérieur cosy",
+      "label_ar": "ديكور دافئ",
+      "icon": "lamp",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Douceurs",
+      "label_ar": "لذائذ",
+      "icon": "croissant",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "sites/cafes.json",
+    "raw_name": "Cafétéria - Champs Élysées"
+  },
+  "folder": "cafe-05-cafeteria-champs-elysees"
+}

@@ -1,0 +1,184 @@
+{
+  "slug": "restaurant-club-des-pins",
+  "kind": "restaurant",
+  "template": "restaurant",
+  "name": "Restaurant club des pins",
+  "name_fr": "Restaurant club des pins",
+  "name_ar": "Restaurant club des pins",
+  "category_fr": "Restaurant",
+  "category_ar": "مطعم",
+  "cuisine_fr": "Restaurant",
+  "cuisine_ar": "مطعم",
+  "phone": null,
+  "whatsapp": null,
+  "address": "station d’essence, N 11",
+  "address_fr": "station d’essence, N 11",
+  "address_ar": "station d’essence, N 11",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+club+des+pins+station+d%E2%80%99essence%2C+N+11",
+  "rating": 4.7,
+  "reviews": 3,
+  "price_range": null,
+  "opens": null,
+  "closes": null,
+  "hours_fr": "Ferme à 02:00",
+  "hours_ar": "يغلق على 02:00",
+  "quote": null,
+  "palette": 5,
+  "tagline_fr": "Cuisine de tous les jours, préparée avec soin et servie avec le sourire.",
+  "tagline_ar": "مطبخ يومي يُحضّر بعناية ويُقدّم بابتسامة.",
+  "about_fr": "Restaurant club des pins cultive l'art de recevoir autour d'une cuisine faite maison généreuse : des recettes maîtrisées, un service attentionné et une table pensée pour les familles comme pour les repas entre amis.",
+  "about_ar": "يحتفي Restaurant club des pins بفن الاستقبال حول المطبخ المنزلي سخية: وصفات متقنة وخدمة راقية ومائدة صُمّمت للعائلات ولقاءات الأصدقاء.",
+  "menu": {
+    "categories": [
+      {
+        "key": "entrees",
+        "label_fr": "Entrées",
+        "label_ar": "المقبلات",
+        "items": [
+          {
+            "name_fr": "Assiette de crudités",
+            "name_ar": "طبق خضار طازجة",
+            "price": 400,
+            "description_fr": "Légumes croquants et sauce aux herbes.",
+            "description_ar": "خضار مقرمشة مع صلصة الأعشاب."
+          },
+          {
+            "name_fr": "Salade composée",
+            "name_ar": "سلطة مشكلة",
+            "price": 500,
+            "description_fr": "Crudités fraîches et vinaigrette maison.",
+            "description_ar": "خضار طازجة وصلصة منزلية."
+          },
+          {
+            "name_fr": "Soupe du jour",
+            "name_ar": "شوربة اليوم",
+            "price": 450,
+            "description_fr": "Légumes du marché, préparée le matin.",
+            "description_ar": "خضار السوق تحضر في الصباح."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Grillades mixtes",
+            "name_ar": "مشويات مشكلة",
+            "price": 1500,
+            "description_fr": "Viandes grillées, frites et salade.",
+            "description_ar": "لحوم مشوية مع بطاطس وسلطة."
+          },
+          {
+            "name_fr": "Plat du jour",
+            "name_ar": "طبق اليوم",
+            "price": 1000,
+            "description_fr": "Selon le marché, servi avec salade.",
+            "description_ar": "حسب السوق، يُقدّم مع سلطة."
+          },
+          {
+            "name_fr": "Pâtes fraîches",
+            "name_ar": "معكرونة طازجة",
+            "price": 900,
+            "description_fr": "Sauce tomate basilic ou crème.",
+            "description_ar": "صوص طماطم بالريحان أو كريمة."
+          },
+          {
+            "name_fr": "Burger maison",
+            "name_ar": "برغر منزلي",
+            "price": 850,
+            "description_fr": "Pain brioché, viande hachée, frites.",
+            "description_ar": "خبز بريوش، لحم مفروم وبطاطس."
+          },
+          {
+            "name_fr": "Poulet rôti",
+            "name_ar": "دجاج مشوي",
+            "price": 1100,
+            "description_fr": "Poulet mariné, grillé aux herbes.",
+            "description_ar": "دجاج متبل مشوي بالأعشاب."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Tiramisu",
+            "name_ar": "تيراميسو",
+            "price": 380,
+            "description_fr": "Mascarpone, café et cacao.",
+            "description_ar": "ماسكربوني وقهوة وكاكاو."
+          },
+          {
+            "name_fr": "Crème brûlée",
+            "name_ar": "كريم بروليه",
+            "price": 350,
+            "description_fr": "Crème vanillée, fine croûte caramélisée.",
+            "description_ar": "كريمة فانيليا مع سكر مكرمل."
+          },
+          {
+            "name_fr": "Salade de fruits",
+            "name_ar": "سلطة فواكه",
+            "price": 300,
+            "description_fr": "Fruits frais de saison.",
+            "description_ar": "فواكه طازجة موسمية."
+          },
+          {
+            "name_fr": "Tarte aux pommes",
+            "name_ar": "تارت التفاح",
+            "price": 300,
+            "description_fr": "Pommes caramélisées, pâte sablée.",
+            "description_ar": "تفاح بالكراميل وعجينة رملية."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Plat du jour",
+      "label_ar": "طبق اليوم",
+      "icon": "cloche",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Fait maison",
+      "label_ar": "منزلي الصنع",
+      "icon": "plate",
+      "cls": ""
+    },
+    {
+      "label_fr": "Salle conviviale",
+      "label_ar": "قاعة ودية",
+      "icon": "lamp",
+      "cls": ""
+    },
+    {
+      "label_fr": "Douceurs",
+      "label_ar": "حلويات",
+      "icon": "cake",
+      "cls": ""
+    },
+    {
+      "label_fr": "Terrasse",
+      "label_ar": "التراس",
+      "icon": "terrace",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Produits du marché",
+      "label_ar": "منتجات السوق",
+      "icon": "tagine",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Restaurant club des pins",
+    "cuisine_key": "generic"
+  },
+  "folder": "restaurant-31-restaurant-club-des-pins"
+}

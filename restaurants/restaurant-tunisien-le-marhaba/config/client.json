@@ -1,0 +1,184 @@
+{
+  "slug": "restaurant-tunisien-le-marhaba",
+  "kind": "restaurant",
+  "template": "restaurant",
+  "name": "Restaurant tunisien Le Marhaba",
+  "name_fr": "Restaurant tunisien Le Marhaba",
+  "name_ar": "Restaurant tunisien Le Marhaba",
+  "category_fr": "Tunisienne",
+  "category_ar": "مطبخ تونسي",
+  "cuisine_fr": "Tunisienne",
+  "cuisine_ar": "مطبخ تونسي",
+  "phone": null,
+  "whatsapp": null,
+  "address": "Q3H5+58F, Pl. Emir Abdelkader",
+  "address_fr": "Q3H5+58F, Pl. Emir Abdelkader",
+  "address_ar": "Q3H5+58F, Pl. Emir Abdelkader",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+tunisien+Le+Marhaba+Q3H5%2B58F%2C+Pl.+Emir+Abdelkader",
+  "rating": 4.7,
+  "reviews": 52,
+  "price_range": "1 000–3 000 DA",
+  "opens": "09:00",
+  "closes": null,
+  "hours_fr": "Ouvre à 09:00",
+  "hours_ar": "يفتح على 09:00",
+  "quote": "Très bien accueilli et agréable de découvrir la cuisine de nos frères 🇹🇳",
+  "palette": 2,
+  "tagline_fr": "Les saveurs de la Tunisie : épices, ojja et couscous parfumé.",
+  "tagline_ar": "نكهات تونس: توابل وعجة وكسكس معطر.",
+  "about_fr": "À deux pas de Q3H5+58F, Pl. Emir Abdelkader, Restaurant tunisien Le Marhaba rassemble les habitués autour de sa cuisine tunisienne épicée. Une maison où l'on prend le temps de bien manger, simplement et avec le sourire.",
+  "about_ar": "على مقربة من Q3H5+58F, Pl. Emir Abdelkader، يجمع Restaurant tunisien Le Marhaba روّاده حول المطبخ التونسي الغني بالتوابل؛ بيت يمنحك الوقت للأكل الجيد ببساطة وبابتسامة.",
+  "menu": {
+    "categories": [
+      {
+        "key": "entrees",
+        "label_fr": "Entrées",
+        "label_ar": "المقبلات",
+        "items": [
+          {
+            "name_fr": "Chorba tunisienne",
+            "name_ar": "شوربة تونسية",
+            "price": 450,
+            "description_fr": "Soupe épicée aux légumes et viande.",
+            "description_ar": "شوربة حارة بالخضار واللحم."
+          },
+          {
+            "name_fr": "Felfel mehchi",
+            "name_ar": "فلفل محشي",
+            "price": 550,
+            "description_fr": "Poivrons farcis à la viande épicée.",
+            "description_ar": "فلفل محشو بلحم متبل."
+          },
+          {
+            "name_fr": "Salade tunisienne",
+            "name_ar": "سلطة تونسية",
+            "price": 450,
+            "description_fr": "Tomate, concombre, poivron et thon.",
+            "description_ar": "طماطم وخيار وفلفل وتونة."
+          },
+          {
+            "name_fr": "Brik à l'œuf",
+            "name_ar": "بريك بالبيض",
+            "price": 350,
+            "description_fr": "Feuille fine croustillante, œuf et thon.",
+            "description_ar": "ورقة مقرمشة مع بيض وتونة."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Kamounia",
+            "name_ar": "كمونية",
+            "price": 1100,
+            "description_fr": "Viande mijotée au cumin, sauce riche.",
+            "description_ar": "لحم مطهو مع كمون في صلصة غنية."
+          },
+          {
+            "name_fr": "Plat du jour",
+            "name_ar": "طبق اليوم",
+            "price": 1000,
+            "description_fr": "Selon le marché, servi avec salade.",
+            "description_ar": "حسب السوق، يُقدّم مع سلطة."
+          },
+          {
+            "name_fr": "Couscous tunisien épicé",
+            "name_ar": "كسكس تونسي حار",
+            "price": 1200,
+            "description_fr": "Semoule fine, sauce pimentée et viande.",
+            "description_ar": "كسكس رقيق مع صلصة حارة ولحم."
+          },
+          {
+            "name_fr": "Ojja aux merguez",
+            "name_ar": "عجة بالمرقاز",
+            "price": 1000,
+            "description_fr": "Œufs pochés dans une sauce tomate pimentée.",
+            "description_ar": "بيض في صلصة طماطم حارة."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Zlabia",
+            "name_ar": "زلابية",
+            "price": 250,
+            "description_fr": "Beignets dorés au miel.",
+            "description_ar": "زلابية ذهبية بالعسل."
+          },
+          {
+            "name_fr": "Thé à la menthe",
+            "name_ar": "شاي بالنعناع",
+            "price": 150,
+            "description_fr": "Thé vert et menthe fraîche.",
+            "description_ar": "شاي أخضر ونعناع طازج."
+          },
+          {
+            "name_fr": "Makroudh",
+            "name_ar": "مقروض",
+            "price": 250,
+            "description_fr": "Dattes, semoule et miel.",
+            "description_ar": "تمر وسميد وعسل."
+          },
+          {
+            "name_fr": "Bambalouni",
+            "name_ar": "بمبالوني",
+            "price": 200,
+            "description_fr": "Beignet tunisien au sucre.",
+            "description_ar": "سفنج تونسي بالسكر."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Couscous épicé",
+      "label_ar": "كسكس بالتوابل",
+      "icon": "tagine",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Ojja maison",
+      "label_ar": "عجة منزلية",
+      "icon": "cloche",
+      "cls": ""
+    },
+    {
+      "label_fr": "Pâtisseries tunisiennes",
+      "label_ar": "حلويات تونسية",
+      "icon": "cake",
+      "cls": ""
+    },
+    {
+      "label_fr": "Salle chaleureuse",
+      "label_ar": "قاعة دافئة",
+      "icon": "lamp",
+      "cls": ""
+    },
+    {
+      "label_fr": "Terrasse",
+      "label_ar": "التراس",
+      "icon": "terrace",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Thé à la menthe",
+      "label_ar": "شاي بالنعناع",
+      "icon": "cup",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Restaurant tunisien Le Marhaba",
+    "cuisine_key": "tunisian"
+  },
+  "folder": "restaurant-11-restaurant-tunisien-le-marhaba"
+}

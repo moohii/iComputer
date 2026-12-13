@@ -1,0 +1,191 @@
+{
+  "slug": "le-petit-pecheur-baba-aarodj",
+  "kind": "restaurant",
+  "template": "restaurant",
+  "name": "Le Petit Pêcheur Baba aarodj Restaurant",
+  "name_fr": "Le Petit Pêcheur Baba aarodj Restaurant",
+  "name_ar": "Le Petit Pêcheur Baba aarodj Restaurant",
+  "category_fr": "Fruits de mer",
+  "category_ar": "مأكولات بحرية",
+  "cuisine_fr": "Fruits de mer",
+  "cuisine_ar": "مأكولات بحرية",
+  "phone": null,
+  "whatsapp": null,
+  "address": "Q3P4+2H",
+  "address_fr": "Q3P4+2H",
+  "address_ar": "Q3P4+2H",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Petit+P%C3%AAcheur+Baba+aarodj+Restaurant+Q3P4%2B2H",
+  "rating": 4.1,
+  "reviews": 281,
+  "price_range": "1 000–2 000 DA",
+  "opens": null,
+  "closes": null,
+  "hours_fr": "Horaires variables",
+  "hours_ar": "مواعيد متغيرة",
+  "quote": "De la cuisine des familles,sans chichi mais avec une cuisine excellente",
+  "palette": 3,
+  "tagline_fr": "Du port à la table : poissons frais et fruits de mer préparés simplement.",
+  "tagline_ar": "من الميناء إلى المائدة: سمك طازج ومأكولات بحرية تُحضّر ببساطة.",
+  "about_fr": "Avec sa salle chaleureuse, Le Petit Pêcheur Baba aarodj Restaurant propose une vraie pause gourmande à Alger : une poissons frais et fruits de mer faite maison, des portions honnêtes et un service qui connaît ses clients.",
+  "about_ar": "بقاعته الدافئة، يمنحك Le Petit Pêcheur Baba aarodj Restaurant استراحة لذيذة حقيقية في الجزائر: السمك الطازج والمأكولات البحرية منزلية وكميات سخية وخدمة تعرف زبائنها.",
+  "menu": {
+    "categories": [
+      {
+        "key": "entrees",
+        "label_fr": "Entrées",
+        "label_ar": "المقبلات",
+        "items": [
+          {
+            "name_fr": "Assiette de crudités",
+            "name_ar": "طبق خضار طازجة",
+            "price": 450,
+            "description_fr": "Légumes croquants du marché.",
+            "description_ar": "خضار مقرمشة من السوق."
+          },
+          {
+            "name_fr": "Soupe de poissons",
+            "name_ar": "شوربة سمك",
+            "price": 800,
+            "description_fr": "Poissons du marché, safran et rouille.",
+            "description_ar": "سمك السوق مع الزعفران."
+          },
+          {
+            "name_fr": "Salade de la mer",
+            "name_ar": "سلطة البحر",
+            "price": 700,
+            "description_fr": "Crevettes, calamars et crudités fraîches.",
+            "description_ar": "قمرون وحبار وخضار طازجة."
+          },
+          {
+            "name_fr": "Calamars marinés",
+            "name_ar": "حبار متبل",
+            "price": 900,
+            "description_fr": "Marinade au citron et aux herbes.",
+            "description_ar": "تتبيلة بالليمون والأعشاب."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Crevettes sautées",
+            "name_ar": "قمرون مقلي",
+            "price": 1600,
+            "description_fr": "Ail, persil et huile d'olive.",
+            "description_ar": "قمرون مع ثوم ومعدنوس وزيت زيتون."
+          },
+          {
+            "name_fr": "Plateau de fruits de mer",
+            "name_ar": "طبق مأكولات بحرية",
+            "price": 2400,
+            "description_fr": "Le meilleur du marché, pour deux personnes.",
+            "description_ar": "أفضل ما في السوق، لشخصين."
+          },
+          {
+            "name_fr": "Poisson du jour",
+            "name_ar": "سمك اليوم",
+            "price": 1700,
+            "description_fr": "Selon la pêche du matin, sauce au choix.",
+            "description_ar": "حسب صيد الصباح مع صلصة من اختيارك."
+          },
+          {
+            "name_fr": "Sardines frites",
+            "name_ar": "سردين مقلي",
+            "price": 800,
+            "description_fr": "Sardines fraîches, frites maison et salade.",
+            "description_ar": "سردين طازج مع بطاطس منزلية وسلطة."
+          },
+          {
+            "name_fr": "Dorade grillée",
+            "name_ar": "دوراد مشوية",
+            "price": 1800,
+            "description_fr": "Poisson entier grillé, citron et olives.",
+            "description_ar": "سمكة كاملة مشوية مع ليمون وزيتون."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Salade de fruits",
+            "name_ar": "سلطة فواكه",
+            "price": 350,
+            "description_fr": "Fruits frais de saison.",
+            "description_ar": "فواكه طازجة موسمية."
+          },
+          {
+            "name_fr": "Tarte aux pommes",
+            "name_ar": "تارت التفاح",
+            "price": 300,
+            "description_fr": "Pommes caramélisées, pâte sablée.",
+            "description_ar": "تفاح بالكراميل وعجينة رملية."
+          },
+          {
+            "name_fr": "Crème brûlée",
+            "name_ar": "كريم بروليه",
+            "price": 350,
+            "description_fr": "Crème vanillée, fine croûte caramélisée.",
+            "description_ar": "كريمة فانيليا مع طبقة سكر مكرمل."
+          },
+          {
+            "name_fr": "Glace artisanale",
+            "name_ar": "مثلجات منزلية",
+            "price": 300,
+            "description_fr": "Parfums de saison, préparée sur place.",
+            "description_ar": "نكهات موسمية تحضر في المكان."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Poisson du jour",
+      "label_ar": "سمك اليوم",
+      "icon": "fish",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Fruits de mer",
+      "label_ar": "مأكولات بحرية",
+      "icon": "plate",
+      "cls": ""
+    },
+    {
+      "label_fr": "Grillades du port",
+      "label_ar": "مشويات الميناء",
+      "icon": "cloche",
+      "cls": ""
+    },
+    {
+      "label_fr": "Terrasse face au port",
+      "label_ar": "تراس مطل على الميناء",
+      "icon": "terrace",
+      "cls": ""
+    },
+    {
+      "label_fr": "Douceurs",
+      "label_ar": "حلويات",
+      "icon": "cake",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Produits frais",
+      "label_ar": "منتجات طازجة",
+      "icon": "tagine",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Le Petit Pêcheur Baba aarodj Restaurant",
+    "cuisine_key": "sea"
+  },
+  "folder": "restaurant-23-le-petit-pecheur-baba-aarodj"
+}

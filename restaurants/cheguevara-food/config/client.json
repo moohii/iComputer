@@ -1,0 +1,191 @@
+{
+  "slug": "cheguevara-food",
+  "kind": "fast-food",
+  "template": "fast-food",
+  "name": "Cheguevara food",
+  "name_fr": "Cheguevara food",
+  "name_ar": "Cheguevara food",
+  "category_fr": "Pizza",
+  "category_ar": "بيتزا",
+  "cuisine_fr": "Pizza",
+  "cuisine_ar": "بيتزا",
+  "phone": null,
+  "whatsapp": null,
+  "address": null,
+  "address_fr": "Alger Centre, Alger",
+  "address_ar": "وسط الجزائر العاصمة",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Cheguevara+food+Alger+Centre%2C+Alger",
+  "rating": 4.0,
+  "reviews": 4,
+  "price_range": null,
+  "opens": null,
+  "closes": null,
+  "hours_fr": "Horaires variables",
+  "hours_ar": "مواعيد متغيرة",
+  "quote": null,
+  "palette": 1,
+  "tagline_fr": "Le goût du four et de la grillade, servi vite et généreusement.",
+  "tagline_ar": "نكهة الفرن والمشاوي، تُقدّم بسرعة وبسخاء.",
+  "about_fr": "Cheguevara food cultive l'art de recevoir autour d'une pizzas et restauration rapide généreuse : des recettes maîtrisées, un service attentionné et une table pensée pour les familles comme pour les repas entre amis.",
+  "about_ar": "يحتفي Cheguevara food بفن الاستقبال حول البيتزا والأكل السريع سخية: وصفات متقنة وخدمة راقية ومائدة صُمّمت للعائلات ولقاءات الأصدقاء.",
+  "menu": {
+    "categories": [
+      {
+        "key": "pizzas",
+        "label_fr": "Pizzas",
+        "label_ar": "بيتزا",
+        "items": [
+          {
+            "name_fr": "Pizza 4 fromages",
+            "name_ar": "بيتزا 4 أجبان",
+            "price": 1000,
+            "description_fr": "Mozzarella, bleu, chèvre et parmesan.",
+            "description_ar": "موزاريلا وجبن أزرق وماعز وبارميزان."
+          },
+          {
+            "name_fr": "Pizza fruits de mer",
+            "name_ar": "بيتزا مأكولات بحرية",
+            "price": 1200,
+            "description_fr": "Crevettes, calamars et mozzarella.",
+            "description_ar": "قمرون وحبار وموزاريلا."
+          },
+          {
+            "name_fr": "Pizza végétarienne",
+            "name_ar": "بيتزا نباتية",
+            "price": 800,
+            "description_fr": "Légumes grillés du marché et mozzarella.",
+            "description_ar": "خضار مشوية من السوق وموزاريلا."
+          },
+          {
+            "name_fr": "Pizza poulet barbecue",
+            "name_ar": "بيتزا دجاج باربكيو",
+            "price": 1100,
+            "description_fr": "Poulet grillé, sauce barbecue, mozzarella.",
+            "description_ar": "دجاج مشوي مع صلصة باربكيو وموزاريلا."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Tacos maison",
+            "name_ar": "طاكوس منزلي",
+            "price": 900,
+            "description_fr": "Poulet mariné, fromage fondu et frites.",
+            "description_ar": "دجاج متبل مع جبن ذائب وبطاطس."
+          },
+          {
+            "name_fr": "Sandwich poulet grillé",
+            "name_ar": "سندويش دجاج مشوي",
+            "price": 650,
+            "description_fr": "Poulet grillé, salade et sauce maison.",
+            "description_ar": "دجاج مشوي مع سلطة وصلصة منزلية."
+          },
+          {
+            "name_fr": "Nuggets maison",
+            "name_ar": "ناغتس منزلي",
+            "price": 700,
+            "description_fr": "Poulet croustillant, sauce au choix.",
+            "description_ar": "دجاج مقرمش مع صلصة من اختيارك."
+          },
+          {
+            "name_fr": "Frites maison",
+            "name_ar": "بطاطس منزلية",
+            "price": 350,
+            "description_fr": "Frites fraîches, sel de mer.",
+            "description_ar": "بطاطس طازجة مع ملح البحر."
+          },
+          {
+            "name_fr": "Burger maison",
+            "name_ar": "برغر منزلي",
+            "price": 850,
+            "description_fr": "Pain brioché, viande hachée, frites.",
+            "description_ar": "خبز بريوش، لحم مفروم وبطاطس."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Fondant au chocolat",
+            "name_ar": "فوندان الشوكولاتة",
+            "price": 350,
+            "description_fr": "Cœur coulant, glace vanille.",
+            "description_ar": "قلب ذائب مع مثلجات الفانيليا."
+          },
+          {
+            "name_fr": "Jus d'orange frais",
+            "name_ar": "عصير برتقال طازج",
+            "price": 300,
+            "description_fr": "Pressé à la commande.",
+            "description_ar": "يُعصر عند الطلب."
+          },
+          {
+            "name_fr": "Citronnade maison",
+            "name_ar": "ليموناضة منزلية",
+            "price": 250,
+            "description_fr": "Citron pressé, menthe et miel.",
+            "description_ar": "ليمون طازج ونعناع وعسل."
+          },
+          {
+            "name_fr": "Tiramisu",
+            "name_ar": "تيراميسو",
+            "price": 380,
+            "description_fr": "Mascarpone, café et cacao.",
+            "description_ar": "ماسكربوني وقهوة وكاكاو."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Pizzas au four",
+      "label_ar": "بيتزا في الفرن",
+      "icon": "pizza",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Burgers généreux",
+      "label_ar": "برغر سخي",
+      "icon": "cloche",
+      "cls": ""
+    },
+    {
+      "label_fr": "Frites maison",
+      "label_ar": "بطاطس منزلية",
+      "icon": "plate",
+      "cls": ""
+    },
+    {
+      "label_fr": "Jus frais",
+      "label_ar": "عصائر طازجة",
+      "icon": "cup",
+      "cls": ""
+    },
+    {
+      "label_fr": "Ambiance",
+      "label_ar": "الأجواء",
+      "icon": "lamp",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Douceurs",
+      "label_ar": "حلويات",
+      "icon": "cake",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Cheguevara food",
+    "cuisine_key": "fast"
+  },
+  "folder": "fast-food-02-cheguevara-food"
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "restaurant-darna",
+  "kind": "restaurant",
+  "template": "restaurant",
+  "name": "Restaurant DARNA",
+  "name_fr": "Restaurant DARNA",
+  "name_ar": "Restaurant DARNA",
+  "category_fr": "Plats familiaux",
+  "category_ar": "أطباق عائلية",
+  "cuisine_fr": "Plats familiaux",
+  "cuisine_ar": "أطباق عائلية",
+  "phone": null,
+  "whatsapp": null,
+  "address": "15 Rue Abderrahmane Arbadji",
+  "address_fr": "15 Rue Abderrahmane Arbadji",
+  "address_ar": "15 Rue Abderrahmane Arbadji",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+DARNA+15+Rue+Abderrahmane+Arbadji",
+  "rating": 4.6,
+  "reviews": 23,
+  "price_range": "1–1 000 DA",
+  "opens": "11:30",
+  "closes": null,
+  "hours_fr": "Ouvre à 11:30",
+  "hours_ar": "يفتح على 11:30",
+  "quote": "Très bon accueil services parfait Repas excellent",
+  "palette": 4,
+  "tagline_fr": "Couscous, tajines et douceurs traditionnelles au cœur de la Casbah.",
+  "tagline_ar": "كسكس وطواجن وحلويات تقليدية في قلب القصبة.",
+  "about_fr": "Niché au cœur d'Alger, Restaurant DARNA est l'adresse idéale pour découvrir cuisine algérienne familiale. On y vient pour des plats préparés à la commande, des produits frais du marché et un accueil qui donne envie de revenir.",
+  "about_ar": "في قلب الجزائر العاصمة، يمثّل Restaurant DARNA العنوان المثالي لاكتشاف المطبخ الجزائري العائلي؛ أطباق تُحضّر عند الطلب بمنتجات طازجة من السوق واستقبال يدعوك للعودة.",
+  "menu": {
+    "categories": [
+      {
+        "key": "entrees",
+        "label_fr": "Entrées",
+        "label_ar": "المقبلات",
+        "items": [
+          {
+            "name_fr": "Salade mechouia",
+            "name_ar": "سلطة مشوية",
+            "price": 500,
+            "description_fr": "Poivrons et tomates grillés au feu.",
+            "description_ar": "فلفل وطماطم مشوية على النار."
+          },
+          {
+            "name_fr": "Salade algérienne",
+            "name_ar": "سلطة جزائرية",
+            "price": 400,
+            "description_fr": "Tomate, concombre, oignon et olives.",
+            "description_ar": "طماطم، خيار، بصل وزيتون."
+          },
+          {
+            "name_fr": "Chorba frik",
+            "name_ar": "شوربة فريك",
+            "price": 500,
+            "description_fr": "Soupe traditionnelle à la viande et au blé vert.",
+            "description_ar": "شوربة تقليدية باللحم والقمح الأخضر."
+          },
+          {
+            "name_fr": "Bourek au fromage",
+            "name_ar": "بوراك بالجبن",
+            "price": 300,
+            "description_fr": "Feuille croustillante, fromage fondant.",
+            "description_ar": "ورقة مقرمشة وجبن ذائب."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Chakhchoukha",
+            "name_ar": "شخشوخة",
+            "price": 1100,
+            "description_fr": "Semoule, sauce pimentée et viande tendre.",
+            "description_ar": "فتات بالصلصة الحارة واللحم الطري."
+          },
+          {
+            "name_fr": "Plat du jour",
+            "name_ar": "طبق اليوم",
+            "price": 1000,
+            "description_fr": "Selon le marché, servi avec salade.",
+            "description_ar": "حسب السوق، يُقدّم مع سلطة."
+          },
+          {
+            "name_fr": "Couscous traditionnel",
+            "name_ar": "كسكس تقليدي",
+            "price": 1200,
+            "description_fr": "Semoule fine, légumes du marché et viande au choix.",
+            "description_ar": "كسكس رقيق، خضار السوق ولحم حسب الاختيار."
+          },
+          {
+            "name_fr": "Tajine poulet aux olives",
+            "name_ar": "طاجين دجاج بالزيتون",
+            "price": 1100,
+            "description_fr": "Poulet mijoté, olives vertes et citron confit.",
+            "description_ar": "دجاج مطهو ببطء مع زيتون أخضر وليمون مخلل."
+          },
+          {
+            "name_fr": "Loubia maison",
+            "name_ar": "لوبيا منزلية",
+            "price": 800,
+            "description_fr": "Haricots blancs mijotés comme à la maison.",
+            "description_ar": "لوبيا بيضاء مطهية على طريقة البيت."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Makroud",
+            "name_ar": "مقروط",
+            "price": 250,
+            "description_fr": "Dattes et semoule, miel et cannelle.",
+            "description_ar": "تمر وسميد مع عسل وقرفة."
+          },
+          {
+            "name_fr": "Kalb el louz",
+            "name_ar": "قلب اللوز",
+            "price": 300,
+            "description_fr": "Gâteau fondant au sirop d'amandes.",
+            "description_ar": "حلوى لوزية طرية في الشربات."
+          },
+          {
+            "name_fr": "Zlabia",
+            "name_ar": "زلابية",
+            "price": 250,
+            "description_fr": "Beignets dorés au miel.",
+            "description_ar": "زلابية ذهبية بالعسل."
+          },
+          {
+            "name_fr": "Assida beurre et miel",
+            "name_ar": "عصيدة بالزبدة والعسل",
+            "price": 350,
+            "description_fr": "Semoule chaude, beurre fondu et miel.",
+            "description_ar": "سميد ساخن مع زبدة ذائبة وعسل."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Tajine de la maison",
+      "label_ar": "طاجين البيت",
+      "icon": "tagine",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Couscous traditionnel",
+      "label_ar": "كسكس تقليدي",
+      "icon": "cloche",
+      "cls": ""
+    },
+    {
+      "label_fr": "Salle familiale",
+      "label_ar": "قاعة عائلية",
+      "icon": "lamp",
+      "cls": ""
+    },
+    {
+      "label_fr": "Douceurs orientales",
+      "label_ar": "حلويات شرقية",
+      "icon": "cake",
+      "cls": ""
+    },
+    {
+      "label_fr": "Terrasse",
+      "label_ar": "التراس",
+      "icon": "terrace",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Produits du marché",
+      "label_ar": "منتجات السوق",
+      "icon": "plate",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Restaurant DARNA",
+    "cuisine_key": "algerian"
+  },
+  "folder": "restaurant-07-restaurant-darna"
+}

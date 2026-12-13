@@ -13,6 +13,9 @@
 .wc-demo-card[data-demo="restaurant"] .wc-demo-thumb,
 .wc-stage[data-demo="restaurant"] { --demo-accent: var(--accent); --demo-soft: var(--accent-soft); }
 
+.wc-demo-card[data-demo="pharmacy"] .wc-demo-thumb,
+.wc-demo-stage[data-demo="pharmacy"] { --demo-accent: var(--secondary); --demo-soft: rgba(var(--secondary-rgb), 0.14); }
+
 .wc-demo-card[data-demo="phone"] .wc-demo-thumb,
 .wc-stage[data-demo="phone"] { --demo-accent: var(--accent); --demo-soft: var(--accent-soft); }
 

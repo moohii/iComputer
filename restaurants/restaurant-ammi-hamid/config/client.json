@@ -1,0 +1,191 @@
+{
+  "slug": "restaurant-ammi-hamid",
+  "kind": "fast-food",
+  "template": "fast-food",
+  "name": "Restaurant ammi hamid",
+  "name_fr": "Restaurant ammi hamid",
+  "name_ar": "Restaurant ammi hamid",
+  "category_fr": "Restauration rapide",
+  "category_ar": "أكل سريع",
+  "cuisine_fr": "Restauration rapide",
+  "cuisine_ar": "أكل سريع",
+  "phone": null,
+  "whatsapp": null,
+  "address": "Q2PW+6WP",
+  "address_fr": "Q2PW+6WP",
+  "address_ar": "Q2PW+6WP",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+ammi+hamid+Q2PW%2B6WP",
+  "rating": 4.8,
+  "reviews": 32,
+  "price_range": "1–2 000 DA",
+  "opens": "11:00",
+  "closes": null,
+  "hours_fr": "Ouvre à 11:00",
+  "hours_ar": "يفتح على 11:00",
+  "quote": "Meilleur",
+  "palette": 2,
+  "tagline_fr": "Pizzas au four, burgers généreux et frites maison, sur place ou à emporter.",
+  "tagline_ar": "بيتزا في الفرن وبرغر سخي وبطاطس منزلية، في المكان أو للأخذ.",
+  "about_fr": "À deux pas de Q2PW+6WP, Restaurant ammi hamid rassemble les habitués autour de sa pizzas et restauration rapide. Une maison où l'on prend le temps de bien manger, simplement et avec le sourire.",
+  "about_ar": "على مقربة من Q2PW+6WP، يجمع Restaurant ammi hamid روّاده حول البيتزا والأكل السريع؛ بيت يمنحك الوقت للأكل الجيد ببساطة وبابتسامة.",
+  "menu": {
+    "categories": [
+      {
+        "key": "pizzas",
+        "label_fr": "Pizzas",
+        "label_ar": "بيتزا",
+        "items": [
+          {
+            "name_fr": "Pizza fruits de mer",
+            "name_ar": "بيتزا مأكولات بحرية",
+            "price": 1200,
+            "description_fr": "Crevettes, calamars et mozzarella.",
+            "description_ar": "قمرون وحبار وموزاريلا."
+          },
+          {
+            "name_fr": "Pizza végétarienne",
+            "name_ar": "بيتزا نباتية",
+            "price": 800,
+            "description_fr": "Légumes grillés du marché et mozzarella.",
+            "description_ar": "خضار مشوية من السوق وموزاريلا."
+          },
+          {
+            "name_fr": "Pizza poulet barbecue",
+            "name_ar": "بيتزا دجاج باربكيو",
+            "price": 1100,
+            "description_fr": "Poulet grillé, sauce barbecue, mozzarella.",
+            "description_ar": "دجاج مشوي مع صلصة باربكيو وموزاريلا."
+          },
+          {
+            "name_fr": "Pizza margherita",
+            "name_ar": "بيتزا مارغريتا",
+            "price": 700,
+            "description_fr": "Tomate, mozzarella et basilic.",
+            "description_ar": "طماطم، موزاريلا وريحان."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Sandwich poulet grillé",
+            "name_ar": "سندويش دجاج مشوي",
+            "price": 650,
+            "description_fr": "Poulet grillé, salade et sauce maison.",
+            "description_ar": "دجاج مشوي مع سلطة وصلصة منزلية."
+          },
+          {
+            "name_fr": "Nuggets maison",
+            "name_ar": "ناغتس منزلي",
+            "price": 700,
+            "description_fr": "Poulet croustillant, sauce au choix.",
+            "description_ar": "دجاج مقرمش مع صلصة من اختيارك."
+          },
+          {
+            "name_fr": "Frites maison",
+            "name_ar": "بطاطس منزلية",
+            "price": 350,
+            "description_fr": "Frites fraîches, sel de mer.",
+            "description_ar": "بطاطس طازجة مع ملح البحر."
+          },
+          {
+            "name_fr": "Burger maison",
+            "name_ar": "برغر منزلي",
+            "price": 850,
+            "description_fr": "Pain brioché, viande hachée, frites.",
+            "description_ar": "خبز بريوش، لحم مفروم وبطاطس."
+          },
+          {
+            "name_fr": "Tacos maison",
+            "name_ar": "طاكوس منزلي",
+            "price": 900,
+            "description_fr": "Poulet mariné, fromage fondu et frites.",
+            "description_ar": "دجاج متبل مع جبن ذائب وبطاطس."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Jus d'orange frais",
+            "name_ar": "عصير برتقال طازج",
+            "price": 300,
+            "description_fr": "Pressé à la commande.",
+            "description_ar": "يُعصر عند الطلب."
+          },
+          {
+            "name_fr": "Citronnade maison",
+            "name_ar": "ليموناضة منزلية",
+            "price": 250,
+            "description_fr": "Citron pressé, menthe et miel.",
+            "description_ar": "ليمون طازج ونعناع وعسل."
+          },
+          {
+            "name_fr": "Tiramisu",
+            "name_ar": "تيراميسو",
+            "price": 380,
+            "description_fr": "Mascarpone, café et cacao.",
+            "description_ar": "ماسكربوني وقهوة وكاكاو."
+          },
+          {
+            "name_fr": "Fondant au chocolat",
+            "name_ar": "فوندان الشوكولاتة",
+            "price": 350,
+            "description_fr": "Cœur coulant, glace vanille.",
+            "description_ar": "قلب ذائب مع مثلجات الفانيليا."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Pizzas au four",
+      "label_ar": "بيتزا في الفرن",
+      "icon": "pizza",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Burgers généreux",
+      "label_ar": "برغر سخي",
+      "icon": "cloche",
+      "cls": ""
+    },
+    {
+      "label_fr": "Frites maison",
+      "label_ar": "بطاطس منزلية",
+      "icon": "plate",
+      "cls": ""
+    },
+    {
+      "label_fr": "Jus frais",
+      "label_ar": "عصائر طازجة",
+      "icon": "cup",
+      "cls": ""
+    },
+    {
+      "label_fr": "Ambiance",
+      "label_ar": "الأجواء",
+      "icon": "lamp",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Douceurs",
+      "label_ar": "حلويات",
+      "icon": "cake",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Restaurant ammi hamid",
+    "cuisine_key": "fast"
+  },
+  "folder": "fast-food-01-restaurant-ammi-hamid"
+}

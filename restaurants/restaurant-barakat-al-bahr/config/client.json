@@ -1,0 +1,184 @@
+{
+  "slug": "restaurant-barakat-al-bahr",
+  "kind": "restaurant",
+  "template": "restaurant",
+  "name": "Restaurant Barakat Al Bahr",
+  "name_fr": "Restaurant Barakat Al Bahr",
+  "name_ar": "Restaurant Barakat Al Bahr",
+  "category_fr": "Restaurant",
+  "category_ar": "مطعم",
+  "cuisine_fr": "Restaurant",
+  "cuisine_ar": "مطعم",
+  "phone": null,
+  "whatsapp": null,
+  "address": "Q3M7+8J3 Lapichri",
+  "address_fr": "Q3M7+8J3 Lapichri",
+  "address_ar": "Q3M7+8J3 Lapichri",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Barakat+Al+Bahr+Q3M7%2B8J3+Lapichri",
+  "rating": 3.0,
+  "reviews": 2,
+  "price_range": null,
+  "opens": null,
+  "closes": null,
+  "hours_fr": "Horaires variables",
+  "hours_ar": "مواعيد متغيرة",
+  "quote": null,
+  "palette": 2,
+  "tagline_fr": "Cuisine de tous les jours, préparée avec soin et servie avec le sourire.",
+  "tagline_ar": "مطبخ يومي يُحضّر بعناية ويُقدّم بابتسامة.",
+  "about_fr": "À deux pas de Q3M7+8J3 Lapichri, Restaurant Barakat Al Bahr rassemble les habitués autour de sa cuisine faite maison. Une maison où l'on prend le temps de bien manger, simplement et avec le sourire.",
+  "about_ar": "على مقربة من Q3M7+8J3 Lapichri، يجمع Restaurant Barakat Al Bahr روّاده حول المطبخ المنزلي؛ بيت يمنحك الوقت للأكل الجيد ببساطة وبابتسامة.",
+  "menu": {
+    "categories": [
+      {
+        "key": "entrees",
+        "label_fr": "Entrées",
+        "label_ar": "المقبلات",
+        "items": [
+          {
+            "name_fr": "Assiette de crudités",
+            "name_ar": "طبق خضار طازجة",
+            "price": 400,
+            "description_fr": "Légumes croquants et sauce aux herbes.",
+            "description_ar": "خضار مقرمشة مع صلصة الأعشاب."
+          },
+          {
+            "name_fr": "Salade composée",
+            "name_ar": "سلطة مشكلة",
+            "price": 500,
+            "description_fr": "Crudités fraîches et vinaigrette maison.",
+            "description_ar": "خضار طازجة وصلصة منزلية."
+          },
+          {
+            "name_fr": "Soupe du jour",
+            "name_ar": "شوربة اليوم",
+            "price": 450,
+            "description_fr": "Légumes du marché, préparée le matin.",
+            "description_ar": "خضار السوق تحضر في الصباح."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Pâtes fraîches",
+            "name_ar": "معكرونة طازجة",
+            "price": 900,
+            "description_fr": "Sauce tomate basilic ou crème.",
+            "description_ar": "صوص طماطم بالريحان أو كريمة."
+          },
+          {
+            "name_fr": "Burger maison",
+            "name_ar": "برغر منزلي",
+            "price": 850,
+            "description_fr": "Pain brioché, viande hachée, frites.",
+            "description_ar": "خبز بريوش، لحم مفروم وبطاطس."
+          },
+          {
+            "name_fr": "Poulet rôti",
+            "name_ar": "دجاج مشوي",
+            "price": 1100,
+            "description_fr": "Poulet mariné, grillé aux herbes.",
+            "description_ar": "دجاج متبل مشوي بالأعشاب."
+          },
+          {
+            "name_fr": "Grillades mixtes",
+            "name_ar": "مشويات مشكلة",
+            "price": 1500,
+            "description_fr": "Viandes grillées, frites et salade.",
+            "description_ar": "لحوم مشوية مع بطاطس وسلطة."
+          },
+          {
+            "name_fr": "Plat du jour",
+            "name_ar": "طبق اليوم",
+            "price": 1000,
+            "description_fr": "Selon le marché, servi avec salade.",
+            "description_ar": "حسب السوق، يُقدّم مع سلطة."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Crème brûlée",
+            "name_ar": "كريم بروليه",
+            "price": 350,
+            "description_fr": "Crème vanillée, fine croûte caramélisée.",
+            "description_ar": "كريمة فانيليا مع سكر مكرمل."
+          },
+          {
+            "name_fr": "Salade de fruits",
+            "name_ar": "سلطة فواكه",
+            "price": 300,
+            "description_fr": "Fruits frais de saison.",
+            "description_ar": "فواكه طازجة موسمية."
+          },
+          {
+            "name_fr": "Tarte aux pommes",
+            "name_ar": "تارت التفاح",
+            "price": 300,
+            "description_fr": "Pommes caramélisées, pâte sablée.",
+            "description_ar": "تفاح بالكراميل وعجينة رملية."
+          },
+          {
+            "name_fr": "Tiramisu",
+            "name_ar": "تيراميسو",
+            "price": 380,
+            "description_fr": "Mascarpone, café et cacao.",
+            "description_ar": "ماسكربوني وقهوة وكاكاو."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Plat du jour",
+      "label_ar": "طبق اليوم",
+      "icon": "cloche",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Fait maison",
+      "label_ar": "منزلي الصنع",
+      "icon": "plate",
+      "cls": ""
+    },
+    {
+      "label_fr": "Salle conviviale",
+      "label_ar": "قاعة ودية",
+      "icon": "lamp",
+      "cls": ""
+    },
+    {
+      "label_fr": "Douceurs",
+      "label_ar": "حلويات",
+      "icon": "cake",
+      "cls": ""
+    },
+    {
+      "label_fr": "Terrasse",
+      "label_ar": "التراس",
+      "icon": "terrace",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Produits du marché",
+      "label_ar": "منتجات السوق",
+      "icon": "tagine",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Restaurant Barakat Al Bahr",
+    "cuisine_key": "generic"
+  },
+  "folder": "restaurant-39-restaurant-barakat-al-bahr"
+}

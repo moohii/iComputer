@@ -1,0 +1,170 @@
+{
+  "slug": "restaurant-le-normand",
+  "kind": "restaurant",
+  "template": "restaurant",
+  "name": "Restaurant Le Normand",
+  "name_fr": "Restaurant Le Normand",
+  "name_ar": "Restaurant Le Normand",
+  "category_fr": "Française",
+  "category_ar": "مطبخ فرنسي",
+  "cuisine_fr": "Française",
+  "cuisine_ar": "مطبخ فرنسي",
+  "phone": null,
+  "whatsapp": null,
+  "address": null,
+  "address_fr": "Alger Centre, Alger",
+  "address_ar": "وسط الجزائر العاصمة",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Restaurant+Le+Normand+Alger+Centre%2C+Alger",
+  "rating": 4.1,
+  "reviews": 123,
+  "price_range": null,
+  "opens": "11:00",
+  "closes": null,
+  "hours_fr": "Ouvre à 11:00",
+  "hours_ar": "يفتح على 11:00",
+  "quote": "Magnifique",
+  "palette": 2,
+  "tagline_fr": "Une cuisine française soignée, des classiques préparés avec exigence.",
+  "tagline_ar": "مطبخ فرنسي متقن وكلاسيكيات تُحضّر بعناية.",
+  "about_fr": "À deux pas de Alger Centre, Alger, Restaurant Le Normand rassemble les habitués autour de sa cuisine française. Une maison où l'on prend le temps de bien manger, simplement et avec le sourire.",
+  "about_ar": "على مقربة من وسط الجزائر العاصمة، يجمع Restaurant Le Normand روّاده حول المطبخ الفرنسي؛ بيت يمنحك الوقت للأكل الجيد ببساطة وبابتسامة.",
+  "menu": {
+    "categories": [
+      {
+        "key": "entrees",
+        "label_fr": "Entrées",
+        "label_ar": "المقبلات",
+        "items": [
+          {
+            "name_fr": "Terrine du chef",
+            "name_ar": "تراتين الشيف",
+            "price": 700,
+            "description_fr": "Selon le marché, servie avec crudités.",
+            "description_ar": "حسب السوق مع خضار طازجة."
+          },
+          {
+            "name_fr": "Soupe à l'oignon gratinée",
+            "name_ar": "شوربة بصل بالجبن",
+            "price": 600,
+            "description_fr": "Oignons fondants, croûton et fromage gratiné.",
+            "description_ar": "بصل ذائب مع خبز محمص وجبن."
+          },
+          {
+            "name_fr": "Salade César",
+            "name_ar": "سلطة سيزر",
+            "price": 750,
+            "description_fr": "Poulet grillé, parmesan et croûtons.",
+            "description_ar": "دجاج مشوي وبارميزان وخبز محمص."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Pâtes fraîches",
+            "name_ar": "معكرونة طازجة",
+            "price": 1100,
+            "description_fr": "Crème, parmesan et champignons.",
+            "description_ar": "كريمة وبارميزان وفطر."
+          },
+          {
+            "name_fr": "Plat du jour",
+            "name_ar": "طبق اليوم",
+            "price": 1200,
+            "description_fr": "Selon le marché, servi avec entrée.",
+            "description_ar": "حسب السوق، يُقدّم مع مقبلات."
+          },
+          {
+            "name_fr": "Bœuf bourguignon",
+            "name_ar": "لحم بقري على طريقة بورغينيون",
+            "price": 1600,
+            "description_fr": "Mijoté au vin rouge, légumes du marché.",
+            "description_ar": "مطهو في النبيذ الأحمر مع خضار السوق."
+          },
+          {
+            "name_fr": "Poulet rôti aux herbes",
+            "name_ar": "دجاج مشوي بالأعشاب",
+            "price": 1400,
+            "description_fr": "Poulet fermier, jus aux herbes et légumes.",
+            "description_ar": "دجاج بلدي مع عصارة الأعشاب وخضار."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Fondant au chocolat",
+            "name_ar": "فوندان الشوكولاتة",
+            "price": 400,
+            "description_fr": "Cœur coulant au chocolat noir.",
+            "description_ar": "قلب ذائب بالشوكولاتة الداكنة."
+          },
+          {
+            "name_fr": "Crème brûlée",
+            "name_ar": "كريم بروليه",
+            "price": 400,
+            "description_fr": "Crème vanillée, fine croûte caramélisée.",
+            "description_ar": "كريمة فانيليا مع سكر مكرمل."
+          },
+          {
+            "name_fr": "Tarte aux pommes",
+            "name_ar": "تارت التفاح",
+            "price": 350,
+            "description_fr": "Pommes caramélisées, pâte sablée.",
+            "description_ar": "تفاح بالكراميل وعجينة رملية."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Plat signature",
+      "label_ar": "طبق الشيف المميز",
+      "icon": "cloche",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Cuisine soignée",
+      "label_ar": "مطبخ متقن",
+      "icon": "plate",
+      "cls": ""
+    },
+    {
+      "label_fr": "Desserts classiques",
+      "label_ar": "حلويات كلاسيكية",
+      "icon": "cake",
+      "cls": ""
+    },
+    {
+      "label_fr": "Salle conviviale",
+      "label_ar": "قاعة ودية",
+      "icon": "lamp",
+      "cls": ""
+    },
+    {
+      "label_fr": "Terrasse",
+      "label_ar": "التراس",
+      "icon": "terrace",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Produits frais",
+      "label_ar": "منتجات طازجة",
+      "icon": "tagine",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Restaurant Le Normand",
+    "cuisine_key": "french"
+  },
+  "folder": "restaurant-28-restaurant-le-normand"
+}

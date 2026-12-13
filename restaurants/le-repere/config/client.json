@@ -1,0 +1,191 @@
+{
+  "slug": "le-repere",
+  "kind": "restaurant",
+  "template": "restaurant",
+  "name": "Le Repère",
+  "name_fr": "Le Repère",
+  "name_ar": "Le Repère",
+  "category_fr": "Restaurant algérien",
+  "category_ar": "مطعم جزائري",
+  "cuisine_fr": "Restaurant algérien",
+  "cuisine_ar": "مطعم جزائري",
+  "phone": null,
+  "whatsapp": null,
+  "address": null,
+  "address_fr": "Alger Centre, Alger",
+  "address_ar": "وسط الجزائر العاصمة",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Le+Rep%C3%A8re+Alger+Centre%2C+Alger",
+  "rating": 4.0,
+  "reviews": 622,
+  "price_range": "1 000–2 000 DA",
+  "opens": "11:00",
+  "closes": null,
+  "hours_fr": "Ouvre à 11:00",
+  "hours_ar": "يفتح على 11:00",
+  "quote": null,
+  "palette": 3,
+  "tagline_fr": "Une cuisine familiale algérienne, des plats mijotés et un accueil comme à la maison.",
+  "tagline_ar": "مطبخ عائلي جزائري، أطباق مطهية على مهل واستقبال كأنك في البيت.",
+  "about_fr": "Avec sa salle chaleureuse, Le Repère propose une vraie pause gourmande à Alger : une cuisine algérienne familiale faite maison, des portions honnêtes et un service qui connaît ses clients.",
+  "about_ar": "بقاعته الدافئة، يمنحك Le Repère استراحة لذيذة حقيقية في الجزائر: المطبخ الجزائري العائلي منزلية وكميات سخية وخدمة تعرف زبائنها.",
+  "menu": {
+    "categories": [
+      {
+        "key": "entrees",
+        "label_fr": "Entrées",
+        "label_ar": "المقبلات",
+        "items": [
+          {
+            "name_fr": "Hmiss",
+            "name_ar": "حميس",
+            "price": 450,
+            "description_fr": "Poivrons grillés, tomate, ail et huile d'olive.",
+            "description_ar": "فلفل مشوي، طماطم وثوم وزيت زيتون."
+          },
+          {
+            "name_fr": "Salade mechouia",
+            "name_ar": "سلطة مشوية",
+            "price": 500,
+            "description_fr": "Poivrons et tomates grillés au feu.",
+            "description_ar": "فلفل وطماطم مشوية على النار."
+          },
+          {
+            "name_fr": "Salade algérienne",
+            "name_ar": "سلطة جزائرية",
+            "price": 400,
+            "description_fr": "Tomate, concombre, oignon et olives.",
+            "description_ar": "طماطم، خيار، بصل وزيتون."
+          },
+          {
+            "name_fr": "Chorba frik",
+            "name_ar": "شوربة فريك",
+            "price": 500,
+            "description_fr": "Soupe traditionnelle à la viande et au blé vert.",
+            "description_ar": "شوربة تقليدية باللحم والقمح الأخضر."
+          }
+        ]
+      },
+      {
+        "key": "plats",
+        "label_fr": "Plats",
+        "label_ar": "الأطباق",
+        "items": [
+          {
+            "name_fr": "Kebda mchermla",
+            "name_ar": "كبدة مشرملة",
+            "price": 900,
+            "description_fr": "Foie de veau en sauce pimentée et cumin.",
+            "description_ar": "كبدة عجل في صلصة حارة بالكمون."
+          },
+          {
+            "name_fr": "Chakhchoukha",
+            "name_ar": "شخشوخة",
+            "price": 1100,
+            "description_fr": "Semoule, sauce pimentée et viande tendre.",
+            "description_ar": "فتات بالصلصة الحارة واللحم الطري."
+          },
+          {
+            "name_fr": "Plat du jour",
+            "name_ar": "طبق اليوم",
+            "price": 1000,
+            "description_fr": "Selon le marché, servi avec salade.",
+            "description_ar": "حسب السوق، يُقدّم مع سلطة."
+          },
+          {
+            "name_fr": "Couscous traditionnel",
+            "name_ar": "كسكس تقليدي",
+            "price": 1200,
+            "description_fr": "Semoule fine, légumes du marché et viande au choix.",
+            "description_ar": "كسكس رقيق، خضار السوق ولحم حسب الاختيار."
+          },
+          {
+            "name_fr": "Tajine poulet aux olives",
+            "name_ar": "طاجين دجاج بالزيتون",
+            "price": 1100,
+            "description_fr": "Poulet mijoté, olives vertes et citron confit.",
+            "description_ar": "دجاج مطهو ببطء مع زيتون أخضر وليمون مخلل."
+          }
+        ]
+      },
+      {
+        "key": "desserts",
+        "label_fr": "Desserts",
+        "label_ar": "الحلويات",
+        "items": [
+          {
+            "name_fr": "Assida beurre et miel",
+            "name_ar": "عصيدة بالزبدة والعسل",
+            "price": 350,
+            "description_fr": "Semoule chaude, beurre fondu et miel.",
+            "description_ar": "سميد ساخن مع زبدة ذائبة وعسل."
+          },
+          {
+            "name_fr": "Makroud",
+            "name_ar": "مقروط",
+            "price": 250,
+            "description_fr": "Dattes et semoule, miel et cannelle.",
+            "description_ar": "تمر وسميد مع عسل وقرفة."
+          },
+          {
+            "name_fr": "Kalb el louz",
+            "name_ar": "قلب اللوز",
+            "price": 300,
+            "description_fr": "Gâteau fondant au sirop d'amandes.",
+            "description_ar": "حلوى لوزية طرية في الشربات."
+          },
+          {
+            "name_fr": "Zlabia",
+            "name_ar": "زلابية",
+            "price": 250,
+            "description_fr": "Beignets dorés au miel.",
+            "description_ar": "زلابية ذهبية بالعسل."
+          }
+        ]
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "label_fr": "Tajine de la maison",
+      "label_ar": "طاجين البيت",
+      "icon": "tagine",
+      "cls": "big"
+    },
+    {
+      "label_fr": "Couscous traditionnel",
+      "label_ar": "كسكس تقليدي",
+      "icon": "cloche",
+      "cls": ""
+    },
+    {
+      "label_fr": "Salle familiale",
+      "label_ar": "قاعة عائلية",
+      "icon": "lamp",
+      "cls": ""
+    },
+    {
+      "label_fr": "Douceurs orientales",
+      "label_ar": "حلويات شرقية",
+      "icon": "cake",
+      "cls": ""
+    },
+    {
+      "label_fr": "Terrasse",
+      "label_ar": "التراس",
+      "icon": "terrace",
+      "cls": "wide"
+    },
+    {
+      "label_fr": "Produits du marché",
+      "label_ar": "منتجات السوق",
+      "icon": "plate",
+      "cls": ""
+    }
+  ],
+  "source": {
+    "file": "restaurants/restaurants.json",
+    "raw_name": "Le Repère",
+    "cuisine_key": "algerian"
+  },
+  "folder": "restaurant-18-le-repere"
+}
