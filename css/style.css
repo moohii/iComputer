@@ -1406,8 +1406,19 @@ html[lang="ar"] .footer-col h4 {
 
 .scroll-reveal {
   opacity: 0;
-  transform: translateY(14px);
-  transition: opacity 420ms var(--ease), transform 420ms var(--ease);
+  transform: translateY(12px);
+  transition: opacity 360ms var(--ease), transform 360ms var(--ease);
+}
+
+main .scroll-reveal,
+.home-concise main .scroll-reveal,
+.home-concise main img.scroll-reveal,
+.home-concise main .concise-service-tile img.scroll-reveal {
+  transition:
+    opacity 360ms var(--ease),
+    transform 360ms var(--ease),
+    border-color 160ms var(--ease),
+    background-color 160ms var(--ease);
 }
 
 .scroll-reveal.is-visible {

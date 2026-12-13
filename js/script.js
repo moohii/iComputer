@@ -3453,12 +3453,15 @@ function markActiveNavigation() {
    -------------------------------------------------------------------------- */
 
 function initReveal() {
-  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const reduceMotionQuery =
+    typeof window.matchMedia === "function"
+      ? window.matchMedia("(prefers-reduced-motion: reduce)")
+      : null;
   const items = document.querySelectorAll(
-    ".service-tile, .sector-card, .problem-card, .timeline-step, .why-card, .student-feature, .b2b-stack__item, .about-media, .faq-list details, .wc-card, .wc-demo-card, .wc-step"
+    ".service-tile, .service-tile img, .sector-card, .problem-card, .timeline-step, .why-card, .student-feature, .b2b-stack__item, .about-media, .faq-list details, .wc-card, .wc-demo-card, .wc-step, .concise-section, .concise-section__heading, .concise-category, .concise-contact, .concise-hero h1, .concise-hero__visual img, .portfolio-card, .portfolio-card img, .sector-tile, .sector-tile img"
   );
 
-  if (reduceMotion || !("IntersectionObserver" in window)) {
+  if ((reduceMotionQuery && reduceMotionQuery.matches) || typeof window.IntersectionObserver !== "function") {
     items.forEach(el => el.classList.add("is-visible"));
     return;
   }
@@ -3474,9 +3477,13 @@ function initReveal() {
     { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
   );
 
-  items.forEach((el, index) => {
+  items.forEach(el => {
+    const isAboveViewport = el.getBoundingClientRect().bottom <= 0;
     el.classList.add("scroll-reveal");
-    el.style.transitionDelay = `${Math.min(index % 4, 3) * 55}ms`;
+    if (isAboveViewport) {
+      el.classList.add("is-visible");
+      return;
+    }
     observer.observe(el);
   });
 }
