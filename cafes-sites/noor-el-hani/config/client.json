@@ -5,320 +5,756 @@
   "name": "Noor El Hani",
   "name_fr": "Noor El Hani",
   "name_ar": "Noor El Hani",
-  "category_fr": "Café de quartier",
-  "category_ar": "مقهى الحي",
-  "cuisine_fr": "Café de quartier",
-  "cuisine_ar": "مقهى الحي",
+  "category_fr": "Pâtisserie & Café",
+  "category_ar": "حلويات ومقهى",
+  "cuisine_fr": "Pâtisserie française & orientale",
+  "cuisine_ar": "حلويات فرنسية وشرقية",
   "phone": null,
   "whatsapp": null,
-  "address": "Rue Didouche Mourad",
-  "address_fr": "Rue Didouche Mourad",
-  "address_ar": "Rue Didouche Mourad",
+  "instagram": "https://www.instagram.com/noor_elhani/",
+  "instagram_handle": "@noor_elhani",
+  "address": "Rue Didouche Mourad, Alger Centre",
+  "address_fr": "Rue Didouche Mourad, Alger Centre",
+  "address_ar": "Rue Didouche Mourad, Alger Centre",
   "maps": "https://www.google.com/maps/search/?api=1&query=36.7707141,3.056084",
   "rating": null,
   "reviews": 586,
-  "price_range": "1 000–2 000 DA",
-  "opens": null,
-  "closes": "01:00",
-  "hours_fr": "Jusqu’à 01:00",
-  "hours_ar": "حتى 01:00",
-  "quote": "Très bon café , excellente viennoiserie et glace généreuse",
-  "palette": 2,
-  "tagline_fr": "Une parenthèse chaleureuse au cœur d'Alger, entre arômes de café et viennoiseries dorées.",
-  "tagline_ar": "استراحة دافئة في قلب الجزائر، بين عبق القهوة والمخبوزات الذهبية.",
-  "about_fr": "Depuis toujours, Noor El Hani rassemble les habitués autour d'une tasse de café et de conversations qui s'étirent. Une maison de quartier où le temps ralentit, à deux pas de Rue Didouche Mourad.",
-  "about_ar": "يجمع Noor El Hani روّاده حول فنجان قهوة وأحاديث تطول؛ بيت من الحي حيث يمرّ الوقت ببطء، على مقربة من Rue Didouche Mourad.",
+  "price_range": "70–6 500 DA",
+  "opens": "11:00",
+  "closes": "23:00",
+  "friday_opens": "16:00",
+  "hours_fr": "Tous les jours 11:00–23:00 · Vendredi 16:00–23:00",
+  "hours_ar": "يومياً من 11:00 إلى 23:00 · الجمعة من 16:00 إلى 23:00",
+  "tagline_fr": "Une pause gourmande où la pâtisserie française rencontre les saveurs orientales, pour les amoureux du sucré.",
+  "tagline_ar": "استراحة لذيذة حيث تلتقي الحلويات الفرنسية بالنكهات الشرقية، لعشّاق الحلو.",
+  "currency": "DA",
   "menu": {
     "categories": [
       {
-        "key": "hot",
-        "label_fr": "Chauds",
-        "label_ar": "ساخنة",
+        "key": "patisseries",
+        "label_fr": "Pâtisseries",
+        "label_ar": "حلويات فرنسية",
+        "label_en": "Pâtisseries",
+        "image": "https://hbconnect.marcadz.com/uploads/restorants/e7494ccc-72b3-48d9-901b-821290977860_thumbnail.jpg",
         "items": [
           {
-            "name_fr": "Espresso",
-            "name_ar": "إسبريسو",
-            "price": 100,
-            "description_fr": "Court, intense, torréfaction locale.",
-            "description_ar": "قصير، مركّز، تحميص محلي.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 100
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 200
-              }
+            "name_fr": "Merveilleux 12 14 Parts",
+            "name_ar": "Merveilleux 12 14 Parts",
+            "name_en": "Merveilleux 12 14 Parts",
+            "price": 6500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": [
+              "12",
+              "14"
             ]
           },
           {
-            "name_fr": "Café crème",
-            "name_ar": "قهوة بالحليب",
-            "price": 150,
-            "description_fr": "Lait micro-moussé, arôme de noisette.",
-            "description_ar": "حليب رغوي، نكهة البندق.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 150
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 250
-              }
-            ]
+            "name_fr": "100% Pistache",
+            "name_ar": "100% Pistache",
+            "name_en": "100% Pistache",
+            "price": 650,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
           },
           {
-            "name_fr": "Cappuccino",
-            "name_ar": "كابتشينو",
-            "price": 250,
-            "description_fr": "Mousse onctueuse et cacao amer.",
-            "description_ar": "رغوة ناعمة وكاكاو مر.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 250
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 350
-              }
-            ]
+            "name_fr": "Infiniment Chocolat",
+            "name_ar": "Infiniment Chocolat",
+            "name_en": "Infiniment Chocolat",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
           },
           {
-            "name_fr": "Café turc",
-            "name_ar": "قهوة تركية",
-            "price": 120,
-            "description_fr": "Préparé à la casserole, cardamome.",
-            "description_ar": "محضّرة في الكنكة مع الهيل.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 120
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 220
-              }
-            ]
+            "name_fr": "Le Mille Feuille to Go",
+            "name_ar": "Le Mille Feuille to Go",
+            "name_en": "Le Mille Feuille to Go",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/e7494ccc-72b3-48d9-901b-821290977860_thumbnail.jpg",
+            "parts": null
           },
           {
-            "name_fr": "Chocolat chaud",
-            "name_ar": "شوكولاتة ساخنة",
-            "price": 300,
-            "description_fr": "Chocolat noir fondu, crème fraîche.",
-            "description_ar": "شوكولاتة داكنة ذائبة مع كريمة.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 300
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 400
-              }
-            ]
-          },
-          {
-            "name_fr": "Thé à la menthe",
-            "name_ar": "شاي بالنعناع",
-            "price": 150,
-            "description_fr": "Thé vert et menthe fraîche.",
-            "description_ar": "شاي أخضر ونعناع طازج.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 150
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 250
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "cold",
-        "label_fr": "Froids",
-        "label_ar": "باردة",
-        "items": [
-          {
-            "name_fr": "Iced latte",
-            "name_ar": "آيس لاتيه",
+            "name_fr": "Eclair Caramel Beurre Salé",
+            "name_ar": "Eclair Caramel Beurre Salé",
+            "name_en": "Eclair Caramel Beurre Salé",
             "price": 350,
-            "description_fr": "Espresso, lait froid, glace pilée.",
-            "description_ar": "إسبريسو، حليب بارد وثلج مجروش.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 350
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 450
-              }
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/0d91de9b-9e97-4f7c-8bff-44afda57bb37_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Trompe l'Oeil Mangue",
+            "name_ar": "Trompe l'Oeil Mangue",
+            "name_en": "Trompe l'Oeil Mangue",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Russe aux Noix 12 14 Parts",
+            "name_ar": "Russe aux Noix 12 14 Parts",
+            "name_en": "Russe aux Noix 12 14 Parts",
+            "price": 5000,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": [
+              "12",
+              "14"
             ]
           },
           {
-            "name_fr": "Smoothie de saison",
-            "name_ar": "عصير فواكه موسمي",
-            "price": 400,
-            "description_fr": "Fruits frais mixés, sans sucre ajouté.",
-            "description_ar": "فواكه طازجة مخفوقة دون سكر مضاف.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 400
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 500
-              }
-            ]
+            "name_fr": "Fondant au Chocolat",
+            "name_ar": "Fondant au Chocolat",
+            "name_en": "Fondant au Chocolat",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/8fd31ea6-cc93-4815-b94b-e338ac0e1917_thumbnail.jpg",
+            "parts": null
           },
           {
-            "name_fr": "Eau minérale",
-            "name_ar": "مياه معدنية",
-            "price": 50,
-            "description_fr": "Bouteille 50 cl, fraîche.",
-            "description_ar": "قارورة 50 سل، باردة.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 50
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 150
-              }
-            ]
+            "name_fr": "Trompe l'Oeil Citron",
+            "name_ar": "Trompe l'Oeil Citron",
+            "name_en": "Trompe l'Oeil Citron",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
           },
           {
-            "name_fr": "Citronnade maison",
-            "name_ar": "ليموناضة منزلية",
-            "price": 250,
-            "description_fr": "Citron pressé, menthe, un peu de miel.",
-            "description_ar": "ليمون طازج، نعناع وقليل من العسل.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 250
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 350
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "sweet",
-        "label_fr": "Douceurs",
-        "label_ar": "حلويات",
-        "items": [
+            "name_fr": "Crunchy",
+            "name_ar": "Crunchy",
+            "name_en": "Crunchy",
+            "price": 550,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
           {
-            "name_fr": "Cheesecake",
-            "name_ar": "تشيز كيك",
-            "price": 350,
-            "description_fr": "Base biscuitée, coulis de fruits rouges.",
-            "description_ar": "قاعدة بسكويت مع صوص الفواكه الحمراء."
+            "name_fr": "Plaisir Sucré",
+            "name_ar": "Plaisir Sucré",
+            "name_en": "Plaisir Sucré",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Meveilleux",
+            "name_ar": "Meveilleux",
+            "name_en": "Meveilleux",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Peanut",
+            "name_ar": "Peanut",
+            "name_en": "Peanut",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Russe aux Noix",
+            "name_ar": "Russe aux Noix",
+            "name_en": "Russe aux Noix",
+            "price": 450,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Praliné 10 12 Parts",
+            "name_ar": "Praliné 10 12 Parts",
+            "name_en": "Praliné 10 12 Parts",
+            "price": 5000,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": [
+              "10",
+              "12"
+            ]
           },
           {
             "name_fr": "Tiramisu",
-            "name_ar": "تيراميسو",
-            "price": 380,
-            "description_fr": "Mascarpone, café et cacao.",
-            "description_ar": "ماسكربوني، قهوة وكاكاو."
+            "name_ar": "Tiramisu",
+            "name_en": "Tiramisu",
+            "price": 450,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/0bb9473d-91bf-444e-844b-c151f2cad4ce_thumbnail.jpg",
+            "parts": null
           },
           {
-            "name_fr": "Tarte aux pommes",
-            "name_ar": "تارت التفاح",
+            "name_fr": "Infiniment Chocolat 10 12 Parts",
+            "name_ar": "Infiniment Chocolat 10 12 Parts",
+            "name_en": "Infiniment Chocolat 10 12 Parts",
+            "price": 6000,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": [
+              "10",
+              "12"
+            ]
+          },
+          {
+            "name_fr": "Mille Feuille Praliné",
+            "name_ar": "Mille Feuille Praliné",
+            "name_en": "Mille Feuille Praliné",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/802bf40b-1682-4067-a294-1f4dd1bd17eb_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Praliné",
+            "name_ar": "Praliné",
+            "name_en": "Praliné",
+            "price": 450,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Roulé au Citron",
+            "name_ar": "Roulé au Citron",
+            "name_en": "Roulé au Citron",
             "price": 300,
-            "description_fr": "Pommes caramélisées, pâte sablée.",
-            "description_ar": "تفاح بالكراميل وعجينة رملية."
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
           },
           {
-            "name_fr": "Millefeuille",
-            "name_ar": "ميل فوي",
-            "price": 320,
-            "description_fr": "Crème pâtissière vanillée.",
-            "description_ar": "كريمة باتيسيير بالفانيليا."
+            "name_fr": "Trompe l'Oeil Cacahuète",
+            "name_ar": "Trompe l'Oeil Cacahuète",
+            "name_en": "Trompe l'Oeil Cacahuète",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
           },
           {
-            "name_fr": "Croissant pur beurre",
-            "name_ar": "كرواسون بالزبدة",
-            "price": 90,
-            "description_fr": "Feuilleté doré, sorti du four le matin.",
-            "description_ar": "مورّق ذهبي يخرج من الفرن صباحاً."
+            "name_fr": "Jardinière 8 Parts",
+            "name_ar": "Jardinière 8 Parts",
+            "name_en": "Jardinière 8 Parts",
+            "price": 3500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": [
+              "8"
+            ]
+          },
+          {
+            "name_fr": "Crunchy 10 à 12 Parts",
+            "name_ar": "Crunchy 10 à 12 Parts",
+            "name_en": "Crunchy 10 à 12 Parts",
+            "price": 5500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": [
+              "10",
+              "12"
+            ]
+          },
+          {
+            "name_fr": "Trompe l'Oeil Framboise",
+            "name_ar": "Trompe l'Oeil Framboise",
+            "name_en": "Trompe l'Oeil Framboise",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Brownie",
+            "name_ar": "Brownie",
+            "name_en": "Brownie",
+            "price": 450,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/92840b5b-fc70-45b3-bcfb-3a670335a987_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Cheesecake Framboise",
+            "name_ar": "Cheesecake Framboise",
+            "name_en": "Cheesecake Framboise",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/23fff4c8-9dd5-4023-b7d1-cc109477b435_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Mille Feuille Vanille",
+            "name_ar": "Mille Feuille Vanille",
+            "name_en": "Mille Feuille Vanille",
+            "price": 330,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/96b416c4-5ff6-41ff-bd6f-d0733347f4c0_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Crème Brûlée",
+            "name_ar": "Crème Brûlée",
+            "name_en": "Crème Brûlée",
+            "price": 450,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/dc729f74-01d3-48a7-9bb7-472428362e8b_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Baba Framboise",
+            "name_ar": "Baba Framboise",
+            "name_en": "Baba Framboise",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          }
+        ]
+      },
+      {
+        "key": "gateaux-traditionnels",
+        "label_fr": "Gâteaux Traditionnels",
+        "label_ar": "حلويات تقليدية جزائرية",
+        "label_en": "Traditional Cakes",
+        "image": "https://hbconnect.marcadz.com/partage/1884-fe70629e.jpg",
+        "items": [
+          {
+            "name_fr": "Baklawa Amande",
+            "name_ar": "Baklawa Amande",
+            "name_en": "Baklawa Amande",
+            "price": 250,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Baklawa Amandes Mini",
+            "name_ar": "Baklawa Amandes Mini",
+            "name_en": "Baklawa Amandes Mini",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Baklawa Noix",
+            "name_ar": "Baklawa Noix",
+            "name_en": "Baklawa Noix",
+            "price": 230,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Baklawa Noix Mini",
+            "name_ar": "Baklawa Noix Mini",
+            "name_en": "Baklawa Noix Mini",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Cigare",
+            "name_ar": "Cigare",
+            "name_en": "Cigare",
+            "price": 270,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Cornet",
+            "name_ar": "Cornet",
+            "name_en": "Cornet",
+            "price": 70,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Dziriyet",
+            "name_ar": "Dziriyet",
+            "name_en": "Dziriyet",
+            "price": 220,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Dziriyet Mini",
+            "name_ar": "Dziriyet Mini",
+            "name_en": "Dziriyet Mini",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Griweche",
+            "name_ar": "Griweche",
+            "name_en": "Griweche",
+            "price": 120,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Makrout LA3SEL",
+            "name_ar": "Makrout LA3SEL",
+            "name_en": "Makrout LA3SEL",
+            "price": 250,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Mhencha",
+            "name_ar": "Mhencha",
+            "name_en": "Mhencha",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Mini Griweh",
+            "name_ar": "Mini Griweh",
+            "name_en": "Mini Griweh",
+            "price": 100,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Samsa",
+            "name_ar": "Samsa",
+            "name_en": "Samsa",
+            "price": 220,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Khobz Tounes",
+            "name_ar": "Khobz Tounes",
+            "name_en": "Khobz Tounes",
+            "price": 250,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Ktayef 8 à 10 Parts",
+            "name_ar": "Ktayef 8 à 10 Parts",
+            "name_en": "Ktayef 8 à 10 Parts",
+            "price": 4000,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": [
+              "8",
+              "10"
+            ]
+          },
+          {
+            "name_fr": "Ktayef",
+            "name_ar": "Ktayef",
+            "name_en": "Ktayef",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "M'Hancha 12 Parts",
+            "name_ar": "M'Hancha 12 Parts",
+            "name_en": "M'Hancha 12 Parts",
+            "price": 5500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": [
+              "12"
+            ]
+          },
+          {
+            "name_fr": "Samsa Pâte a Filo",
+            "name_ar": "Samsa Pâte a Filo",
+            "name_en": "Samsa Pâte a Filo",
+            "price": 100,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          }
+        ]
+      },
+      {
+        "key": "sales",
+        "label_fr": "Salés",
+        "label_ar": "مملحات",
+        "label_en": "Savory",
+        "image": "https://hbconnect.marcadz.com/uploads/restorants/7fba11e7-3417-4f56-b357-bae5d97ef4e7_thumbnail.jpg",
+        "items": [
+          {
+            "name_fr": "Bourek LA3JIN",
+            "name_ar": "Bourek LA3JIN",
+            "name_en": "Bourek LA3JIN",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/7fba11e7-3417-4f56-b357-bae5d97ef4e7_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Coca Hmiss",
+            "name_ar": "Coca Hmiss",
+            "name_en": "Coca Hmiss",
+            "price": 180,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/7176c9cf-9792-4e6b-b8b3-52b4f8222088_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Galette ( Kessra )",
+            "name_ar": "Galette ( Kessra )",
+            "name_en": "Galette ( Kessra )",
+            "price": 220,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Quiche 3 Fromages",
+            "name_ar": "Quiche 3 Fromages",
+            "name_en": "Quiche 3 Fromages",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Quiche au Poulet",
+            "name_ar": "Quiche au Poulet",
+            "name_en": "Quiche au Poulet",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/a88e6efd-c434-49e5-bd8c-442c45d2dd00_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Quiche au Thon",
+            "name_ar": "Quiche au Thon",
+            "name_en": "Quiche au Thon",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Quiche Crevette Épinards",
+            "name_ar": "Quiche Crevette Épinards",
+            "name_en": "Quiche Crevette Épinards",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Quiche Viande Hachée",
+            "name_ar": "Quiche Viande Hachée",
+            "name_en": "Quiche Viande Hachée",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          },
+          {
+            "name_fr": "Bastilla",
+            "name_ar": "Bastilla",
+            "name_en": "Bastilla",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null,
+            "parts": null
+          }
+        ]
+      },
+      {
+        "key": "gateaux",
+        "label_fr": "Gâteaux",
+        "label_ar": "كعكات",
+        "label_en": "Cakes",
+        "image": "https://hbconnect.marcadz.com/uploads/restorants/034158c9-1b1c-4f46-be46-1436141db166_thumbnail.jpg",
+        "items": [
+          {
+            "name_fr": "Tiramisu 4 Parts",
+            "name_ar": "Tiramisu 4 Parts",
+            "name_en": "Tiramisu 4 Parts",
+            "price": 2200,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/034158c9-1b1c-4f46-be46-1436141db166_thumbnail.jpg",
+            "parts": [
+              "4"
+            ]
+          }
+        ]
+      },
+      {
+        "key": "tartes",
+        "label_fr": "Tartes",
+        "label_ar": "تارت",
+        "label_en": "Tarts",
+        "image": "https://hbconnect.marcadz.com/uploads/restorants/a01a5eb2-9220-47d6-a298-a83c6628f3f9_thumbnail.jpg",
+        "items": [
+          {
+            "name_fr": "Tarte au Citron",
+            "name_ar": "Tarte au Citron",
+            "name_en": "Tarte au Citron",
+            "price": 380,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/a01a5eb2-9220-47d6-a298-a83c6628f3f9_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Tarte aux Fraises",
+            "name_ar": "Tarte aux Fraises",
+            "name_en": "Tarte aux Fraises",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/123e1650-be8e-4fed-8569-a5def5c40abd_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Tarte Pistache",
+            "name_ar": "Tarte Pistache",
+            "name_en": "Tarte Pistache",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/0c71f182-fb08-42d5-9a93-df3281d3cddc_thumbnail.jpg",
+            "parts": null
+          }
+        ]
+      },
+      {
+        "key": "cafe-the",
+        "label_fr": "Café & Thé",
+        "label_ar": "قهوة وشاي",
+        "label_en": "Coffee & Tea",
+        "image": "https://hbconnect.marcadz.com/uploads/restorants/1065eb44-b85a-4397-a830-ab375412ba0c_thumbnail.jpg",
+        "items": [
+          {
+            "name_fr": "Café",
+            "name_ar": "Café",
+            "name_en": "Café",
+            "price": 150,
+            "description_fr": "Café noir serré, servi en tasse.",
+            "description_ar": "قهوة سوداء مركّزة، تقدّم في فنجان.",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/1065eb44-b85a-4397-a830-ab375412ba0c_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Café au Lait",
+            "name_ar": "Café au Lait",
+            "name_en": "Café au Lait",
+            "price": 150,
+            "description_fr": "Café allongé au lait chaud.",
+            "description_ar": "قهوة طويلة بالحليب الساخن.",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/19cd4aaf-1cc9-4c44-a1f4-9aae730c5946_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Café Capsule",
+            "name_ar": "Café Capsule",
+            "name_en": "Café Capsule",
+            "price": 150,
+            "description_fr": "Café préparé en capsule.",
+            "description_ar": "قهوة محضّرة بالكبسولة.",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/74501036-e81d-4b26-9856-1e58b6f2df88_thumbnail.jpg",
+            "parts": null
+          },
+          {
+            "name_fr": "Thé",
+            "name_ar": "Thé",
+            "name_en": "Thé",
+            "price": 100,
+            "description_fr": "Thé nature, servi en verre.",
+            "description_ar": "شاي طبيعي، يقدّم في كأس.",
+            "image": "https://hbconnect.marcadz.com/uploads/restorants/46049e38-3f3e-4445-803b-db48de54c198_thumbnail.jpg",
+            "parts": null
           }
         ]
       }
     ]
   },
-  "gallery": [
-    {
-      "label_fr": "Espresso",
-      "label_ar": "إسبريسو",
-      "icon": "cup",
-      "cls": "big"
-    },
-    {
-      "label_fr": "Pâtisseries",
-      "label_ar": "حلويات",
-      "icon": "cake",
-      "cls": ""
-    },
-    {
-      "label_fr": "Notre terrasse",
-      "label_ar": "تراسنا",
-      "icon": "terrace",
-      "cls": ""
-    },
-    {
-      "label_fr": "Grains de spécialité",
-      "label_ar": "حبوب مختصة",
-      "icon": "beans",
-      "cls": ""
-    },
-    {
-      "label_fr": "Intérieur cosy",
-      "label_ar": "ديكور دافئ",
-      "icon": "lamp",
-      "cls": "wide"
-    },
-    {
-      "label_fr": "Douceurs",
-      "label_ar": "لذائذ",
-      "icon": "croissant",
-      "cls": ""
-    }
-  ],
   "source": {
-    "file": "sites/cafes.json",
-    "raw_name": "Noor El Hani Alger-centre"
+    "url": "https://hbconnect.marcadz.com/noorelhanialgercentre",
+    "json": "https://hbconnect.marcadz.com/carte/noorelhanialgercentre.json",
+    "dateModified": "2026-08-27T08:58:19+01:00",
+    "raw_name": "Noor EL Hani ( Alger centre )"
   },
-  "folder": "cafe-03-noor-el-hani"
+  "folder": "noor-el-hani"
 }
