@@ -13,9 +13,14 @@
 </head>
 <body data-wa="">
 <div class="m-app" id="top">
+<div class="m-demo-ticker" id="demoTicker" role="region" aria-label="Annonce / اعلان">
+  <div class="m-demo-ticker-viewport" id="demoTickerViewport">
+    <div class="m-demo-ticker-track" id="demoTickerTrack"></div>
+  </div>
+</div>
 <header class="m-top">
   <a class="m-brand" href="#top">
-    <span class="m-logo">NE</span>
+    <img class="m-logo" src="assets/logo.svg" alt="Nour El Hani — Depuis 2002">
     <span class="m-brand-text">
       <span class="m-name" data-fr="Noor El Hani" data-ar="Noor El Hani">Noor El Hani</span>
       <span class="m-sub" data-fr="Café de quartier · Alger" data-ar="مقهى الحي · الجزائر">Café de quartier · Alger</span>
@@ -24,11 +29,12 @@
   <div class="m-lang" role="group" aria-label="Langue / اللغة">
     <button type="button" data-lang-btn="fr" class="active" aria-pressed="true">FR</button>
     <button type="button" data-lang-btn="ar" aria-pressed="false">AR</button>
+    <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
   </div>
 </header>
 
 <section class="m-hero">
-  <div class="m-hero-art" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 24h30v9a15 15 0 0 1-15 15h0a15 15 0 0 1-15-15v-9Z"/><path d="M43 27h4a7 7 0 0 1 0 14h-4"/><path d="M9 54h40"/><path d="M22 17c-2-3 2-5 0-8" opacity=".55"/><path d="M32 17c-2-3 2-5 0-8" opacity=".55"/><path d="M42 17c-2-3 2-5 0-8" opacity=".55"/></svg></div>
+  <div class="m-hero-art"><img src="assets/logo.svg" alt="Nour El Hani — Depuis 2002"></div>
   <h1 class="m-hero-name" data-fr="Noor El Hani" data-ar="Noor El Hani">Noor El Hani</h1>
   <p class="m-hero-sub" data-fr="Une parenthèse chaleureuse au cœur d&#x27;Alger, entre arômes de café et viennoiseries dorées." data-ar="استراحة دافئة في قلب الجزائر، بين عبق القهوة والمخبوزات الذهبية.">Une parenthèse chaleureuse au cœur d&#x27;Alger, entre arômes de café et viennoiseries dorées.</p>
   <span class="m-status" id="statusWrap">
