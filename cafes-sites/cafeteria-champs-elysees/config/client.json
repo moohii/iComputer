@@ -1,324 +1,826 @@
 {
-  "slug": "cafeteria-champs-elysees",
-  "kind": "cafe",
-  "template": "cafe",
-  "name": "Cafétéria - Champs Élysées",
-  "name_fr": "Cafétéria - Champs Élysées",
-  "name_ar": "Cafétéria - Champs Élysées",
-  "category_fr": "Café de quartier",
-  "category_ar": "مقهى الحي",
-  "cuisine_fr": "Café de quartier",
-  "cuisine_ar": "مقهى الحي",
+  "slug": "champs-elysees",
+  "kind": "cafe-restaurant",
+  "template": "parisian",
+  "name": "Ô CHAMPS-ÉLYSÉES",
+  "name_fr": "Ô CHAMPS-ÉLYSÉES",
+  "name_ar": "Ô CHAMPS-ÉLYSÉES",
+  "category_fr": "Café & Snack",
+  "category_ar": "مقهى وسناك",
+  "cuisine_fr": "Café, snack, crêpes & gaufres",
+  "cuisine_ar": "مقهى وسناك وكريب ووافل",
   "phone": null,
   "whatsapp": null,
-  "address": "84 Rue Didouche Mourad",
-  "address_fr": "84 Rue Didouche Mourad",
-  "address_ar": "84 Rue Didouche Mourad",
-  "maps": "https://www.google.com/maps/search/?api=1&query=36.7654357,3.0499992",
+  "address": null,
+  "address_fr": null,
+  "address_ar": null,
+  "maps": null,
   "rating": null,
-  "reviews": 332,
-  "price_range": "1 000–2 000 DA",
+  "reviews": null,
+  "price_range": "150–1 800 DA",
   "opens": null,
   "closes": null,
-  "hours_fr": "Horaires variables",
-  "hours_ar": "مواعيد متغيرة",
-  "quote": "Cafétéria parisienne avec fond de musique Algéroise c’est top!",
-  "palette": 4,
-  "tagline_fr": "Un café de quartier, des pâtisseries fraîches et une terrasse pour ralentir le temps.",
-  "tagline_ar": "مقهى الحي، حلويات طازجة وتراس يمنحك وقتاً أبطأ.",
-  "about_fr": "Niché au cœur d'Alger, Cafétéria - Champs Élysées est l'adresse idéale pour une pause gourmande. On y vient pour l'espresso soigné, les pâtisseries fraîches et une ambiance chaleureuse qui invite à rester un peu plus longtemps.",
-  "about_ar": "في قلب الجزائر العاصمة، يمثّل Cafétéria - Champs Élysées العنوان المثالي لاستراحة لذيذة؛ قهوة محضّرة بعناية، حلويات طازجة وجو دافئ يدعوك للبقاء أطول.",
+  "tagline_fr": "CAFÉ & SNACK — l'art de vivre parisien au cœur de la gourmandise.",
+  "tagline_ar": "مقهى وسناك — فن العيش الباريسي في قلب التذوّق.",
+  "currency": "DA",
   "menu": {
     "categories": [
       {
-        "key": "hot",
-        "label_fr": "Chauds",
-        "label_ar": "ساخنة",
+        "key": "salades",
+        "label_fr": "Nos Salades",
+        "label_ar": "سلطات",
+        "label_en": "Our Salads",
+        "layout": "zigzag",
+        "icon": "salad",
         "items": [
           {
-            "name_fr": "Espresso",
-            "name_ar": "إسبريسو",
-            "price": 100,
-            "description_fr": "Court, intense, torréfaction locale.",
-            "description_ar": "قصير، مركّز، تحميص محلي.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 100
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 200
-              }
-            ]
+            "name_fr": "Salade normande camembert pané",
+            "name_ar": "Salade normande camembert pané",
+            "name_en": "Salade normande camembert pané",
+            "price": 750,
+            "description_fr": "Camembert pané façon du chef, garniture",
+            "description_ar": "",
+            "special": false,
+            "image": null
           },
           {
-            "name_fr": "Café crème",
-            "name_ar": "قهوة بالحليب",
+            "name_fr": "Salade césar",
+            "name_ar": "Salade césar",
+            "name_en": "Salade césar",
+            "price": 1100,
+            "description_fr": "Laitue romaine, poulet, tomate, parmesan",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Croustillant de saumon",
+            "name_ar": "Croustillant de saumon",
+            "name_en": "Croustillant de saumon",
+            "price": 1800,
+            "description_fr": "Saumon fumé, écrasé de pomme de terre, garniture",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "crepes-salees",
+        "label_fr": "Nos crêpes salées",
+        "label_ar": "كريب مالح",
+        "label_en": "Our Savory Crêpes",
+        "layout": "zigzag",
+        "icon": "crepe",
+        "items": [
+          {
+            "name_fr": "La provençale",
+            "name_ar": "La provençale",
+            "name_en": "La provençale",
+            "price": 850,
+            "description_fr": "Poivrons, oignons, olives noires, champignons, un œuf, chiffonnade de salade",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "La picarde",
+            "name_ar": "La picarde",
+            "name_en": "La picarde",
+            "price": 1100,
+            "description_fr": "Poulet, champignons, crème blanche, chiffonnade de salade",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "La norvégienne",
+            "name_ar": "La norvégienne",
+            "name_en": "La norvégienne",
+            "price": 1800,
+            "description_fr": "Saumon fumé, crème d'aneth, chiffonnade de salade",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "gaufres-salees",
+        "label_fr": "Nos gaufres salées",
+        "label_ar": "وافل مالح",
+        "label_en": "Our Savory Waffles",
+        "layout": "zigzag",
+        "icon": "waffle",
+        "items": [
+          {
+            "name_fr": "La Savoyarde",
+            "name_ar": "La Savoyarde",
+            "name_en": "La Savoyarde",
+            "price": 1200,
+            "description_fr": "Jambon, gruyère, chiffonnade de salade",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "La catalane",
+            "name_ar": "La catalane",
+            "name_en": "La catalane",
+            "price": 950,
+            "description_fr": "Thon, olives noires, tomate, chiffonnade de salade",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "« Miss Ô Champs Elysées »",
+            "name_ar": "« Miss Ô Champs Elysées »",
+            "name_en": "« Miss Ô Champs Elysées »",
+            "price": 1800,
+            "description_fr": "Avocat, saumon fumé, chèvre frais",
+            "description_ar": "",
+            "special": true,
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "sandwichs-burgers",
+        "label_fr": "Nos sandwichs et burgers",
+        "label_ar": "سندويشات وبرغر",
+        "label_en": "Sandwiches & Burgers",
+        "layout": "zigzag",
+        "icon": "burger",
+        "items": [
+          {
+            "name_fr": "Sandwich parisien (l'authentique)",
+            "name_ar": "Sandwich parisien (l'authentique)",
+            "name_en": "Sandwich parisien (l'authentique)",
+            "price": 750,
+            "description_fr": "Demie baguette parisienne. Crudités, jambon, Gruyère",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Panini raclette",
+            "name_ar": "Panini raclette",
+            "name_en": "Panini raclette",
+            "price": 650,
+            "description_fr": "Jambon, fromage",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Panini saumon fumé et crème fraîche",
+            "name_ar": "Panini saumon fumé et crème fraîche",
+            "name_en": "Panini saumon fumé et crème fraîche",
+            "price": 850,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Le coq burger",
+            "name_ar": "Le coq burger",
+            "name_en": "Le coq burger",
+            "price": 750,
+            "description_fr": "Steak de poulet pané, laitue, tomate, sauce fromagère, œuf miroir",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Le bourgeois burger",
+            "name_ar": "Le bourgeois burger",
+            "name_en": "Le bourgeois burger",
+            "price": 950,
+            "description_fr": "Viande, saucisse, salade, tomate, oignons caramélisés, champignons, sauce fromagère",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Le tacos lyonnais",
+            "name_ar": "Le tacos lyonnais",
+            "name_en": "Le tacos lyonnais",
+            "price": 850,
+            "description_fr": "Viande, frites, sauce fromagère",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Le tacos forestier",
+            "name_ar": "Le tacos forestier",
+            "name_en": "Le tacos forestier",
+            "price": 800,
+            "description_fr": "Poulet, champignon, oignons, frites, poivrons, sauce forestière maison",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Le mixte tacos du chef",
+            "name_ar": "Le mixte tacos du chef",
+            "name_en": "Le mixte tacos du chef",
+            "price": 950,
+            "description_fr": "Poulet, viande, poivrons, oignon, sauce fromagère",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Barquette de frite",
+            "name_ar": "Barquette de frite",
+            "name_en": "Barquette de frite",
+            "price": 200,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "instants-gourmands",
+        "label_fr": "Nos instants gourmands",
+        "label_ar": "لحظات لذيذة",
+        "label_en": "Gourmet Moments",
+        "layout": "zigzag",
+        "icon": "croissant",
+        "items": [
+          {
+            "name_fr": "Croissant / pain au chocolat",
+            "name_ar": "Croissant / pain au chocolat",
+            "name_en": "Croissant / pain au chocolat",
             "price": 150,
-            "description_fr": "Lait micro-moussé, arôme de noisette.",
-            "description_ar": "حليب رغوي، نكهة البندق.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 150
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 250
-              }
-            ]
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Pâtisserie du jour",
+            "name_ar": "Pâtisserie du jour",
+            "name_en": "Pâtisserie du jour",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "crepes-sucrees",
+        "label_fr": "Nos crêpes sucrées",
+        "label_ar": "كريب حلو",
+        "label_en": "Sweet Crêpes",
+        "layout": "zigzag",
+        "icon": "crepe",
+        "items": [
+          {
+            "name_fr": "Crêpe Nutella",
+            "name_ar": "Crêpe Nutella",
+            "name_en": "Crêpe Nutella",
+            "price": 750,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Crêpe Nutella banane",
+            "name_ar": "Crêpe Nutella banane",
+            "name_en": "Crêpe Nutella banane",
+            "price": 850,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Crêpe aux fruits",
+            "name_ar": "Crêpe aux fruits",
+            "name_en": "Crêpe aux fruits",
+            "price": 950,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "gaufres-sucrees",
+        "label_fr": "Nos gaufres sucrées",
+        "label_ar": "وافل حلو",
+        "label_en": "Sweet Waffles",
+        "layout": "zigzag",
+        "icon": "waffle",
+        "items": [
+          {
+            "name_fr": "La classique Nutella",
+            "name_ar": "La classique Nutella",
+            "name_en": "La classique Nutella",
+            "price": 750,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Nutella banane",
+            "name_ar": "Nutella banane",
+            "name_en": "Nutella banane",
+            "price": 850,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "La gourmande caramel beurre salé et boule de glace",
+            "name_ar": "La gourmande caramel beurre salé et boule de glace",
+            "name_en": "La gourmande caramel beurre salé et boule de glace",
+            "price": 950,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "verrines",
+        "label_fr": "Nos verrines & La spécialité de la maison",
+        "label_ar": "فيرين وطبق الدار الخاص",
+        "label_en": "Verrines & House Specialty",
+        "layout": "zigzag",
+        "icon": "verrine",
+        "items": [
+          {
+            "name_fr": "Tiramisu café",
+            "name_ar": "Tiramisu café",
+            "name_en": "Tiramisu café",
+            "price": 650,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Tiramisu fraise spéculoos",
+            "name_ar": "Tiramisu fraise spéculoos",
+            "name_en": "Tiramisu fraise spéculoos",
+            "price": 650,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Tiramisu caramel beurre salé",
+            "name_ar": "Tiramisu caramel beurre salé",
+            "name_en": "Tiramisu caramel beurre salé",
+            "price": 650,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Crème brulée à l'ancienne",
+            "name_ar": "Crème brulée à l'ancienne",
+            "name_en": "Crème brulée à l'ancienne",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Fondant au chocolat",
+            "name_ar": "Fondant au chocolat",
+            "name_en": "Fondant au chocolat",
+            "price": 650,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Nougat glacé",
+            "name_ar": "Nougat glacé",
+            "name_en": "Nougat glacé",
+            "price": 850,
+            "description_fr": "Nougat au miel et fruits secs amandes et pistaches",
+            "description_ar": "",
+            "special": true,
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "boissons-fraiches",
+        "label_fr": "Nos boissons fraîches",
+        "label_ar": "مشروبات باردة",
+        "label_en": "Cold Drinks",
+        "layout": "grid",
+        "icon": "glass",
+        "items": [
+          {
+            "name_fr": "Le paradisio",
+            "name_ar": "Le paradisio",
+            "name_en": "Le paradisio",
+            "price": 600,
+            "description_fr": "Orange, ananas, grenadine",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Le mangalini",
+            "name_ar": "Le mangalini",
+            "name_en": "Le mangalini",
+            "price": 600,
+            "description_fr": "Mangue, banane",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "La limonade orientale",
+            "name_ar": "La limonade orientale",
+            "name_en": "La limonade orientale",
+            "price": 600,
+            "description_fr": "Citron, menthe, miel",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Le mirage blanc",
+            "name_ar": "Le mirage blanc",
+            "name_en": "Le mirage blanc",
+            "price": 600,
+            "description_fr": "Lait, dattes, vanille, amandes effilées",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "L'iceberg",
+            "name_ar": "L'iceberg",
+            "name_en": "L'iceberg",
+            "price": 600,
+            "description_fr": "Vanille, citron, glace pilée",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Cocktail du jour",
+            "name_ar": "Cocktail du jour",
+            "name_en": "Cocktail du jour",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Orange pressée",
+            "name_ar": "Orange pressée",
+            "name_en": "Orange pressée",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Citron pressée",
+            "name_ar": "Citron pressée",
+            "name_en": "Citron pressée",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Diabolo grenadine",
+            "name_ar": "Diabolo grenadine",
+            "name_en": "Diabolo grenadine",
+            "price": 250,
+            "description_fr": "Eau pétillante",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Sirop menthe",
+            "name_ar": "Sirop menthe",
+            "name_en": "Sirop menthe",
+            "price": 200,
+            "description_fr": "Eau plate",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Mojito classique",
+            "name_ar": "Mojito classique",
+            "name_en": "Mojito classique",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Mojito mangue",
+            "name_ar": "Mojito mangue",
+            "name_en": "Mojito mangue",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Mojito fruit de la passion",
+            "name_ar": "Mojito fruit de la passion",
+            "name_en": "Mojito fruit de la passion",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Mojito fruit rouge",
+            "name_ar": "Mojito fruit rouge",
+            "name_en": "Mojito fruit rouge",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Mojito fraise",
+            "name_ar": "Mojito fraise",
+            "name_en": "Mojito fraise",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Milkshake banane",
+            "name_ar": "Milkshake banane",
+            "name_en": "Milkshake banane",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Milkshake fraise",
+            "name_ar": "Milkshake fraise",
+            "name_en": "Milkshake fraise",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Milkshake caramel",
+            "name_ar": "Milkshake caramel",
+            "name_en": "Milkshake caramel",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Milkshake vanille",
+            "name_ar": "Milkshake vanille",
+            "name_en": "Milkshake vanille",
+            "price": 600,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Milkshake Nutella",
+            "name_ar": "Milkshake Nutella",
+            "name_en": "Milkshake Nutella",
+            "price": 650,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Milkshake Nutella banane",
+            "name_ar": "Milkshake Nutella banane",
+            "name_en": "Milkshake Nutella banane",
+            "price": 700,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "boissons-chaudes",
+        "label_fr": "Nos boissons chaudes",
+        "label_ar": "مشروبات ساخنة",
+        "label_en": "Hot Drinks",
+        "layout": "grid",
+        "icon": "cup",
+        "items": [
+          {
+            "name_fr": "Café capsule illy / Nespresso",
+            "name_ar": "Café capsule illy / Nespresso",
+            "name_en": "Café capsule illy / Nespresso",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Café en grain illy",
+            "name_ar": "Café en grain illy",
+            "name_en": "Café en grain illy",
+            "price": 300,
+            "description_fr": "Café en grains illy fraîchement moulu sur place",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Lait chaud",
+            "name_ar": "Lait chaud",
+            "name_en": "Lait chaud",
+            "price": 200,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Café au lait",
+            "name_ar": "Café au lait",
+            "name_en": "Café au lait",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Café latte",
+            "name_ar": "Café latte",
+            "name_en": "Café latte",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Macchiato",
+            "name_ar": "Macchiato",
+            "name_en": "Macchiato",
+            "price": 450,
+            "description_fr": "Café espresso avec une mousse de lait et caramel",
+            "description_ar": "",
+            "special": false,
+            "image": null
           },
           {
             "name_fr": "Cappuccino",
-            "name_ar": "كابتشينو",
-            "price": 250,
-            "description_fr": "Mousse onctueuse et cacao amer.",
-            "description_ar": "رغوة ناعمة وكاكاو مر.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 250
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 350
-              }
-            ]
+            "name_ar": "Cappuccino",
+            "name_en": "Cappuccino",
+            "price": 450,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
           },
           {
-            "name_fr": "Café turc",
-            "name_ar": "قهوة تركية",
-            "price": 120,
-            "description_fr": "Préparé à la casserole, cardamome.",
-            "description_ar": "محضّرة في الكنكة مع الهيل.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 120
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 220
-              }
-            ]
+            "name_fr": "Mocaccino",
+            "name_ar": "Mocaccino",
+            "name_en": "Mocaccino",
+            "price": 450,
+            "description_fr": "Cappuccino, crème, chocolat et poudre de cacao",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Affogato",
+            "name_ar": "Affogato",
+            "name_en": "Affogato",
+            "price": 450,
+            "description_fr": "Café long avec une boule de glace vanille",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Café viennois",
+            "name_ar": "Café viennois",
+            "name_en": "Café viennois",
+            "price": 450,
+            "description_fr": "Café long avec une chantilly",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Café bonbon (Spécialité espagnole)",
+            "name_ar": "Café bonbon (Spécialité espagnole)",
+            "name_en": "Café bonbon (Spécialité espagnole)",
+            "price": 400,
+            "description_fr": "Expresso avec du lait concentré",
+            "description_ar": "",
+            "special": false,
+            "image": null
           },
           {
             "name_fr": "Chocolat chaud",
-            "name_ar": "شوكولاتة ساخنة",
+            "name_ar": "Chocolat chaud",
+            "name_en": "Chocolat chaud",
+            "price": 450,
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Chocolat viennois",
+            "name_ar": "Chocolat viennois",
+            "name_en": "Chocolat viennois",
+            "price": 550,
+            "description_fr": "Chocolat chaud avec chantilly",
+            "description_ar": "",
+            "special": false,
+            "image": null
+          },
+          {
+            "name_fr": "Thé à la menthe maison",
+            "name_ar": "Thé à la menthe maison",
+            "name_en": "Thé à la menthe maison",
             "price": 300,
-            "description_fr": "Chocolat noir fondu, crème fraîche.",
-            "description_ar": "شوكولاتة داكنة ذائبة مع كريمة.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 300
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 400
-              }
-            ]
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
           },
           {
-            "name_fr": "Thé à la menthe",
-            "name_ar": "شاي بالنعناع",
-            "price": 150,
-            "description_fr": "Thé vert et menthe fraîche.",
-            "description_ar": "شاي أخضر ونعناع طازج.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 150
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 250
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "cold",
-        "label_fr": "Froids",
-        "label_ar": "باردة",
-        "items": [
-          {
-            "name_fr": "Eau minérale",
-            "name_ar": "مياه معدنية",
-            "price": 50,
-            "description_fr": "Bouteille 50 cl, fraîche.",
-            "description_ar": "قارورة 50 سل، باردة.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 50
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 150
-              }
-            ]
-          },
-          {
-            "name_fr": "Citronnade maison",
-            "name_ar": "ليموناضة منزلية",
-            "price": 250,
-            "description_fr": "Citron pressé, menthe, un peu de miel.",
-            "description_ar": "ليمون طازج، نعناع وقليل من العسل.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 250
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 350
-              }
-            ]
-          },
-          {
-            "name_fr": "Jus d'orange frais",
-            "name_ar": "عصير برتقال طازج",
+            "name_fr": "Thé parfumé au choix",
+            "name_ar": "Thé parfumé au choix",
+            "name_en": "Thé parfumé au choix",
             "price": 300,
-            "description_fr": "Pressé à la commande.",
-            "description_ar": "يُعصر عند الطلب.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 300
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 400
-              }
-            ]
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
           },
           {
-            "name_fr": "Iced latte",
-            "name_ar": "آيس لاتيه",
-            "price": 350,
-            "description_fr": "Espresso, lait froid, glace pilée.",
-            "description_ar": "إسبريسو، حليب بارد وثلج مجروش.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 350
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 450
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "sweet",
-        "label_fr": "Douceurs",
-        "label_ar": "حلويات",
-        "items": [
-          {
-            "name_fr": "Tarte aux pommes",
-            "name_ar": "تارت التفاح",
+            "name_fr": "Tisane de verveine fraîche",
+            "name_ar": "Tisane de verveine fraîche",
+            "name_en": "Tisane de verveine fraîche",
             "price": 300,
-            "description_fr": "Pommes caramélisées, pâte sablée.",
-            "description_ar": "تفاح بالكراميل وعجينة رملية."
-          },
-          {
-            "name_fr": "Millefeuille",
-            "name_ar": "ميل فوي",
-            "price": 320,
-            "description_fr": "Crème pâtissière vanillée.",
-            "description_ar": "كريمة باتيسيير بالفانيليا."
-          },
-          {
-            "name_fr": "Croissant pur beurre",
-            "name_ar": "كرواسون بالزبدة",
-            "price": 90,
-            "description_fr": "Feuilleté doré, sorti du four le matin.",
-            "description_ar": "مورّق ذهبي يخرج من الفرن صباحاً."
-          },
-          {
-            "name_fr": "Pain au chocolat",
-            "name_ar": "بان أو شوكولا",
-            "price": 110,
-            "description_fr": "Deux barres de chocolat noir.",
-            "description_ar": "قطعتا شوكولاتة داكنة."
-          },
-          {
-            "name_fr": "Cheesecake",
-            "name_ar": "تشيز كيك",
-            "price": 350,
-            "description_fr": "Base biscuitée, coulis de fruits rouges.",
-            "description_ar": "قاعدة بسكويت مع صوص الفواكه الحمراء."
+            "description_fr": "",
+            "description_ar": "",
+            "special": false,
+            "image": null
           }
         ]
       }
     ]
   },
-  "gallery": [
-    {
-      "label_fr": "Espresso",
-      "label_ar": "إسبريسو",
-      "icon": "cup",
-      "cls": "big"
-    },
-    {
-      "label_fr": "Pâtisseries",
-      "label_ar": "حلويات",
-      "icon": "cake",
-      "cls": ""
-    },
-    {
-      "label_fr": "Notre terrasse",
-      "label_ar": "تراسنا",
-      "icon": "terrace",
-      "cls": ""
-    },
-    {
-      "label_fr": "Grains de spécialité",
-      "label_ar": "حبوب مختصة",
-      "icon": "beans",
-      "cls": ""
-    },
-    {
-      "label_fr": "Intérieur cosy",
-      "label_ar": "ديكور دافئ",
-      "icon": "lamp",
-      "cls": "wide"
-    },
-    {
-      "label_fr": "Douceurs",
-      "label_ar": "لذائذ",
-      "icon": "croissant",
-      "cls": ""
-    }
-  ],
   "source": {
-    "file": "sites/cafes.json",
-    "raw_name": "Cafétéria - Champs Élysées"
+    "url": null,
+    "note": "Menu officiel fourni par le client (69 articles, 10 catégories)",
+    "items": 69
   },
-  "folder": "cafe-05-cafeteria-champs-elysees"
+  "folder": "champs-elysees"
 }

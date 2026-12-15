@@ -1,6 +1,6 @@
 /* ============================================================
-   iComputer Urban Tech DZ — QR Menus · Modern menu behaviour
-   Language FR/AR · category chips · dish sheet · WhatsApp cart
+   Ô Champs-Élysées — Café & Snack · Parisian White & Gold QR Menu
+   Home <-> category slides (click or swipe) · FR/AR/EN · live search · cart (copy or WhatsApp)
    ============================================================ */
 (function () {
   'use strict';
@@ -13,33 +13,22 @@
   var cart = {}; /* key(nameFr) -> {nameFr, nameAr, price, qty} */
   var DEMO_WHATSAPP_LINK = 'https://wa.me/rai.med.elamine'; /* cafes-sites/assets/promo-bar.js */
 
-  /* ---------- Status (open now) ---------- */
-  function toMin(value) {
-    if (!value || value.indexOf(':') === -1) return null;
-    var parts = value.split(':');
-    var h = parseInt(parts[0], 10), m = parseInt(parts[1], 10);
-    if (isNaN(h) || isNaN(m)) return null;
-    return h * 60 + m;
+  var CATEGORY_ORDER = ['salades','crepes-salees','gaufres-salees','sandwichs-burgers','instants-gourmands','crepes-sucrees','gaufres-sucrees','verrines','boissons-fraiches','boissons-chaudes'];
+
+  /* ---------- Open-now status (Fri 16:00-21:30, other days 11:00-21:30) ---------- */
+  function toMin(v) {
+    if (!v || v.indexOf(':') === -1) return null;
+    var p = v.split(':'), h = parseInt(p[0], 10), m = parseInt(p[1], 10);
+    return (isNaN(h) || isNaN(m)) ? null : h * 60 + m;
   }
   function isOpenNow() {
-    var o = toMin(SITE.opens), c = toMin(SITE.closes);
-    if (o === null && c === null) return null;
-    if (o === 0 && c === 1439) return true;
-    var now = new Date(), n = now.getHours() * 60 + now.getMinutes();
-    if (o !== null && c !== null) {
-      var close = c === 0 ? 1440 : c;
-      if (close <= o) close += 1440;
-      if (n < o) n += 1440;
-      return n >= o && n < close;
-    }
-    if (o !== null) return n >= o && n < 23 * 60;
-    if (c !== null) {
-      var open = 6 * 60, cc = c === 0 ? 1440 : c;
-      if (cc <= open) cc += 1440;
-      if (n < open) n += 1440;
-      return n >= open && n < cc;
-    }
-    return null;
+    var close = toMin(SITE.closes || '21:30');
+    if (close === null) return null;
+    var date = new Date();
+    var open = toMin(date.getDay() === 5 ? (SITE.fridayOpens || SITE.opens) : SITE.opens);
+    if (open === null) return null;
+    var n = date.getHours() * 60 + date.getMinutes();
+    return n >= open && n < close;
   }
 
   /* ---------- Demo announcement ticker (top marquee, FR/AR/EN) ---------- */
@@ -105,9 +94,8 @@
     html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
 
     Array.prototype.forEach.call(document.querySelectorAll('[data-fr]'), function (el) {
-      var value = lang === 'en'
-        ? (el.getAttribute('data-en') || el.getAttribute('data-fr'))
-        : el.getAttribute('data-' + lang);
+      var value = lang === 'en' ? (el.getAttribute('data-en') || el.getAttribute('data-fr'))
+                               : el.getAttribute('data-' + lang);
       if (value !== null) el.textContent = value;
     });
     Array.prototype.forEach.call(document.querySelectorAll('[data-ph-fr]'), function (el) {
@@ -136,20 +124,15 @@
       statusText.setAttribute('data-ar', ar);
       statusText.setAttribute('data-en', en);
       statusText.textContent = lang === 'ar' ? ar : (lang === 'en' ? en : fr);
-    } else if (statusText) {
-      var wrap = document.getElementById('statusWrap');
-      if (wrap) wrap.style.display = 'none';
     }
 
     buildDemoTicker(lang);
     renderCart();
     try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
   }
-
   langButtons.forEach(function (btn) {
     btn.addEventListener('click', function () { applyLang(btn.getAttribute('data-lang-btn')); });
   });
-
   var saved = null, queryLang = null;
   try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
   try { queryLang = new URLSearchParams(window.location.search).get('lang'); } catch (e) {}
@@ -163,39 +146,220 @@
     tickerResizeTimer = window.setTimeout(function () { buildDemoTicker(currentLang); }, 120);
   });
 
-  /* ---------- Chips filter (restaurant cards) ---------- */
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.m-chip'));
-  var cards = Array.prototype.slice.call(document.querySelectorAll('.m-card'));
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      var filter = chip.getAttribute('data-filter');
-      chips.forEach(function (c) {
-        var active = c === chip;
-        c.classList.toggle('active', active);
-        c.setAttribute('aria-pressed', active ? 'true' : 'false');
-      });
-      var shown = 0;
-      cards.forEach(function (card) {
-        var show = filter === 'all' || card.getAttribute('data-cat') === filter;
-        card.classList.toggle('hidden', !show);
-        if (show) shown++;
-      });
-      var empty = document.getElementById('emptyState');
-      if (empty) empty.classList.toggle('show', shown === 0);
+  /* ---------- Views: home <-> category slides / search ---------- */
+  var views = Array.prototype.slice.call(document.querySelectorAll('.view'));
+  var homeView = document.getElementById('view-home');
+  var searchView = document.getElementById('view-search');
+  var currentCat = null;
+
+  function showView(key) {
+    currentCat = CATEGORY_ORDER.indexOf(key) !== -1 ? key : null;
+    views.forEach(function (v) {
+      var active = currentCat ? v.id === 'view-' + currentCat : v === homeView;
+      v.classList.toggle('is-active', active);
     });
+    window.scrollTo(0, 0);
+  }
+  function showSearchView() {
+    currentCat = null;
+    views.forEach(function (v) { v.classList.toggle('is-active', v === searchView); });
+    window.scrollTo(0, 0);
+  }
+  function openCategory(key, push) {
+    if (CATEGORY_ORDER.indexOf(key) === -1) { showView(null); return; }
+    showView(key);
+    if (push !== false && ('#' + key) !== window.location.hash) {
+      try { history.pushState(null, '', '#' + key); } catch (e) { window.location.hash = key; }
+    }
+  }
+  function goHome(push) {
+    showView(null);
+    if (push !== false && window.location.hash) {
+      try { history.pushState(null, '', window.location.pathname + window.location.search); } catch (e) {}
+    }
+  }
+  function stepCategory(dir) {
+    if (!currentCat) return;
+    var i = CATEGORY_ORDER.indexOf(currentCat);
+    var next = i + dir;
+    if (next < 0 || next >= CATEGORY_ORDER.length) { goHome(); return; }
+    openCategory(CATEGORY_ORDER[next]);
+  }
+  function viewFromHash() {
+    var key = (window.location.hash || '').replace('#', '');
+    if (CATEGORY_ORDER.indexOf(key) !== -1) showView(key); else showView(null);
+  }
+
+  document.addEventListener('click', function (ev) {
+    var opener = ev.target.closest ? ev.target.closest('[data-open]') : null;
+    if (opener) { openCategory(opener.getAttribute('data-open')); return; }
+    var back = ev.target.closest ? ev.target.closest('[data-go-home]') : null;
+    if (back) { goHome(); return; }
+    var nav = ev.target.closest ? ev.target.closest('[data-nav]') : null;
+    if (nav) { stepCategory(nav.getAttribute('data-nav') === 'next' ? 1 : -1); }
   });
 
-  /* ---------- Cart (add -> WhatsApp order) ---------- */
+  window.addEventListener('hashchange', viewFromHash);
+  window.addEventListener('popstate', viewFromHash);
+  viewFromHash();
+
+  /* ---------- Swipe between slides ---------- */
+  var touchStartX = null, touchStartY = null;
+  document.addEventListener('touchstart', function (ev) {
+    if (!currentCat || ev.touches.length !== 1) { touchStartX = null; return; }
+    touchStartX = ev.touches[0].clientX; touchStartY = ev.touches[0].clientY;
+  }, { passive: true });
+  document.addEventListener('touchend', function (ev) {
+    if (touchStartX === null || !currentCat) return;
+    var t = ev.changedTouches[0];
+    var dx = t.clientX - touchStartX, dy = t.clientY - touchStartY;
+    touchStartX = null;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    var rtl = document.documentElement.getAttribute('dir') === 'rtl';
+    var swipeNext = rtl ? dx > 0 : dx < 0;
+    stepCategory(swipeNext ? 1 : -1);
+  }, { passive: true });
+
+  document.addEventListener('keydown', function (ev) {
+    if (!currentCat) return;
+    if (ev.key === 'ArrowRight') stepCategory(1);
+    else if (ev.key === 'ArrowLeft') stepCategory(-1);
+    else if (ev.key === 'Escape') goHome();
+  });
+
+  /* ---------- Live search ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchResults = document.getElementById('searchResults');
+  var searchEmpty = document.getElementById('searchEmpty');
+  var searchCount = document.getElementById('searchCount');
+  var searchQuery = document.getElementById('searchQuery');
+  var searchIndex = null;
+
+  function normalizeText(s) {
+    return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
+  }
+  function buildSearchIndex() {
+    if (searchIndex) return searchIndex;
+    searchIndex = [];
+    Array.prototype.forEach.call(document.querySelectorAll('.cat-view[data-cat]'), function (section) {
+      var titleEl = section.querySelector('.cat-title');
+      var catLabel = titleEl ? titleEl.textContent : section.getAttribute('data-cat');
+      Array.prototype.forEach.call(section.querySelectorAll('[data-add]'), function (btn) {
+        var card = btn.closest('article');
+        var img = card ? card.querySelector('img') : null;
+        searchIndex.push({
+          nameFr: btn.getAttribute('data-name-fr'),
+          nameAr: btn.getAttribute('data-name-ar'),
+          price: parseInt(btn.getAttribute('data-price'), 10),
+          img: img ? img.getAttribute('src') : null,
+          catLabel: catLabel
+        });
+      });
+    });
+    return searchIndex;
+  }
+  function renderSearch(query) {
+    if (!searchResults) return;
+    var q = normalizeText(query);
+    var results = buildSearchIndex().filter(function (it) {
+      return normalizeText(it.nameFr).indexOf(q) !== -1 || normalizeText(it.catLabel).indexOf(q) !== -1;
+    });
+    searchResults.textContent = '';
+    results.forEach(function (it) {
+      var row = document.createElement('article');
+      row.className = 'search-row';
+
+      var media = document.createElement('div');
+      media.className = 'search-media';
+      if (it.img) {
+        var im = document.createElement('img');
+        im.src = it.img; im.alt = it.nameFr; im.loading = 'lazy';
+        im.onerror = function () { im.remove(); };
+        media.appendChild(im);
+      } else {
+        var ph = document.createElement('span');
+        ph.className = 'zz-ph';
+        ph.setAttribute('aria-hidden', 'true');
+        ph.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/></svg>';
+        media.appendChild(ph);
+      }
+      row.appendChild(media);
+
+      var info = document.createElement('div');
+      info.className = 'search-info';
+      var nm = document.createElement('span');
+      nm.className = 'search-name'; nm.setAttribute('dir', 'auto');
+      nm.textContent = currentLang === 'ar' ? (it.nameAr || it.nameFr) : it.nameFr;
+      info.appendChild(nm);
+      var chip = document.createElement('span');
+      chip.className = 'search-cat';
+      chip.textContent = it.catLabel;
+      info.appendChild(chip);
+      row.appendChild(info);
+
+      var pr = document.createElement('span');
+      pr.className = 'search-price'; pr.setAttribute('dir', 'ltr');
+      pr.textContent = it.price.toLocaleString('fr-DZ') + ' DA';
+      row.appendChild(pr);
+
+      var add = document.createElement('button');
+      add.type = 'button'; add.className = 'add-btn'; add.textContent = '+';
+      add.setAttribute('data-add', '');
+      add.setAttribute('data-name-fr', it.nameFr);
+      add.setAttribute('data-name-ar', it.nameAr || it.nameFr);
+      add.setAttribute('data-price', String(it.price));
+      row.appendChild(add);
+
+      searchResults.appendChild(row);
+    });
+    if (searchCount) searchCount.textContent = String(results.length);
+    if (searchQuery) searchQuery.textContent = '« ' + query.trim() + ' »';
+    if (searchEmpty) searchEmpty.hidden = results.length > 0;
+  }
+  if (searchInput) {
+    searchInput.addEventListener('input', function () {
+      var q = searchInput.value.trim();
+      if (q.length < 2) {
+        if (searchView && searchView.classList.contains('is-active')) showView(null);
+        return;
+      }
+      renderSearch(q);
+      if (!searchView.classList.contains('is-active')) showSearchView();
+    });
+    searchInput.addEventListener('search', function () {
+      if (!searchInput.value.trim()) showView(null);
+    });
+  }
+
+  /* ---------- Cart (single price per item -> copy or WhatsApp order) ---------- */
   var cartBar = document.getElementById('cartBar');
   var cartCount = document.getElementById('cartCount');
   var cartTotal = document.getElementById('cartTotal');
   var cartWa = document.getElementById('cartWa');
+  var cartWaLabel = document.getElementById('cartWaLabel');
   var cartClear = document.getElementById('cartClear');
   var app = document.querySelector('.m-app');
   var waBase = (document.body.getAttribute('data-wa') || '').trim();
+  var copiedTimer = null;
 
-  function cartEntries() {
-    return Object.keys(cart).map(function (k) { return cart[k]; });
+  function cartEntries() { return Object.keys(cart).map(function (k) { return cart[k]; }); }
+  function fmt(n) { return n.toLocaleString('fr-DZ'); }
+
+  function orderMessage() {
+    var entries = cartEntries();
+    var total = 0;
+    entries.forEach(function (e) { total += e.qty * e.price; });
+    var lines = entries.map(function (e) {
+      var name = currentLang === 'ar' ? (e.nameAr || e.nameFr) : e.nameFr;
+      return '- ' + e.qty + ' x ' + name + ' = ' + fmt(e.qty * e.price) + ' DA';
+    });
+    if (currentLang === 'ar') {
+      return 'مرحباً ' + (SITE.nameAr || SITE.name || '') + '، أريد أن أطلب:\n' + lines.join('\n') + '\nالمجموع: ' + fmt(total) + ' DA';
+    }
+    if (currentLang === 'en') {
+      return 'Hello ' + (SITE.name || '') + ', I would like to order:\n' + lines.join('\n') + '\nTotal: ' + fmt(total) + ' DA';
+    }
+    return 'Bonjour ' + (SITE.name || '') + ', je commande :\n' + lines.join('\n') + '\nTotal : ' + fmt(total) + ' DA';
   }
 
   function renderCart() {
@@ -211,21 +375,44 @@
       : (currentLang === 'en'
         ? count + (count === 1 ? ' item' : ' items')
         : count + (count === 1 ? ' article' : ' articles'));
-    if (cartTotal) cartTotal.textContent = total.toLocaleString('fr-DZ') + ' DA';
+    if (cartTotal) cartTotal.textContent = fmt(total) + ' DA';
 
-    if (waBase) {
-      var lines = entries.map(function (e) {
-        var name = currentLang === 'ar' ? (e.nameAr || e.nameFr) : e.nameFr;
-        return '- ' + e.qty + ' x ' + name + ' = ' + (e.qty * e.price).toLocaleString('fr-DZ') + ' DA';
-      });
-      var message = currentLang === 'ar'
-        ? 'مرحباً ' + (SITE.nameAr || SITE.name || '') + '، أريد أن أطلب:\n' + lines.join('\n') + '\nالمجموع: ' + total.toLocaleString('fr-DZ') + ' DA'
-        : (currentLang === 'en'
-          ? 'Hello ' + (SITE.name || '') + ', I would like to order:\n' + lines.join('\n') + '\nTotal: ' + total.toLocaleString('fr-DZ') + ' DA'
-          : 'Bonjour ' + (SITE.name || '') + ', je commande :\n' + lines.join('\n') + '\nTotal : ' + total.toLocaleString('fr-DZ') + ' DA');
-      cartWa.setAttribute('href', waBase + (waBase.indexOf('?') === -1 ? '?' : '&') + 'text=' + encodeURIComponent(message));
+    if (cartWa && waBase) {
+      cartWa.setAttribute('href', waBase + (waBase.indexOf('?') === -1 ? '?' : '&') + 'text=' + encodeURIComponent(orderMessage()));
       cartWa.removeAttribute('aria-disabled');
     }
+  }
+
+  function copyOrder() {
+    var text = orderMessage();
+    function done() {
+      if (!cartWaLabel) return;
+      var original = cartWaLabel.getAttribute('data-' + currentLang) || cartWaLabel.textContent;
+      cartWaLabel.textContent = currentLang === 'ar' ? 'تم النسخ ✓' : (currentLang === 'en' ? 'Copied ✓' : 'Copié ✓');
+      if (copiedTimer) window.clearTimeout(copiedTimer);
+      copiedTimer = window.setTimeout(function () { cartWaLabel.textContent = original; }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else {
+      fallbackCopy(text); done();
+    }
+  }
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  if (cartWa && !waBase) {
+    cartWa.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      if (Object.keys(cart).length) copyOrder();
+    });
   }
 
   function addToCart(nameFr, nameAr, price) {
@@ -237,65 +424,12 @@
 
   document.addEventListener('click', function (ev) {
     var addBtn = ev.target.closest ? ev.target.closest('[data-add]') : null;
-    if (addBtn) {
-      ev.stopPropagation();
-      addToCart(addBtn.getAttribute('data-name-fr'), addBtn.getAttribute('data-name-ar'),
-                parseInt(addBtn.getAttribute('data-price'), 10));
-      addBtn.classList.add('added');
-      setTimeout(function () { addBtn.classList.remove('added'); }, 700);
-      return;
-    }
-    var card = ev.target.closest ? ev.target.closest('.m-card') : null;
-    if (card) openSheet(card);
+    if (!addBtn) return;
+    addToCart(addBtn.getAttribute('data-name-fr'), addBtn.getAttribute('data-name-ar'),
+              parseInt(addBtn.getAttribute('data-price'), 10));
+    addBtn.classList.add('added');
+    setTimeout(function () { addBtn.classList.remove('added'); }, 700);
   });
 
-  if (cartClear) cartClear.addEventListener('click', function () {
-    cart = {};
-    renderCart();
-  });
-
-  /* ---------- Detail sheet ---------- */
-  var backdrop = document.getElementById('sheetBackdrop');
-  var sheetVisual = document.getElementById('sheetVisual');
-  var sheetName = document.getElementById('sheetName');
-  var sheetDesc = document.getElementById('sheetDesc');
-  var sheetAdd = document.getElementById('sheetAdd');
-  var sheetPrice = document.getElementById('sheetPrice');
-
-  function openSheet(card) {
-    if (!backdrop) return;
-    var visual = card.querySelector('.m-visual');
-    var addBtn = card.querySelector('[data-add]');
-    var nameEl = card.querySelector('.m-card-name');
-    var descEl = card.querySelector('.m-card-desc');
-    if (sheetVisual) sheetVisual.innerHTML = visual ? visual.innerHTML : '';
-    if (sheetName) sheetName.textContent = nameEl ? nameEl.textContent : '';
-    if (sheetDesc) sheetDesc.textContent = descEl ? descEl.textContent : '';
-    if (sheetAdd && addBtn) {
-      sheetAdd.setAttribute('data-add', '');
-      sheetAdd.setAttribute('data-name-fr', addBtn.getAttribute('data-name-fr') || '');
-      sheetAdd.setAttribute('data-name-ar', addBtn.getAttribute('data-name-ar') || '');
-      sheetAdd.setAttribute('data-price', addBtn.getAttribute('data-price') || '');
-    }
-    if (sheetPrice && addBtn) sheetPrice.textContent = addBtn.getAttribute('data-price') + ' DA';
-    backdrop.classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeSheet() {
-    if (!backdrop) return;
-    backdrop.classList.remove('open');
-    document.body.style.overflow = '';
-  }
-
-  if (backdrop) {
-    backdrop.addEventListener('click', function (ev) { if (ev.target === backdrop) closeSheet(); });
-    var closeBtn = document.getElementById('sheetClose');
-    if (closeBtn) closeBtn.addEventListener('click', closeSheet);
-    document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') closeSheet(); });
-  }
-
-  /* ---------- Year ---------- */
-  var yearEl = document.getElementById('year');
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+  if (cartClear) cartClear.addEventListener('click', function () { cart = {}; renderCart(); });
 })();
