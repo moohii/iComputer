@@ -11,6 +11,7 @@
   var langButtons = Array.prototype.slice.call(document.querySelectorAll('[data-lang-btn]'));
   var currentLang = 'fr';
   var cart = {}; /* key(nameFr) -> {nameFr, nameAr, price, qty} */
+  var DEMO_WHATSAPP_LINK = 'https://wa.me/rai.med.elamine'; /* cafes-sites/assets/promo-bar.js */
 
   /* ---------- Status (open now) ---------- */
   function toMin(value) {
@@ -41,15 +42,72 @@
     return null;
   }
 
+  /* ---------- Demo announcement ticker (top marquee, FR/AR/EN) ---------- */
+  function buildDemoTicker(lang) {
+    var ticker = document.getElementById('demoTicker');
+    var track = document.getElementById('demoTickerTrack');
+    var app = document.querySelector('.m-app');
+    if (!ticker || !track) return;
+
+    var messages = {
+      fr: 'Site démo — envie d\'un site professionnel pour votre café ? Contactez-moi sur WhatsApp',
+      ar: 'موقع تجريبي — تريد موقعاً احترافياً لمقهاك؟ تواصل معي عبر واتساب',
+      en: 'Demo site — want a professional website for your café? Message me on WhatsApp'
+    };
+    var waMessages = {
+      fr: 'Bonjour, j\'ai vu la bibliothèque de sites démo et je souhaite un site professionnel pour mon café.',
+      ar: 'مرحباً، رأيت مكتبة المواقع التجريبية وأريد موقعاً احترافياً لمقهاي.',
+      en: 'Hello, I saw the demo website library and I would like a professional website for my café.'
+    };
+    var message = messages[lang] || messages.fr;
+    var waMessage = waMessages[lang] || waMessages.fr;
+    var href = DEMO_WHATSAPP_LINK + '?text=' + encodeURIComponent(waMessage);
+
+    ticker.classList.toggle('is-rtl', lang === 'ar');
+    ticker.setAttribute('aria-label', lang === 'ar' ? 'إعلان تجريبي واتساب' : (lang === 'en' ? 'Demo website announcement' : 'Annonce de démonstration'));
+
+    var first = document.createElement('div');
+    first.className = 'm-demo-ticker-copy';
+    first.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    var link = document.createElement('a');
+    link.className = 'm-demo-ticker-link';
+    link.href = href;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = message;
+    first.appendChild(link);
+
+    var second = document.createElement('div');
+    second.className = 'm-demo-ticker-copy';
+    second.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    second.setAttribute('aria-hidden', 'true');
+    var duplicate = document.createElement('span');
+    duplicate.textContent = message;
+    second.appendChild(duplicate);
+
+    track.textContent = '';
+    track.appendChild(first);
+    track.appendChild(second);
+
+    var copyWidth = first.getBoundingClientRect().width;
+    var duration = copyWidth > 0 ? copyWidth / 62 : 20;
+    track.style.setProperty('--ticker-duration', duration.toFixed(2) + 's');
+    track.style.setProperty('--ticker-duration-slow', (duration * 3).toFixed(2) + 's');
+    var height = ticker.getBoundingClientRect().height;
+    if (app) app.style.setProperty('--demo-ticker-height', height + 'px');
+  }
+
   /* ---------- Language ---------- */
   function applyLang(lang) {
-    lang = lang === 'ar' ? 'ar' : 'fr';
+    lang = lang === 'ar' ? 'ar' : (lang === 'en' ? 'en' : 'fr');
     currentLang = lang;
     html.setAttribute('lang', lang);
     html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
 
     Array.prototype.forEach.call(document.querySelectorAll('[data-fr]'), function (el) {
-      var value = el.getAttribute('data-' + lang);
+      var value = lang === 'en'
+        ? (el.getAttribute('data-en') || el.getAttribute('data-fr'))
+        : el.getAttribute('data-' + lang);
       if (value !== null) el.textContent = value;
     });
     Array.prototype.forEach.call(document.querySelectorAll('[data-ph-fr]'), function (el) {
@@ -63,7 +121,7 @@
       btn.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
 
-    var title = lang === 'ar' ? SITE.titleAr : SITE.titleFr;
+    var title = lang === 'ar' ? SITE.titleAr : (lang === 'en' ? (SITE.titleEn || SITE.titleFr) : SITE.titleFr);
     if (title) document.title = title;
 
     var openState = isOpenNow();
@@ -73,14 +131,17 @@
       statusDot.classList.toggle('closed', !openState);
       var fr = openState ? 'Ouvert maintenant' : 'Fermé actuellement';
       var ar = openState ? 'مفتوح الآن' : 'مغلق حالياً';
+      var en = openState ? 'Open now' : 'Currently closed';
       statusText.setAttribute('data-fr', fr);
       statusText.setAttribute('data-ar', ar);
-      statusText.textContent = lang === 'ar' ? ar : fr;
+      statusText.setAttribute('data-en', en);
+      statusText.textContent = lang === 'ar' ? ar : (lang === 'en' ? en : fr);
     } else if (statusText) {
       var wrap = document.getElementById('statusWrap');
       if (wrap) wrap.style.display = 'none';
     }
 
+    buildDemoTicker(lang);
     renderCart();
     try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
   }
@@ -92,7 +153,15 @@
   var saved = null, queryLang = null;
   try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) {}
   try { queryLang = new URLSearchParams(window.location.search).get('lang'); } catch (e) {}
-  applyLang(queryLang === 'ar' ? 'ar' : (queryLang === 'fr' ? 'fr' : (saved === 'ar' ? 'ar' : 'fr')));
+  applyLang(queryLang === 'ar' || queryLang === 'en' || queryLang === 'fr' ? queryLang
+           : (saved === 'ar' || saved === 'en' ? saved : 'fr'));
+
+  /* ---------- Ticker resize ---------- */
+  var tickerResizeTimer = null;
+  window.addEventListener('resize', function () {
+    if (tickerResizeTimer) window.clearTimeout(tickerResizeTimer);
+    tickerResizeTimer = window.setTimeout(function () { buildDemoTicker(currentLang); }, 120);
+  });
 
   /* ---------- Chips filter (restaurant cards) ---------- */
   var chips = Array.prototype.slice.call(document.querySelectorAll('.m-chip'));
@@ -139,7 +208,9 @@
     if (!count) return;
     if (cartCount) cartCount.textContent = currentLang === 'ar'
       ? count + (count === 1 ? ' صنف في الطلب' : ' أصناف في الطلب')
-      : count + (count === 1 ? ' article' : ' articles');
+      : (currentLang === 'en'
+        ? count + (count === 1 ? ' item' : ' items')
+        : count + (count === 1 ? ' article' : ' articles'));
     if (cartTotal) cartTotal.textContent = total.toLocaleString('fr-DZ') + ' DA';
 
     if (waBase) {
@@ -149,7 +220,9 @@
       });
       var message = currentLang === 'ar'
         ? 'مرحباً ' + (SITE.nameAr || SITE.name || '') + '، أريد أن أطلب:\n' + lines.join('\n') + '\nالمجموع: ' + total.toLocaleString('fr-DZ') + ' DA'
-        : 'Bonjour ' + (SITE.name || '') + ', je commande :\n' + lines.join('\n') + '\nTotal : ' + total.toLocaleString('fr-DZ') + ' DA';
+        : (currentLang === 'en'
+          ? 'Hello ' + (SITE.name || '') + ', I would like to order:\n' + lines.join('\n') + '\nTotal: ' + total.toLocaleString('fr-DZ') + ' DA'
+          : 'Bonjour ' + (SITE.name || '') + ', je commande :\n' + lines.join('\n') + '\nTotal : ' + total.toLocaleString('fr-DZ') + ' DA');
       cartWa.setAttribute('href', waBase + (waBase.indexOf('?') === -1 ? '?' : '&') + 'text=' + encodeURIComponent(message));
       cartWa.removeAttribute('aria-disabled');
     }

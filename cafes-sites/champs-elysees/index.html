@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ô Champs-Élysées — Café & Snack · Menu QR</title>
+<meta name="description" content="Ô Champs-Élysées Café & Snack — salades, crêpes, gaufres, burgers, cocktails et cafés. Menu QR.">
+<meta name="theme-color" content="#C5A059">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="stylesheet" href="css/menu-modern.css">
+</head>
+<body data-wa="">
+<div class="m-app" id="top">
+<div class="m-demo-ticker" id="demoTicker" role="region" aria-label="Annonce / إعلان">
+  <div class="m-demo-ticker-viewport" id="demoTickerViewport">
+    <div class="m-demo-ticker-track" id="demoTickerTrack"></div>
+  </div>
+</div>
+<a class="home-float" href="https://icomputer.netlify.app/" aria-label="Retour à la page principale / العودة للصفحة الرئيسية" title="Accueil / الرئيسية"><img src="assets/logo1.png" alt="iComputer"></a>
+
+  <!-- ===== HOME VIEW ===== -->
+  <div class="view is-active" id="view-home">
+    <header class="m-hero">
+      <img class="m-hero-logo" src="assets/logo.jpg" alt="Ô Champs-Élysées — Café &amp; Snack">
+      <h1 class="sr-only">Ô CHAMPS-ÉLYSÉES — CAFÉ &amp; SNACK</h1>
+      <div class="m-lang" role="group" aria-label="Langue / اللغة">
+        <button type="button" data-lang-btn="fr" class="active" aria-pressed="true">FR</button>
+        <button type="button" data-lang-btn="ar" aria-pressed="false">AR</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="searchInput" type="search" autocomplete="off" data-ph-fr="Rechercher une crêpe, un burger, un cocktail…" data-ph-ar="ابحث عن كريب أو برغر أو كوكتيل…" data-ph-en="Search crêpe, burger, cocktail…" placeholder="Rechercher une crêpe, un burger, un cocktail…" aria-label="Recherche / بحث">
+    </div>
+    <nav class="m-home" aria-label="Menu">
+<button type="button" class="cat-btn" data-open="salades" data-side="right">
+      <span class="cat-btn-label" data-fr="Nos Salades" data-ar="سلطات" data-en="Our Salads">Nos Salades</span>
+      <span class="cat-btn-count" data-fr="3 articles" data-ar="3 صنف" data-en="3 items">3 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16a8 8 0 0 1-16 0Z"/><path d="M8 12c0-3 1.5-5 4-6 0 2.5 1 4 3 4.5"/><circle cx="15.5" cy="8" r="2"/></svg></span>
+    </button>
+<button type="button" class="cat-btn" data-open="crepes-salees" data-side="left">
+      <span class="cat-btn-label" data-fr="Nos crêpes salées" data-ar="كريب مالح" data-en="Our Savory Crêpes">Nos crêpes salées</span>
+      <span class="cat-btn-count" data-fr="3 articles" data-ar="3 صنف" data-en="3 items">3 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 7.5c1.2 1.4 1.2 2.6 0 4M9.5 10.2c.8 1.2.8 2.2 0 3.4M14.5 10.2c-.8 1.2-.8 2.2 0 3.4"/></svg></span>
+    </button>
+<button type="button" class="cat-btn" data-open="gaufres-salees" data-side="right">
+      <span class="cat-btn-label" data-fr="Nos gaufres salées" data-ar="وافل مالح" data-en="Our Savory Waffles">Nos gaufres salées</span>
+      <span class="cat-btn-count" data-fr="3 articles" data-ar="3 صنف" data-en="3 items">3 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg></span>
+    </button>
+<button type="button" class="cat-btn" data-open="sandwichs-burgers" data-side="left">
+      <span class="cat-btn-label" data-fr="Nos sandwichs et burgers" data-ar="سندويشات وبرغر" data-en="Sandwiches &amp; Burgers">Nos sandwichs et burgers</span>
+      <span class="cat-btn-count" data-fr="9 articles" data-ar="9 صنف" data-en="9 items">9 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 5.5 0 0 1 14 0Z"/><path d="M4 13.5h16"/><path d="M5 13.5c1.5 1.4 3-1 4.5.2s3 1.4 4.5.2 3-1.4 4.5.2"/><path d="M5 18.5h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/></svg></span>
+    </button>
+<button type="button" class="cat-btn" data-open="instants-gourmands" data-side="right">
+      <span class="cat-btn-label" data-fr="Nos instants gourmands" data-ar="لحظات لذيذة" data-en="Gourmet Moments">Nos instants gourmands</span>
+      <span class="cat-btn-count" data-fr="2 articles" data-ar="2 صنف" data-en="2 items">2 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 8.5C6 5.5 9 4 12 4s6 1.5 7.5 4.5c-1.8.4-2.8 1.6-3.4 3.2-.5 1.3-1.8 2.3-4.1 2.3s-3.6-1-4.1-2.3c-.6-1.6-1.6-2.8-3.4-3.2Z"/><path d="M7.5 6.5C8 8 8 9.3 7.6 10.6M16.5 6.5C16 8 16 9.3 16.4 10.6M12 4v4"/></svg></span>
+    </button>
+<button type="button" class="cat-btn" data-open="crepes-sucrees" data-side="left">
+      <span class="cat-btn-label" data-fr="Nos crêpes sucrées" data-ar="كريب حلو" data-en="Sweet Crêpes">Nos crêpes sucrées</span>
+      <span class="cat-btn-count" data-fr="3 articles" data-ar="3 صنف" data-en="3 items">3 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 7.5c1.2 1.4 1.2 2.6 0 4M9.5 10.2c.8 1.2.8 2.2 0 3.4M14.5 10.2c-.8 1.2-.8 2.2 0 3.4"/></svg></span>
+    </button>
+<button type="button" class="cat-btn" data-open="gaufres-sucrees" data-side="right">
+      <span class="cat-btn-label" data-fr="Nos gaufres sucrées" data-ar="وافل حلو" data-en="Sweet Waffles">Nos gaufres sucrées</span>
+      <span class="cat-btn-count" data-fr="3 articles" data-ar="3 صنف" data-en="3 items">3 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg></span>
+    </button>
+<button type="button" class="cat-btn" data-open="verrines" data-side="left">
+      <span class="cat-btn-label" data-fr="Nos verrines &amp; La spécialité de la maison" data-ar="فيرين وطبق الدار الخاص" data-en="Verrines &amp; House Specialty">Nos verrines &amp; La spécialité de la maison</span>
+      <span class="cat-btn-count" data-fr="6 articles" data-ar="6 صنف" data-en="6 items">6 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 13a3 3 0 0 1-3 2.8h-4A3 3 0 0 1 7 16L6 3Z"/><path d="M6.6 9h10.8M7.2 13.5h9.6"/></svg></span>
+    </button>
+<button type="button" class="cat-btn" data-open="boissons-fraiches" data-side="right">
+      <span class="cat-btn-label" data-fr="Nos boissons fraîches" data-ar="مشروبات باردة" data-en="Cold Drinks">Nos boissons fraîches</span>
+      <span class="cat-btn-count" data-fr="21 articles" data-ar="21 صنف" data-en="21 items">21 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span>
+    </button>
+<button type="button" class="cat-btn" data-open="boissons-chaudes" data-side="left">
+      <span class="cat-btn-label" data-fr="Nos boissons chaudes" data-ar="مشروبات ساخنة" data-en="Hot Drinks">Nos boissons chaudes</span>
+      <span class="cat-btn-count" data-fr="16 articles" data-ar="16 صنف" data-en="16 items">16 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span>
+    </button>
+    </nav>
+  </div>
+
+  <!-- ===== SEARCH RESULTS VIEW ===== -->
+  <section class="view cat-view" id="view-search" aria-label="Recherche">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" id="searchCount" dir="ltr">0</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Résultats" data-ar="نتائج البحث" data-en="Results">Résultats</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" id="searchQuery"></p>
+    </div>
+    <div class="search-list" id="searchResults"></div>
+    <p class="search-empty" id="searchEmpty" hidden data-fr="Aucun article trouvé." data-ar="لا توجد نتائج." data-en="No items found.">Aucun article trouvé.</p>
+  </section>
+
+  <!-- ===== CATEGORY VIEWS (swipe / click slides) ===== -->
+<section class="view cat-view" id="view-salades" data-cat="salades" aria-label="Nos Salades">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">3</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Nos Salades" data-ar="سلطات" data-en="Our Salads">Nos Salades</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Fraîcheur &amp; raffinement" data-ar="انتعاش ورقي" data-en="Fresh &amp; refined">Fraîcheur &amp; raffinement</p>
+    </div>
+
+    <div class="zz-list" dir="ltr"><article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16a8 8 0 0 1-16 0Z"/><path d="M8 12c0-3 1.5-5 4-6 0 2.5 1 4 3 4.5"/><circle cx="15.5" cy="8" r="2"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Salade normande camembert pané" data-ar="Salade normande camembert pané" data-en="Salade normande camembert pané">Salade normande camembert pané</h3>
+                <p class="zz-desc" dir="auto" data-fr="Camembert pané façon du chef, garniture" data-ar="Camembert pané façon du chef, garniture">Camembert pané façon du chef, garniture</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">750 DA</span><button type="button" class="add-btn" data-add data-name-fr="Salade normande camembert pané" data-name-ar="Salade normande camembert pané" data-price="750" aria-label="Ajouter Salade normande camembert pané">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16a8 8 0 0 1-16 0Z"/><path d="M8 12c0-3 1.5-5 4-6 0 2.5 1 4 3 4.5"/><circle cx="15.5" cy="8" r="2"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Salade césar" data-ar="Salade césar" data-en="Salade césar">Salade césar</h3>
+                <p class="zz-desc" dir="auto" data-fr="Laitue romaine, poulet, tomate, parmesan" data-ar="Laitue romaine, poulet, tomate, parmesan">Laitue romaine, poulet, tomate, parmesan</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">1 100 DA</span><button type="button" class="add-btn" data-add data-name-fr="Salade césar" data-name-ar="Salade césar" data-price="1100" aria-label="Ajouter Salade césar">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16a8 8 0 0 1-16 0Z"/><path d="M8 12c0-3 1.5-5 4-6 0 2.5 1 4 3 4.5"/><circle cx="15.5" cy="8" r="2"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Croustillant de saumon" data-ar="Croustillant de saumon" data-en="Croustillant de saumon">Croustillant de saumon</h3>
+                <p class="zz-desc" dir="auto" data-fr="Saumon fumé, écrasé de pomme de terre, garniture" data-ar="Saumon fumé, écrasé de pomme de terre, garniture">Saumon fumé, écrasé de pomme de terre, garniture</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">1 800 DA</span><button type="button" class="add-btn" data-add data-name-fr="Croustillant de saumon" data-name-ar="Croustillant de saumon" data-price="1800" aria-label="Ajouter Croustillant de saumon">+</button></div>
+              </div>
+            </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+<section class="view cat-view" id="view-crepes-salees" data-cat="crepes-salees" aria-label="Nos crêpes salées">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">3</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Nos crêpes salées" data-ar="كريب مالح" data-en="Our Savory Crêpes">Nos crêpes salées</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Nos crêpes salées maison" data-ar="كريب مالح منزلي" data-en="Homemade savory crêpes">Nos crêpes salées maison</p>
+    </div>
+
+    <div class="zz-list" dir="ltr"><article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 7.5c1.2 1.4 1.2 2.6 0 4M9.5 10.2c.8 1.2.8 2.2 0 3.4M14.5 10.2c-.8 1.2-.8 2.2 0 3.4"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="La provençale" data-ar="La provençale" data-en="La provençale">La provençale</h3>
+                <p class="zz-desc" dir="auto" data-fr="Poivrons, oignons, olives noires, champignons, un œuf, chiffonnade de salade" data-ar="Poivrons, oignons, olives noires, champignons, un œuf, chiffonnade de salade">Poivrons, oignons, olives noires, champignons, un œuf, chiffonnade de salade</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">850 DA</span><button type="button" class="add-btn" data-add data-name-fr="La provençale" data-name-ar="La provençale" data-price="850" aria-label="Ajouter La provençale">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 7.5c1.2 1.4 1.2 2.6 0 4M9.5 10.2c.8 1.2.8 2.2 0 3.4M14.5 10.2c-.8 1.2-.8 2.2 0 3.4"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="La picarde" data-ar="La picarde" data-en="La picarde">La picarde</h3>
+                <p class="zz-desc" dir="auto" data-fr="Poulet, champignons, crème blanche, chiffonnade de salade" data-ar="Poulet, champignons, crème blanche, chiffonnade de salade">Poulet, champignons, crème blanche, chiffonnade de salade</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">1 100 DA</span><button type="button" class="add-btn" data-add data-name-fr="La picarde" data-name-ar="La picarde" data-price="1100" aria-label="Ajouter La picarde">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 7.5c1.2 1.4 1.2 2.6 0 4M9.5 10.2c.8 1.2.8 2.2 0 3.4M14.5 10.2c-.8 1.2-.8 2.2 0 3.4"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="La norvégienne" data-ar="La norvégienne" data-en="La norvégienne">La norvégienne</h3>
+                <p class="zz-desc" dir="auto" data-fr="Saumon fumé, crème d&#x27;aneth, chiffonnade de salade" data-ar="Saumon fumé, crème d&#x27;aneth, chiffonnade de salade">Saumon fumé, crème d&#x27;aneth, chiffonnade de salade</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">1 800 DA</span><button type="button" class="add-btn" data-add data-name-fr="La norvégienne" data-name-ar="La norvégienne" data-price="1800" aria-label="Ajouter La norvégienne">+</button></div>
+              </div>
+            </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+<section class="view cat-view" id="view-gaufres-salees" data-cat="gaufres-salees" aria-label="Nos gaufres salées">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">3</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Nos gaufres salées" data-ar="وافل مالح" data-en="Our Savory Waffles">Nos gaufres salées</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Gaufres salées dorées" data-ar="وافل مالح ذهبي" data-en="Golden savory waffles">Gaufres salées dorées</p>
+    </div>
+
+    <div class="zz-list" dir="ltr"><article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="La Savoyarde" data-ar="La Savoyarde" data-en="La Savoyarde">La Savoyarde</h3>
+                <p class="zz-desc" dir="auto" data-fr="Jambon, gruyère, chiffonnade de salade" data-ar="Jambon, gruyère, chiffonnade de salade">Jambon, gruyère, chiffonnade de salade</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">1 200 DA</span><button type="button" class="add-btn" data-add data-name-fr="La Savoyarde" data-name-ar="La Savoyarde" data-price="1200" aria-label="Ajouter La Savoyarde">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="La catalane" data-ar="La catalane" data-en="La catalane">La catalane</h3>
+                <p class="zz-desc" dir="auto" data-fr="Thon, olives noires, tomate, chiffonnade de salade" data-ar="Thon, olives noires, tomate, chiffonnade de salade">Thon, olives noires, tomate, chiffonnade de salade</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">950 DA</span><button type="button" class="add-btn" data-add data-name-fr="La catalane" data-name-ar="La catalane" data-price="950" aria-label="Ajouter La catalane">+</button></div>
+              </div>
+            </article>
+<article class="zz-item is-special">
+              <div class="zz-media"><span class="crown-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 8l4 3.5L12 5l5 6.5L21 8l-1.6 9H4.6L3 8Z"/></svg></span><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="« Miss Ô Champs Elysées »" data-ar="« Miss Ô Champs Elysées »" data-en="« Miss Ô Champs Elysées »">« Miss Ô Champs Elysées »</h3>
+                <span class="zz-special" data-fr="Spécialité de la maison" data-ar="طبق الدار الخاص" data-en="House specialty">Spécialité de la maison</span><p class="zz-desc" dir="auto" data-fr="Avocat, saumon fumé, chèvre frais" data-ar="Avocat, saumon fumé, chèvre frais">Avocat, saumon fumé, chèvre frais</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">1 800 DA</span><button type="button" class="add-btn" data-add data-name-fr="« Miss Ô Champs Elysées »" data-name-ar="« Miss Ô Champs Elysées »" data-price="1800" aria-label="Ajouter « Miss Ô Champs Elysées »">+</button></div>
+              </div>
+            </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+<section class="view cat-view" id="view-sandwichs-burgers" data-cat="sandwichs-burgers" aria-label="Nos sandwichs et burgers">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">9</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Nos sandwichs et burgers" data-ar="سندويشات وبرغر" data-en="Sandwiches &amp; Burgers">Nos sandwichs et burgers</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Sandwichs, burgers &amp; tacos" data-ar="سندويشات وبرغر وتاكوس" data-en="Sandwiches, burgers &amp; tacos">Sandwichs, burgers &amp; tacos</p>
+    </div>
+
+    <div class="zz-list" dir="ltr"><article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 5.5 0 0 1 14 0Z"/><path d="M4 13.5h16"/><path d="M5 13.5c1.5 1.4 3-1 4.5.2s3 1.4 4.5.2 3-1.4 4.5.2"/><path d="M5 18.5h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Sandwich parisien (l&#x27;authentique)" data-ar="Sandwich parisien (l&#x27;authentique)" data-en="Sandwich parisien (l&#x27;authentique)">Sandwich parisien (l&#x27;authentique)</h3>
+                <p class="zz-desc" dir="auto" data-fr="Demie baguette parisienne. Crudités, jambon, Gruyère" data-ar="Demie baguette parisienne. Crudités, jambon, Gruyère">Demie baguette parisienne. Crudités, jambon, Gruyère</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">750 DA</span><button type="button" class="add-btn" data-add data-name-fr="Sandwich parisien (l&#x27;authentique)" data-name-ar="Sandwich parisien (l&#x27;authentique)" data-price="750" aria-label="Ajouter Sandwich parisien (l&#x27;authentique)">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 5.5 0 0 1 14 0Z"/><path d="M4 13.5h16"/><path d="M5 13.5c1.5 1.4 3-1 4.5.2s3 1.4 4.5.2 3-1.4 4.5.2"/><path d="M5 18.5h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Panini raclette" data-ar="Panini raclette" data-en="Panini raclette">Panini raclette</h3>
+                <p class="zz-desc" dir="auto" data-fr="Jambon, fromage" data-ar="Jambon, fromage">Jambon, fromage</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">650 DA</span><button type="button" class="add-btn" data-add data-name-fr="Panini raclette" data-name-ar="Panini raclette" data-price="650" aria-label="Ajouter Panini raclette">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 5.5 0 0 1 14 0Z"/><path d="M4 13.5h16"/><path d="M5 13.5c1.5 1.4 3-1 4.5.2s3 1.4 4.5.2 3-1.4 4.5.2"/><path d="M5 18.5h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Panini saumon fumé et crème fraîche" data-ar="Panini saumon fumé et crème fraîche" data-en="Panini saumon fumé et crème fraîche">Panini saumon fumé et crème fraîche</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">850 DA</span><button type="button" class="add-btn" data-add data-name-fr="Panini saumon fumé et crème fraîche" data-name-ar="Panini saumon fumé et crème fraîche" data-price="850" aria-label="Ajouter Panini saumon fumé et crème fraîche">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 5.5 0 0 1 14 0Z"/><path d="M4 13.5h16"/><path d="M5 13.5c1.5 1.4 3-1 4.5.2s3 1.4 4.5.2 3-1.4 4.5.2"/><path d="M5 18.5h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Le coq burger" data-ar="Le coq burger" data-en="Le coq burger">Le coq burger</h3>
+                <p class="zz-desc" dir="auto" data-fr="Steak de poulet pané, laitue, tomate, sauce fromagère, œuf miroir" data-ar="Steak de poulet pané, laitue, tomate, sauce fromagère, œuf miroir">Steak de poulet pané, laitue, tomate, sauce fromagère, œuf miroir</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">750 DA</span><button type="button" class="add-btn" data-add data-name-fr="Le coq burger" data-name-ar="Le coq burger" data-price="750" aria-label="Ajouter Le coq burger">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 5.5 0 0 1 14 0Z"/><path d="M4 13.5h16"/><path d="M5 13.5c1.5 1.4 3-1 4.5.2s3 1.4 4.5.2 3-1.4 4.5.2"/><path d="M5 18.5h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Le bourgeois burger" data-ar="Le bourgeois burger" data-en="Le bourgeois burger">Le bourgeois burger</h3>
+                <p class="zz-desc" dir="auto" data-fr="Viande, saucisse, salade, tomate, oignons caramélisés, champignons, sauce fromagère" data-ar="Viande, saucisse, salade, tomate, oignons caramélisés, champignons, sauce fromagère">Viande, saucisse, salade, tomate, oignons caramélisés, champignons, sauce fromagère</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">950 DA</span><button type="button" class="add-btn" data-add data-name-fr="Le bourgeois burger" data-name-ar="Le bourgeois burger" data-price="950" aria-label="Ajouter Le bourgeois burger">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 5.5 0 0 1 14 0Z"/><path d="M4 13.5h16"/><path d="M5 13.5c1.5 1.4 3-1 4.5.2s3 1.4 4.5.2 3-1.4 4.5.2"/><path d="M5 18.5h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Le tacos lyonnais" data-ar="Le tacos lyonnais" data-en="Le tacos lyonnais">Le tacos lyonnais</h3>
+                <p class="zz-desc" dir="auto" data-fr="Viande, frites, sauce fromagère" data-ar="Viande, frites, sauce fromagère">Viande, frites, sauce fromagère</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">850 DA</span><button type="button" class="add-btn" data-add data-name-fr="Le tacos lyonnais" data-name-ar="Le tacos lyonnais" data-price="850" aria-label="Ajouter Le tacos lyonnais">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 5.5 0 0 1 14 0Z"/><path d="M4 13.5h16"/><path d="M5 13.5c1.5 1.4 3-1 4.5.2s3 1.4 4.5.2 3-1.4 4.5.2"/><path d="M5 18.5h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Le tacos forestier" data-ar="Le tacos forestier" data-en="Le tacos forestier">Le tacos forestier</h3>
+                <p class="zz-desc" dir="auto" data-fr="Poulet, champignon, oignons, frites, poivrons, sauce forestière maison" data-ar="Poulet, champignon, oignons, frites, poivrons, sauce forestière maison">Poulet, champignon, oignons, frites, poivrons, sauce forestière maison</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">800 DA</span><button type="button" class="add-btn" data-add data-name-fr="Le tacos forestier" data-name-ar="Le tacos forestier" data-price="800" aria-label="Ajouter Le tacos forestier">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 5.5 0 0 1 14 0Z"/><path d="M4 13.5h16"/><path d="M5 13.5c1.5 1.4 3-1 4.5.2s3 1.4 4.5.2 3-1.4 4.5.2"/><path d="M5 18.5h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Le mixte tacos du chef" data-ar="Le mixte tacos du chef" data-en="Le mixte tacos du chef">Le mixte tacos du chef</h3>
+                <p class="zz-desc" dir="auto" data-fr="Poulet, viande, poivrons, oignon, sauce fromagère" data-ar="Poulet, viande, poivrons, oignon, sauce fromagère">Poulet, viande, poivrons, oignon, sauce fromagère</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">950 DA</span><button type="button" class="add-btn" data-add data-name-fr="Le mixte tacos du chef" data-name-ar="Le mixte tacos du chef" data-price="950" aria-label="Ajouter Le mixte tacos du chef">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10a7 5.5 0 0 1 14 0Z"/><path d="M4 13.5h16"/><path d="M5 13.5c1.5 1.4 3-1 4.5.2s3 1.4 4.5.2 3-1.4 4.5.2"/><path d="M5 18.5h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Barquette de frite" data-ar="Barquette de frite" data-en="Barquette de frite">Barquette de frite</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">200 DA</span><button type="button" class="add-btn" data-add data-name-fr="Barquette de frite" data-name-ar="Barquette de frite" data-price="200" aria-label="Ajouter Barquette de frite">+</button></div>
+              </div>
+            </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+<section class="view cat-view" id="view-instants-gourmands" data-cat="instants-gourmands" aria-label="Nos instants gourmands">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">2</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Nos instants gourmands" data-ar="لحظات لذيذة" data-en="Gourmet Moments">Nos instants gourmands</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Petits plaisirs du matin" data-ar="ملذات صباحية صغيرة" data-en="Morning treats">Petits plaisirs du matin</p>
+    </div>
+
+    <div class="zz-list" dir="ltr"><article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 8.5C6 5.5 9 4 12 4s6 1.5 7.5 4.5c-1.8.4-2.8 1.6-3.4 3.2-.5 1.3-1.8 2.3-4.1 2.3s-3.6-1-4.1-2.3c-.6-1.6-1.6-2.8-3.4-3.2Z"/><path d="M7.5 6.5C8 8 8 9.3 7.6 10.6M16.5 6.5C16 8 16 9.3 16.4 10.6M12 4v4"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Croissant / pain au chocolat" data-ar="Croissant / pain au chocolat" data-en="Croissant / pain au chocolat">Croissant / pain au chocolat</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">150 DA</span><button type="button" class="add-btn" data-add data-name-fr="Croissant / pain au chocolat" data-name-ar="Croissant / pain au chocolat" data-price="150" aria-label="Ajouter Croissant / pain au chocolat">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 8.5C6 5.5 9 4 12 4s6 1.5 7.5 4.5c-1.8.4-2.8 1.6-3.4 3.2-.5 1.3-1.8 2.3-4.1 2.3s-3.6-1-4.1-2.3c-.6-1.6-1.6-2.8-3.4-3.2Z"/><path d="M7.5 6.5C8 8 8 9.3 7.6 10.6M16.5 6.5C16 8 16 9.3 16.4 10.6M12 4v4"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Pâtisserie du jour" data-ar="Pâtisserie du jour" data-en="Pâtisserie du jour">Pâtisserie du jour</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">500 DA</span><button type="button" class="add-btn" data-add data-name-fr="Pâtisserie du jour" data-name-ar="Pâtisserie du jour" data-price="500" aria-label="Ajouter Pâtisserie du jour">+</button></div>
+              </div>
+            </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+<section class="view cat-view" id="view-crepes-sucrees" data-cat="crepes-sucrees" aria-label="Nos crêpes sucrées">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">3</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Nos crêpes sucrées" data-ar="كريب حلو" data-en="Sweet Crêpes">Nos crêpes sucrées</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Crêpes sucrées gourmandes" data-ar="كريب حلو لذيذ" data-en="Sweet crêpes">Crêpes sucrées gourmandes</p>
+    </div>
+
+    <div class="zz-list" dir="ltr"><article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 7.5c1.2 1.4 1.2 2.6 0 4M9.5 10.2c.8 1.2.8 2.2 0 3.4M14.5 10.2c-.8 1.2-.8 2.2 0 3.4"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Crêpe Nutella" data-ar="Crêpe Nutella" data-en="Crêpe Nutella">Crêpe Nutella</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">750 DA</span><button type="button" class="add-btn" data-add data-name-fr="Crêpe Nutella" data-name-ar="Crêpe Nutella" data-price="750" aria-label="Ajouter Crêpe Nutella">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 7.5c1.2 1.4 1.2 2.6 0 4M9.5 10.2c.8 1.2.8 2.2 0 3.4M14.5 10.2c-.8 1.2-.8 2.2 0 3.4"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Crêpe Nutella banane" data-ar="Crêpe Nutella banane" data-en="Crêpe Nutella banane">Crêpe Nutella banane</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">850 DA</span><button type="button" class="add-btn" data-add data-name-fr="Crêpe Nutella banane" data-name-ar="Crêpe Nutella banane" data-price="850" aria-label="Ajouter Crêpe Nutella banane">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 7.5c1.2 1.4 1.2 2.6 0 4M9.5 10.2c.8 1.2.8 2.2 0 3.4M14.5 10.2c-.8 1.2-.8 2.2 0 3.4"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Crêpe aux fruits" data-ar="Crêpe aux fruits" data-en="Crêpe aux fruits">Crêpe aux fruits</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">950 DA</span><button type="button" class="add-btn" data-add data-name-fr="Crêpe aux fruits" data-name-ar="Crêpe aux fruits" data-price="950" aria-label="Ajouter Crêpe aux fruits">+</button></div>
+              </div>
+            </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+<section class="view cat-view" id="view-gaufres-sucrees" data-cat="gaufres-sucrees" aria-label="Nos gaufres sucrées">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">3</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Nos gaufres sucrées" data-ar="وافل حلو" data-en="Sweet Waffles">Nos gaufres sucrées</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Gaufres sucrées croustillantes" data-ar="وافل حلو مقرمش" data-en="Crispy sweet waffles">Gaufres sucrées croustillantes</p>
+    </div>
+
+    <div class="zz-list" dir="ltr"><article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="La classique Nutella" data-ar="La classique Nutella" data-en="La classique Nutella">La classique Nutella</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">750 DA</span><button type="button" class="add-btn" data-add data-name-fr="La classique Nutella" data-name-ar="La classique Nutella" data-price="750" aria-label="Ajouter La classique Nutella">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Nutella banane" data-ar="Nutella banane" data-en="Nutella banane">Nutella banane</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">850 DA</span><button type="button" class="add-btn" data-add data-name-fr="Nutella banane" data-name-ar="Nutella banane" data-price="850" aria-label="Ajouter Nutella banane">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M9 4v16M15 4v16M4 9h16M4 15h16"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="La gourmande caramel beurre salé et boule de glace" data-ar="La gourmande caramel beurre salé et boule de glace" data-en="La gourmande caramel beurre salé et boule de glace">La gourmande caramel beurre salé et boule de glace</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">950 DA</span><button type="button" class="add-btn" data-add data-name-fr="La gourmande caramel beurre salé et boule de glace" data-name-ar="La gourmande caramel beurre salé et boule de glace" data-price="950" aria-label="Ajouter La gourmande caramel beurre salé et boule de glace">+</button></div>
+              </div>
+            </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+<section class="view cat-view" id="view-verrines" data-cat="verrines" aria-label="Nos verrines &amp; La spécialité de la maison">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">6</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Nos verrines &amp; La spécialité de la maison" data-ar="فيرين وطبق الدار الخاص" data-en="Verrines &amp; House Specialty">Nos verrines &amp; La spécialité de la maison</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Verrines &amp; spécialité de la maison" data-ar="فيرين وطبق الدار الخاص" data-en="Verrines &amp; house specialty">Verrines &amp; spécialité de la maison</p>
+    </div>
+
+    <div class="zz-list" dir="ltr"><article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 13a3 3 0 0 1-3 2.8h-4A3 3 0 0 1 7 16L6 3Z"/><path d="M6.6 9h10.8M7.2 13.5h9.6"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Tiramisu café" data-ar="Tiramisu café" data-en="Tiramisu café">Tiramisu café</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">650 DA</span><button type="button" class="add-btn" data-add data-name-fr="Tiramisu café" data-name-ar="Tiramisu café" data-price="650" aria-label="Ajouter Tiramisu café">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 13a3 3 0 0 1-3 2.8h-4A3 3 0 0 1 7 16L6 3Z"/><path d="M6.6 9h10.8M7.2 13.5h9.6"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Tiramisu fraise spéculoos" data-ar="Tiramisu fraise spéculoos" data-en="Tiramisu fraise spéculoos">Tiramisu fraise spéculoos</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">650 DA</span><button type="button" class="add-btn" data-add data-name-fr="Tiramisu fraise spéculoos" data-name-ar="Tiramisu fraise spéculoos" data-price="650" aria-label="Ajouter Tiramisu fraise spéculoos">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 13a3 3 0 0 1-3 2.8h-4A3 3 0 0 1 7 16L6 3Z"/><path d="M6.6 9h10.8M7.2 13.5h9.6"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Tiramisu caramel beurre salé" data-ar="Tiramisu caramel beurre salé" data-en="Tiramisu caramel beurre salé">Tiramisu caramel beurre salé</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">650 DA</span><button type="button" class="add-btn" data-add data-name-fr="Tiramisu caramel beurre salé" data-name-ar="Tiramisu caramel beurre salé" data-price="650" aria-label="Ajouter Tiramisu caramel beurre salé">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 13a3 3 0 0 1-3 2.8h-4A3 3 0 0 1 7 16L6 3Z"/><path d="M6.6 9h10.8M7.2 13.5h9.6"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Crème brulée à l&#x27;ancienne" data-ar="Crème brulée à l&#x27;ancienne" data-en="Crème brulée à l&#x27;ancienne">Crème brulée à l&#x27;ancienne</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Crème brulée à l&#x27;ancienne" data-name-ar="Crème brulée à l&#x27;ancienne" data-price="600" aria-label="Ajouter Crème brulée à l&#x27;ancienne">+</button></div>
+              </div>
+            </article>
+<article class="zz-item">
+              <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 13a3 3 0 0 1-3 2.8h-4A3 3 0 0 1 7 16L6 3Z"/><path d="M6.6 9h10.8M7.2 13.5h9.6"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Fondant au chocolat" data-ar="Fondant au chocolat" data-en="Fondant au chocolat">Fondant au chocolat</h3>
+                
+                <div class="zz-foot"><span class="zz-price" dir="ltr">650 DA</span><button type="button" class="add-btn" data-add data-name-fr="Fondant au chocolat" data-name-ar="Fondant au chocolat" data-price="650" aria-label="Ajouter Fondant au chocolat">+</button></div>
+              </div>
+            </article>
+<article class="zz-item is-special">
+              <div class="zz-media"><span class="crown-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 8l4 3.5L12 5l5 6.5L21 8l-1.6 9H4.6L3 8Z"/></svg></span><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 13a3 3 0 0 1-3 2.8h-4A3 3 0 0 1 7 16L6 3Z"/><path d="M6.6 9h10.8M7.2 13.5h9.6"/></svg></span></div>
+              <div class="zz-text">
+                <h3 class="zz-name" dir="auto" data-fr="Nougat glacé" data-ar="Nougat glacé" data-en="Nougat glacé">Nougat glacé</h3>
+                <span class="zz-special" data-fr="Spécialité de la maison" data-ar="طبق الدار الخاص" data-en="House specialty">Spécialité de la maison</span><p class="zz-desc" dir="auto" data-fr="Nougat au miel et fruits secs amandes et pistaches" data-ar="Nougat au miel et fruits secs amandes et pistaches">Nougat au miel et fruits secs amandes et pistaches</p>
+                <div class="zz-foot"><span class="zz-price" dir="ltr">850 DA</span><button type="button" class="add-btn" data-add data-name-fr="Nougat glacé" data-name-ar="Nougat glacé" data-price="850" aria-label="Ajouter Nougat glacé">+</button></div>
+              </div>
+            </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+<section class="view cat-view" id="view-boissons-fraiches" data-cat="boissons-fraiches" aria-label="Nos boissons fraîches">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">21</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Nos boissons fraîches" data-ar="مشروبات باردة" data-en="Cold Drinks">Nos boissons fraîches</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Cocktails, jus, mojitos &amp; milkshakes" data-ar="كوكتيلات وعصائر وموهيتو وميلك شيك" data-en="Cocktails, juices, mojitos &amp; milkshakes">Cocktails, jus, mojitos &amp; milkshakes</p>
+    </div>
+
+    <div class="drink-grid"><article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Le paradisio" data-ar="Le paradisio" data-en="Le paradisio">Le paradisio</h3>
+                <p class="drink-desc" dir="auto" data-fr="Orange, ananas, grenadine" data-ar="Orange, ananas, grenadine">Orange, ananas, grenadine</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Le paradisio" data-name-ar="Le paradisio" data-price="600" aria-label="Ajouter Le paradisio">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Le mangalini" data-ar="Le mangalini" data-en="Le mangalini">Le mangalini</h3>
+                <p class="drink-desc" dir="auto" data-fr="Mangue, banane" data-ar="Mangue, banane">Mangue, banane</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Le mangalini" data-name-ar="Le mangalini" data-price="600" aria-label="Ajouter Le mangalini">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="La limonade orientale" data-ar="La limonade orientale" data-en="La limonade orientale">La limonade orientale</h3>
+                <p class="drink-desc" dir="auto" data-fr="Citron, menthe, miel" data-ar="Citron, menthe, miel">Citron, menthe, miel</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="La limonade orientale" data-name-ar="La limonade orientale" data-price="600" aria-label="Ajouter La limonade orientale">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Le mirage blanc" data-ar="Le mirage blanc" data-en="Le mirage blanc">Le mirage blanc</h3>
+                <p class="drink-desc" dir="auto" data-fr="Lait, dattes, vanille, amandes effilées" data-ar="Lait, dattes, vanille, amandes effilées">Lait, dattes, vanille, amandes effilées</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Le mirage blanc" data-name-ar="Le mirage blanc" data-price="600" aria-label="Ajouter Le mirage blanc">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="L&#x27;iceberg" data-ar="L&#x27;iceberg" data-en="L&#x27;iceberg">L&#x27;iceberg</h3>
+                <p class="drink-desc" dir="auto" data-fr="Vanille, citron, glace pilée" data-ar="Vanille, citron, glace pilée">Vanille, citron, glace pilée</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="L&#x27;iceberg" data-name-ar="L&#x27;iceberg" data-price="600" aria-label="Ajouter L&#x27;iceberg">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Cocktail du jour" data-ar="Cocktail du jour" data-en="Cocktail du jour">Cocktail du jour</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Cocktail du jour" data-name-ar="Cocktail du jour" data-price="600" aria-label="Ajouter Cocktail du jour">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Orange pressée" data-ar="Orange pressée" data-en="Orange pressée">Orange pressée</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Orange pressée" data-name-ar="Orange pressée" data-price="600" aria-label="Ajouter Orange pressée">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Citron pressée" data-ar="Citron pressée" data-en="Citron pressée">Citron pressée</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Citron pressée" data-name-ar="Citron pressée" data-price="600" aria-label="Ajouter Citron pressée">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Diabolo grenadine" data-ar="Diabolo grenadine" data-en="Diabolo grenadine">Diabolo grenadine</h3>
+                <p class="drink-desc" dir="auto" data-fr="Eau pétillante" data-ar="Eau pétillante">Eau pétillante</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">250 DA</span><button type="button" class="add-btn" data-add data-name-fr="Diabolo grenadine" data-name-ar="Diabolo grenadine" data-price="250" aria-label="Ajouter Diabolo grenadine">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Sirop menthe" data-ar="Sirop menthe" data-en="Sirop menthe">Sirop menthe</h3>
+                <p class="drink-desc" dir="auto" data-fr="Eau plate" data-ar="Eau plate">Eau plate</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">200 DA</span><button type="button" class="add-btn" data-add data-name-fr="Sirop menthe" data-name-ar="Sirop menthe" data-price="200" aria-label="Ajouter Sirop menthe">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Mojito classique" data-ar="Mojito classique" data-en="Mojito classique">Mojito classique</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Mojito classique" data-name-ar="Mojito classique" data-price="600" aria-label="Ajouter Mojito classique">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Mojito mangue" data-ar="Mojito mangue" data-en="Mojito mangue">Mojito mangue</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Mojito mangue" data-name-ar="Mojito mangue" data-price="600" aria-label="Ajouter Mojito mangue">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Mojito fruit de la passion" data-ar="Mojito fruit de la passion" data-en="Mojito fruit de la passion">Mojito fruit de la passion</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Mojito fruit de la passion" data-name-ar="Mojito fruit de la passion" data-price="600" aria-label="Ajouter Mojito fruit de la passion">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Mojito fruit rouge" data-ar="Mojito fruit rouge" data-en="Mojito fruit rouge">Mojito fruit rouge</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Mojito fruit rouge" data-name-ar="Mojito fruit rouge" data-price="600" aria-label="Ajouter Mojito fruit rouge">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Mojito fraise" data-ar="Mojito fraise" data-en="Mojito fraise">Mojito fraise</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Mojito fraise" data-name-ar="Mojito fraise" data-price="600" aria-label="Ajouter Mojito fraise">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Milkshake banane" data-ar="Milkshake banane" data-en="Milkshake banane">Milkshake banane</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Milkshake banane" data-name-ar="Milkshake banane" data-price="600" aria-label="Ajouter Milkshake banane">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Milkshake fraise" data-ar="Milkshake fraise" data-en="Milkshake fraise">Milkshake fraise</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Milkshake fraise" data-name-ar="Milkshake fraise" data-price="600" aria-label="Ajouter Milkshake fraise">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Milkshake caramel" data-ar="Milkshake caramel" data-en="Milkshake caramel">Milkshake caramel</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Milkshake caramel" data-name-ar="Milkshake caramel" data-price="600" aria-label="Ajouter Milkshake caramel">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Milkshake vanille" data-ar="Milkshake vanille" data-en="Milkshake vanille">Milkshake vanille</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">600 DA</span><button type="button" class="add-btn" data-add data-name-fr="Milkshake vanille" data-name-ar="Milkshake vanille" data-price="600" aria-label="Ajouter Milkshake vanille">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Milkshake Nutella" data-ar="Milkshake Nutella" data-en="Milkshake Nutella">Milkshake Nutella</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">650 DA</span><button type="button" class="add-btn" data-add data-name-fr="Milkshake Nutella" data-name-ar="Milkshake Nutella" data-price="650" aria-label="Ajouter Milkshake Nutella">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1.2 16a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 3Z"/><path d="M6.8 10h10.4"/><path d="M13.5 3 15 8.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Milkshake Nutella banane" data-ar="Milkshake Nutella banane" data-en="Milkshake Nutella banane">Milkshake Nutella banane</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">700 DA</span><button type="button" class="add-btn" data-add data-name-fr="Milkshake Nutella banane" data-name-ar="Milkshake Nutella banane" data-price="700" aria-label="Ajouter Milkshake Nutella banane">+</button></div>
+              </div>
+            </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+<section class="view cat-view" id="view-boissons-chaudes" data-cat="boissons-chaudes" aria-label="Nos boissons chaudes">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">16</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Nos boissons chaudes" data-ar="مشروبات ساخنة" data-en="Hot Drinks">Nos boissons chaudes</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Cafés &amp; boissons chaudes" data-ar="قهوة ومشروبات ساخنة" data-en="Coffee &amp; hot drinks">Cafés &amp; boissons chaudes</p>
+    </div>
+
+    <div class="drink-grid"><article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Café capsule illy / Nespresso" data-ar="Café capsule illy / Nespresso" data-en="Café capsule illy / Nespresso">Café capsule illy / Nespresso</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">300 DA</span><button type="button" class="add-btn" data-add data-name-fr="Café capsule illy / Nespresso" data-name-ar="Café capsule illy / Nespresso" data-price="300" aria-label="Ajouter Café capsule illy / Nespresso">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Café en grain illy" data-ar="Café en grain illy" data-en="Café en grain illy">Café en grain illy</h3>
+                <p class="drink-desc" dir="auto" data-fr="Café en grains illy fraîchement moulu sur place" data-ar="Café en grains illy fraîchement moulu sur place">Café en grains illy fraîchement moulu sur place</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">300 DA</span><button type="button" class="add-btn" data-add data-name-fr="Café en grain illy" data-name-ar="Café en grain illy" data-price="300" aria-label="Ajouter Café en grain illy">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Lait chaud" data-ar="Lait chaud" data-en="Lait chaud">Lait chaud</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">200 DA</span><button type="button" class="add-btn" data-add data-name-fr="Lait chaud" data-name-ar="Lait chaud" data-price="200" aria-label="Ajouter Lait chaud">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Café au lait" data-ar="Café au lait" data-en="Café au lait">Café au lait</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">400 DA</span><button type="button" class="add-btn" data-add data-name-fr="Café au lait" data-name-ar="Café au lait" data-price="400" aria-label="Ajouter Café au lait">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Café latte" data-ar="Café latte" data-en="Café latte">Café latte</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">400 DA</span><button type="button" class="add-btn" data-add data-name-fr="Café latte" data-name-ar="Café latte" data-price="400" aria-label="Ajouter Café latte">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Macchiato" data-ar="Macchiato" data-en="Macchiato">Macchiato</h3>
+                <p class="drink-desc" dir="auto" data-fr="Café espresso avec une mousse de lait et caramel" data-ar="Café espresso avec une mousse de lait et caramel">Café espresso avec une mousse de lait et caramel</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">450 DA</span><button type="button" class="add-btn" data-add data-name-fr="Macchiato" data-name-ar="Macchiato" data-price="450" aria-label="Ajouter Macchiato">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Cappuccino" data-ar="Cappuccino" data-en="Cappuccino">Cappuccino</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">450 DA</span><button type="button" class="add-btn" data-add data-name-fr="Cappuccino" data-name-ar="Cappuccino" data-price="450" aria-label="Ajouter Cappuccino">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Mocaccino" data-ar="Mocaccino" data-en="Mocaccino">Mocaccino</h3>
+                <p class="drink-desc" dir="auto" data-fr="Cappuccino, crème, chocolat et poudre de cacao" data-ar="Cappuccino, crème, chocolat et poudre de cacao">Cappuccino, crème, chocolat et poudre de cacao</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">450 DA</span><button type="button" class="add-btn" data-add data-name-fr="Mocaccino" data-name-ar="Mocaccino" data-price="450" aria-label="Ajouter Mocaccino">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Affogato" data-ar="Affogato" data-en="Affogato">Affogato</h3>
+                <p class="drink-desc" dir="auto" data-fr="Café long avec une boule de glace vanille" data-ar="Café long avec une boule de glace vanille">Café long avec une boule de glace vanille</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">450 DA</span><button type="button" class="add-btn" data-add data-name-fr="Affogato" data-name-ar="Affogato" data-price="450" aria-label="Ajouter Affogato">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Café viennois" data-ar="Café viennois" data-en="Café viennois">Café viennois</h3>
+                <p class="drink-desc" dir="auto" data-fr="Café long avec une chantilly" data-ar="Café long avec une chantilly">Café long avec une chantilly</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">450 DA</span><button type="button" class="add-btn" data-add data-name-fr="Café viennois" data-name-ar="Café viennois" data-price="450" aria-label="Ajouter Café viennois">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Café bonbon (Spécialité espagnole)" data-ar="Café bonbon (Spécialité espagnole)" data-en="Café bonbon (Spécialité espagnole)">Café bonbon (Spécialité espagnole)</h3>
+                <p class="drink-desc" dir="auto" data-fr="Expresso avec du lait concentré" data-ar="Expresso avec du lait concentré">Expresso avec du lait concentré</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">400 DA</span><button type="button" class="add-btn" data-add data-name-fr="Café bonbon (Spécialité espagnole)" data-name-ar="Café bonbon (Spécialité espagnole)" data-price="400" aria-label="Ajouter Café bonbon (Spécialité espagnole)">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Chocolat chaud" data-ar="Chocolat chaud" data-en="Chocolat chaud">Chocolat chaud</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">450 DA</span><button type="button" class="add-btn" data-add data-name-fr="Chocolat chaud" data-name-ar="Chocolat chaud" data-price="450" aria-label="Ajouter Chocolat chaud">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Chocolat viennois" data-ar="Chocolat viennois" data-en="Chocolat viennois">Chocolat viennois</h3>
+                <p class="drink-desc" dir="auto" data-fr="Chocolat chaud avec chantilly" data-ar="Chocolat chaud avec chantilly">Chocolat chaud avec chantilly</p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">550 DA</span><button type="button" class="add-btn" data-add data-name-fr="Chocolat viennois" data-name-ar="Chocolat viennois" data-price="550" aria-label="Ajouter Chocolat viennois">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Thé à la menthe maison" data-ar="Thé à la menthe maison" data-en="Thé à la menthe maison">Thé à la menthe maison</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">300 DA</span><button type="button" class="add-btn" data-add data-name-fr="Thé à la menthe maison" data-name-ar="Thé à la menthe maison" data-price="300" aria-label="Ajouter Thé à la menthe maison">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Thé parfumé au choix" data-ar="Thé parfumé au choix" data-en="Thé parfumé au choix">Thé parfumé au choix</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">300 DA</span><button type="button" class="add-btn" data-add data-name-fr="Thé parfumé au choix" data-name-ar="Thé parfumé au choix" data-price="300" aria-label="Ajouter Thé parfumé au choix">+</button></div>
+              </div>
+            </article>
+<article class="drink-card">
+              <div class="drink-media"><span class="drink-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h11v6a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5Z"/><path d="M16 10.5h1.6a2.9 2.9 0 0 1 0 5.8H16"/><path d="M8.5 5.5c-.8-1 .8-1.4 0-2.5M12.5 5.5c-.8-1 .8-1.4 0-2.5"/></svg></span></div>
+              <div class="drink-body">
+                <h3 class="drink-name" dir="auto" data-fr="Tisane de verveine fraîche" data-ar="Tisane de verveine fraîche" data-en="Tisane de verveine fraîche">Tisane de verveine fraîche</h3>
+                <p class="drink-desc" dir="auto"></p>
+                <div class="drink-foot"><span class="drink-price" dir="ltr">300 DA</span><button type="button" class="add-btn" data-add data-name-fr="Tisane de verveine fraîche" data-name-ar="Tisane de verveine fraîche" data-price="300" aria-label="Ajouter Tisane de verveine fraîche">+</button></div>
+              </div>
+            </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+
+  <footer class="m-footer">Menu QR moderne — exemple iComputer Urban Tech DZ 2027</footer>
+</div>
+
+<div class="m-cartbar" id="cartBar" role="region" aria-label="Commande / الطلب">
+  <div class="m-cart-inner">
+    <span class="m-cart-info"><b id="cartCount">0</b><span id="cartTotal" dir="ltr">0 DA</span></span>
+    <button type="button" class="m-cart-clear" id="cartClear" data-fr="Vider" data-ar="إفراغ" data-en="Clear">Vider</button>
+    <a class="m-cart-wa" id="cartWa" href="#" target="_blank" rel="noopener"><span id="cartWaLabel" data-fr="Commander" data-ar="اطلب" data-en="Order">Commander</span></a>
+  </div>
+</div>
+
+<script>window.SITE_DATA = {"slug":"champs-elysees","kind":"cafe-restaurant","name":"Ô Champs-Élysées","nameAr":"Ô Champs-Élysées","opens":null,"closes":null,"whatsapp":null,"titleFr":"Ô Champs-Élysées — Café & Snack · Menu QR","titleAr":"Ô Champs-Élysées — مقهى وسناك · قائمة QR","titleEn":"Ô Champs-Élysées — Café & Snack · QR Menu"};</script>
+<script src="js/menu-modern.js"></script>
+</body>
+</html>
