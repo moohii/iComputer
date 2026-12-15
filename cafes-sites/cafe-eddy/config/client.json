@@ -5,320 +5,1060 @@
   "name": "Café Eddy",
   "name_fr": "Café Eddy",
   "name_ar": "Café Eddy",
-  "category_fr": "Café de quartier",
-  "category_ar": "مقهى الحي",
-  "cuisine_fr": "Café de quartier",
-  "cuisine_ar": "مقهى الحي",
+  "category_fr": "Café & Pâtisserie",
+  "category_ar": "مقهى وحلويات",
+  "cuisine_fr": "Cafés, jus frais & pâtisseries",
+  "cuisine_ar": "قهوة وعصائر وحلويات",
   "phone": null,
   "whatsapp": null,
-  "address": null,
-  "address_fr": "Alger Centre, Alger",
-  "address_ar": "وسط الجزائر العاصمة",
-  "maps": "https://www.google.com/maps/search/?api=1&query=36.7665685,3.0527629",
-  "rating": null,
-  "reviews": 421,
-  "price_range": "1–1 000 DA",
-  "opens": "07:00",
-  "closes": null,
-  "hours_fr": "Dès 07:00",
-  "hours_ar": "ابتداءً من 07:00",
-  "quote": "Le cappucino est vraiment très bon, cheesecake pas mal, pas très sucré.",
-  "palette": 3,
-  "tagline_fr": "Café de spécialité, ambiance cosy et service attentionné — votre nouvelle adresse préférée.",
-  "tagline_ar": "قهوة مختصة، جو مريح وخدمة راقية — عنوانك المفضّل الجديد.",
-  "about_fr": "Avec sa terrasse et son intérieur cosy, Café Eddy propose une parenthèse de douceur à Alger. Cafés de spécialité, boissons fraîches et pâtisseries maison y sont servis avec le sourire.",
-  "about_ar": "بتراسه وديكوره الدافئ، يمنحك Café Eddy لحظة استرخاء في الجزائر: قهوة مختصة، مشروبات باردة وحلويات منزلية تُقدّم بابتسامة.",
+  "address": "Q383+J4, Alger Centre, Algérie",
+  "address_fr": "Alger Centre, Algérie",
+  "address_ar": "الجزائر الوسطى، الجزائر",
+  "maps": "https://maps.app.goo.gl/tm9cBQPTqaMqdBKg8",
+  "maps_coords": "https://www.google.com/maps/search/?api=1&query=36.7665625,3.0528125",
+  "rating": 4.5,
+  "reviews": 4,
+  "price_range": "50–700 DA",
+  "opens": "11:00",
+  "closes": "21:30",
+  "friday_opens": "16:00",
+  "hours_fr": "Tous les jours 11:00–21:30 · Vendredi 16:00–21:30",
+  "hours_ar": "يومياً من 11:00 إلى 21:30 · الجمعة من 16:00 إلى 21:30",
+  "tagline_fr": "Goût et Tradition — cafés, jus frais, gaufres et pâtisseries au cœur d'Alger Centre.",
+  "tagline_ar": "ذوق وتقاليد — قهوة وعصائر طازجة ووافل وحلويات في قلب الجزائر الوسطى.",
+  "currency": "DA",
   "menu": {
     "categories": [
       {
-        "key": "hot",
-        "label_fr": "Chauds",
-        "label_ar": "ساخنة",
+        "key": "viennoiseries",
+        "label_fr": "Viennoiseries",
+        "label_ar": "معجنات",
+        "label_en": "Pastries",
+        "layout": "zigzag",
+        "image": "https://food.yassir.io/uploads/images/food/17255505981186f4b20a4-e0f9-488e-bb1e-7c93ced270d1.webp",
         "items": [
           {
-            "name_fr": "Espresso",
-            "name_ar": "إسبريسو",
+            "name_fr": "Chausson Aux Pommes",
+            "name_ar": "Chausson Aux Pommes",
+            "name_en": "Chausson Aux Pommes",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505981186f4b20a4-e0f9-488e-bb1e-7c93ced270d1.webp"
+          },
+          {
+            "name_fr": "Pain Au Chocolat Au Beurre",
+            "name_ar": "Pain Au Chocolat Au Beurre",
+            "name_en": "Pain Au Chocolat Au Beurre",
             "price": 100,
-            "description_fr": "Court, intense, torréfaction locale.",
-            "description_ar": "قصير، مركّز، تحميص محلي.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 100
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 200
-              }
-            ]
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
           },
           {
-            "name_fr": "Café crème",
-            "name_ar": "قهوة بالحليب",
+            "name_fr": "Croissant Au Beurre",
+            "name_ar": "Croissant Au Beurre",
+            "name_en": "Croissant Au Beurre",
+            "price": 100,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059744774474d17-09d0-4fcf-bb20-c9932e9f0b6e.webp"
+          },
+          {
+            "name_fr": "Pain Suisse",
+            "name_ar": "Pain Suisse",
+            "name_en": "Pain Suisse",
             "price": 150,
-            "description_fr": "Lait micro-moussé, arôme de noisette.",
-            "description_ar": "حليب رغوي، نكهة البندق.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 150
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 250
-              }
-            ]
-          },
-          {
-            "name_fr": "Cappuccino",
-            "name_ar": "كابتشينو",
-            "price": 250,
-            "description_fr": "Mousse onctueuse et cacao amer.",
-            "description_ar": "رغوة ناعمة وكاكاو مر.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 250
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 350
-              }
-            ]
-          },
-          {
-            "name_fr": "Café turc",
-            "name_ar": "قهوة تركية",
-            "price": 120,
-            "description_fr": "Préparé à la casserole, cardamome.",
-            "description_ar": "محضّرة في الكنكة مع الهيل.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 120
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 220
-              }
-            ]
-          },
-          {
-            "name_fr": "Chocolat chaud",
-            "name_ar": "شوكولاتة ساخنة",
-            "price": 300,
-            "description_fr": "Chocolat noir fondu, crème fraîche.",
-            "description_ar": "شوكولاتة داكنة ذائبة مع كريمة.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 300
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 400
-              }
-            ]
-          },
-          {
-            "name_fr": "Thé à la menthe",
-            "name_ar": "شاي بالنعناع",
-            "price": 150,
-            "description_fr": "Thé vert et menthe fraîche.",
-            "description_ar": "شاي أخضر ونعناع طازج.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 150
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 250
-              }
-            ]
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
           }
         ]
       },
       {
-        "key": "cold",
-        "label_fr": "Froids",
-        "label_ar": "باردة",
+        "key": "gateaux",
+        "label_fr": "Gâteaux",
+        "label_ar": "كعكات وحلويات",
+        "label_en": "Cakes",
+        "layout": "zigzag",
+        "image": "https://food.yassir.io/uploads/images/food/1725550597983acdad0bd-1ddf-4538-a763-e56d75624556.webp",
         "items": [
           {
-            "name_fr": "Smoothie de saison",
-            "name_ar": "عصير فواكه موسمي",
+            "name_fr": "Tarte Au Citron",
+            "name_ar": "Tarte Au Citron",
+            "name_en": "Tarte Au Citron",
             "price": 400,
-            "description_fr": "Fruits frais mixés, sans sucre ajouté.",
-            "description_ar": "فواكه طازجة مخفوقة دون سكر مضاف.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 400
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 500
-              }
-            ]
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597983acdad0bd-1ddf-4538-a763-e56d75624556.webp"
           },
           {
-            "name_fr": "Eau minérale",
-            "name_ar": "مياه معدنية",
-            "price": 50,
-            "description_fr": "Bouteille 50 cl, fraîche.",
-            "description_ar": "قارورة 50 سل، باردة.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 50
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 150
-              }
-            ]
+            "name_fr": "Gâteau Au Chocolat",
+            "name_ar": "Gâteau Au Chocolat",
+            "name_en": "Gâteau Au Chocolat",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059780927139d9e-a520-4500-96f5-974234a728e3.jpeg"
           },
-          {
-            "name_fr": "Citronnade maison",
-            "name_ar": "ليموناضة منزلية",
-            "price": 250,
-            "description_fr": "Citron pressé, menthe, un peu de miel.",
-            "description_ar": "ليمون طازج، نعناع وقليل من العسل.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 250
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 350
-              }
-            ]
-          },
-          {
-            "name_fr": "Jus d'orange frais",
-            "name_ar": "عصير برتقال طازج",
-            "price": 300,
-            "description_fr": "Pressé à la commande.",
-            "description_ar": "يُعصر عند الطلب.",
-            "sizes": [
-              {
-                "label_fr": "Normal",
-                "label_ar": "عادي",
-                "price": 300
-              },
-              {
-                "label_fr": "Grand",
-                "label_ar": "كبير",
-                "price": 400
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "key": "sweet",
-        "label_fr": "Douceurs",
-        "label_ar": "حلويات",
-        "items": [
           {
             "name_fr": "Tiramisu",
-            "name_ar": "تيراميسو",
-            "price": 380,
-            "description_fr": "Mascarpone, café et cacao.",
-            "description_ar": "ماسكربوني، قهوة وكاكاو."
+            "name_ar": "Tiramisu",
+            "name_en": "Tiramisu",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
           },
           {
-            "name_fr": "Tarte aux pommes",
-            "name_ar": "تارت التفاح",
+            "name_fr": "Tarte Aux Fraises",
+            "name_ar": "Tarte Aux Fraises",
+            "name_en": "Tarte Aux Fraises",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059814004b936d2-c150-4c03-8d8c-86a5859dad39.webp"
+          },
+          {
+            "name_fr": "Gâteau Rafaello",
+            "name_ar": "Gâteau Rafaello",
+            "name_en": "Gâteau Rafaello",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Gâteau Chocolat Framboise",
+            "name_ar": "Gâteau Chocolat Framboise",
+            "name_en": "Gâteau Chocolat Framboise",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Amandine",
+            "name_ar": "Amandine",
+            "name_en": "Amandine",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Tarte Aux Pommes",
+            "name_ar": "Tarte Aux Pommes",
+            "name_en": "Tarte Aux Pommes",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Fraisier",
+            "name_ar": "Fraisier",
+            "name_en": "Fraisier",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059780740b175a2-daa9-4f99-a05c-c7aaefb2bbce.webp"
+          },
+          {
+            "name_fr": "Cheesecake",
+            "name_ar": "Cheesecake",
+            "name_en": "Cheesecake",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597974daedb600-29ef-4f94-b735-a2cf3d487eb6.webp"
+          }
+        ]
+      },
+      {
+        "key": "gaufres",
+        "label_fr": "Gaufres",
+        "label_ar": "وافل",
+        "label_en": "Waffles",
+        "layout": "zigzag",
+        "image": "https://food.yassir.io/uploads/images/food/17255505977908b890d91-4e9a-4a9a-9eb8-104d05f81bdf.webp",
+        "items": [
+          {
+            "name_fr": "Gaufre Confiture",
+            "name_ar": "Gaufre Confiture",
+            "name_en": "Gaufre Confiture",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Gaufre Nutella",
+            "name_ar": "Gaufre Nutella",
+            "name_en": "Gaufre Nutella",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Gaufre Nutella Banane",
+            "name_ar": "Gaufre Nutella Banane",
+            "name_en": "Gaufre Nutella Banane",
+            "price": 650,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Gaufre Nutella Fruits",
+            "name_ar": "Gaufre Nutella Fruits",
+            "name_en": "Gaufre Nutella Fruits",
+            "price": 700,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505977908b890d91-4e9a-4a9a-9eb8-104d05f81bdf.webp"
+          }
+        ]
+      },
+      {
+        "key": "classiques",
+        "label_fr": "Classiques",
+        "label_ar": "قهوة كلاسيكية",
+        "label_en": "Classics",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/17255505974603481fac1-791f-493e-b4fd-165475ef6088.webp",
+        "items": [
+          {
+            "name_fr": "Café Davidoff",
+            "name_ar": "Café Davidoff",
+            "name_en": "Café Davidoff",
+            "price": 200,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505974603481fac1-791f-493e-b4fd-165475ef6088.webp"
+          },
+          {
+            "name_fr": "Café Lavazza",
+            "name_ar": "Café Lavazza",
+            "name_en": "Café Lavazza",
+            "price": 200,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059717372adc86d-bd0f-4623-b8e1-3aa867970873.webp"
+          },
+          {
+            "name_fr": "Lait Chaud",
+            "name_ar": "Lait Chaud",
+            "name_en": "Lait Chaud",
+            "price": 100,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505978053f7d4737-9297-4a94-a76d-c1fc7514499b.webp"
+          },
+          {
+            "name_fr": "Café Arabica",
+            "name_ar": "Café Arabica",
+            "name_en": "Café Arabica",
+            "price": 100,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597977e50e1aca-ca5e-4fe7-bdb0-eb020d5526cb.webp"
+          },
+          {
+            "name_fr": "Café Latte",
+            "name_ar": "Café Latte",
+            "name_en": "Café Latte",
+            "price": 200,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597793ca5582a9-b394-4c3b-8253-bab5cbc90bb4.webp"
+          },
+          {
+            "name_fr": "Café Illy",
+            "name_ar": "Café Illy",
+            "name_en": "Café Illy",
+            "price": 250,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597463320e9bdf-873f-4057-addc-0c5816c37d40.webp"
+          },
+          {
+            "name_fr": "Café Au Lait",
+            "name_ar": "Café Au Lait",
+            "name_en": "Café Au Lait",
+            "price": 100,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059800059382416-2c24-4a46-a9a5-8d256471bd39.webp"
+          },
+          {
+            "name_fr": "Lait Au Chocolat",
+            "name_ar": "Lait Au Chocolat",
+            "name_en": "Lait Au Chocolat",
+            "price": 200,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059782795d76807-9658-437e-82ea-c3eeb85da5e0.webp"
+          },
+          {
+            "name_fr": "Café Nespresso",
+            "name_ar": "Café Nespresso",
+            "name_en": "Café Nespresso",
+            "price": 250,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597194895a1f29-022b-414b-bef5-bd7905a2f932.webp"
+          }
+        ]
+      },
+      {
+        "key": "cappuccinos",
+        "label_fr": "Cappuccinos",
+        "label_ar": "كابتشينو",
+        "label_en": "Cappuccinos",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/17255505978200dc39f9e-2a2b-4778-93d0-87e6813011fd.webp",
+        "items": [
+          {
+            "name_fr": "Cappuccino Miel",
+            "name_ar": "Cappuccino Miel",
+            "name_en": "Cappuccino Miel",
             "price": 300,
-            "description_fr": "Pommes caramélisées, pâte sablée.",
-            "description_ar": "تفاح بالكراميل وعجينة رملية."
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505978200dc39f9e-2a2b-4778-93d0-87e6813011fd.webp"
           },
           {
-            "name_fr": "Millefeuille",
-            "name_ar": "ميل فوي",
-            "price": 320,
-            "description_fr": "Crème pâtissière vanillée.",
-            "description_ar": "كريمة باتيسيير بالفانيليا."
+            "name_fr": "Cappuccino Vanille",
+            "name_ar": "Cappuccino Vanille",
+            "name_en": "Cappuccino Vanille",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597976bf4a47ff-7688-434f-937b-7bdb1a184654.webp"
           },
           {
-            "name_fr": "Croissant pur beurre",
-            "name_ar": "كرواسون بالزبدة",
-            "price": 90,
-            "description_fr": "Feuilleté doré, sorti du four le matin.",
-            "description_ar": "مورّق ذهبي يخرج من الفرن صباحاً."
+            "name_fr": "Cappuccino Caramel",
+            "name_ar": "Cappuccino Caramel",
+            "name_en": "Cappuccino Caramel",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597414598154e9-1ca7-4a10-9331-56a87c08f002.webp"
           },
           {
-            "name_fr": "Pain au chocolat",
-            "name_ar": "بان أو شوكولا",
-            "price": 110,
-            "description_fr": "Deux barres de chocolat noir.",
-            "description_ar": "قطعتا شوكولاتة داكنة."
+            "name_fr": "Cappuccino Fruits De La Passion",
+            "name_ar": "Cappuccino Fruits De La Passion",
+            "name_en": "Cappuccino Fruits De La Passion",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505981234ddff3dd-cd7b-4262-95fa-7897f92211a4.webp"
+          },
+          {
+            "name_fr": "Cappuccino Classique",
+            "name_ar": "Cappuccino Classique",
+            "name_en": "Cappuccino Classique",
+            "price": 200,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059764165051ed9-6072-4c73-b546-c1eb4db3023a.webp"
+          },
+          {
+            "name_fr": "Cappuccino Chocolat",
+            "name_ar": "Cappuccino Chocolat",
+            "name_en": "Cappuccino Chocolat",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505978223ecb5eaa-bc80-4742-b6de-f3745b6d65f1.webp"
+          },
+          {
+            "name_fr": "Cappuccino Noisette",
+            "name_ar": "Cappuccino Noisette",
+            "name_en": "Cappuccino Noisette",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550598251159ce3ab-546e-4d31-b589-d73d092355eb.webp"
+          },
+          {
+            "name_fr": "Cappuccino Litchi",
+            "name_ar": "Cappuccino Litchi",
+            "name_en": "Cappuccino Litchi",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505981202efc8cde-797f-4e2a-9ce1-35977a228766.webp"
+          },
+          {
+            "name_fr": "Cappuccino Banane Verte",
+            "name_ar": "Cappuccino Banane Verte",
+            "name_en": "Cappuccino Banane Verte",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059812949e92d28-be49-4709-8594-434c00f39f71.webp"
+          },
+          {
+            "name_fr": "Cappuccino Tiramisu",
+            "name_ar": "Cappuccino Tiramisu",
+            "name_en": "Cappuccino Tiramisu",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550598126eb41ca9b-14fe-4840-ae34-383c0356c6fe.webp"
+          }
+        ]
+      },
+      {
+        "key": "macchiatos",
+        "label_fr": "Macchiatos",
+        "label_ar": "ماكياتو",
+        "label_en": "Macchiatos",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/17255505972011caa0ac1-2700-4dcf-ae61-b0313b6dbcfb.webp",
+        "items": [
+          {
+            "name_fr": "Macchiato Tiramisu",
+            "name_ar": "Macchiato Tiramisu",
+            "name_en": "Macchiato Tiramisu",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505972011caa0ac1-2700-4dcf-ae61-b0313b6dbcfb.webp"
+          },
+          {
+            "name_fr": "Macchiato Miel",
+            "name_ar": "Macchiato Miel",
+            "name_en": "Macchiato Miel",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597505d165057f-45f2-44ae-840a-4625dd2cf4da.webp"
+          },
+          {
+            "name_fr": "Macchiato Litchi",
+            "name_ar": "Macchiato Litchi",
+            "name_en": "Macchiato Litchi",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597998c549a4c3-b233-4525-bbd9-fe3cfa0e622c.webp"
+          },
+          {
+            "name_fr": "Macchiato Caramel",
+            "name_ar": "Macchiato Caramel",
+            "name_en": "Macchiato Caramel",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597468ec4533ba-1291-4d4c-bc18-d8a5c066e15f.webp"
+          },
+          {
+            "name_fr": "Macchiato Vanille",
+            "name_ar": "Macchiato Vanille",
+            "name_en": "Macchiato Vanille",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505971929e326dc4-b1d9-4f58-9831-7af884e7c980.webp"
+          },
+          {
+            "name_fr": "Macchiato Banane Verte",
+            "name_ar": "Macchiato Banane Verte",
+            "name_en": "Macchiato Banane Verte",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505974707e7dec2a-ff60-46e3-a7d6-1d26d135ec4e.webp"
+          },
+          {
+            "name_fr": "Macchiato Chocolat",
+            "name_ar": "Macchiato Chocolat",
+            "name_en": "Macchiato Chocolat",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597503e0343aeb-6eea-4259-a6e1-7f84597d53bd.webp"
+          },
+          {
+            "name_fr": "Macchiato Noisette",
+            "name_ar": "Macchiato Noisette",
+            "name_en": "Macchiato Noisette",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505971868695030e-9557-4434-8b10-f9f1c5742041.webp"
+          },
+          {
+            "name_fr": "Macchiato Fruits De La Passion",
+            "name_ar": "Macchiato Fruits De La Passion",
+            "name_en": "Macchiato Fruits De La Passion",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597187141895a1-7525-45f9-a911-e364219cef86.webp"
+          }
+        ]
+      },
+      {
+        "key": "glacees",
+        "label_fr": "Glacées",
+        "label_ar": "مشروبات مثلجة",
+        "label_en": "Iced",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/1725550597968a88017af-c412-45dc-bc5b-250eff48d8f8.webp",
+        "items": [
+          {
+            "name_fr": "Café Glacé Simple",
+            "name_ar": "Café Glacé Simple",
+            "name_en": "Café Glacé Simple",
+            "price": 200,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597968a88017af-c412-45dc-bc5b-250eff48d8f8.webp"
+          },
+          {
+            "name_fr": "Café Glacé Pafum Au Choix",
+            "name_ar": "Café Glacé Pafum Au Choix",
+            "name_en": "Café Glacé Pafum Au Choix",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597629079995b0-4d7e-4c4b-8e79-885175ca6127.jpeg"
+          },
+          {
+            "name_fr": "Thé Glacé",
+            "name_ar": "Thé Glacé",
+            "name_en": "Thé Glacé",
+            "price": 300,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Latte Glacé",
+            "name_ar": "Latte Glacé",
+            "name_en": "Latte Glacé",
+            "price": 350,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "frappes",
+        "label_fr": "Frappés",
+        "label_ar": "فراپيه",
+        "label_en": "Frappés",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/1725550597816aa4fc5cf-c897-4195-bbe9-673ef210e9a9.webp",
+        "items": [
+          {
+            "name_fr": "Frappé Caramel",
+            "name_ar": "Frappé Caramel",
+            "name_en": "Frappé Caramel",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597816aa4fc5cf-c897-4195-bbe9-673ef210e9a9.webp"
+          },
+          {
+            "name_fr": "Frappé Chocolat Banane",
+            "name_ar": "Frappé Chocolat Banane",
+            "name_en": "Frappé Chocolat Banane",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597982460c7b18-e8f8-4e1c-8819-9a9d6f2f6892.webp"
+          },
+          {
+            "name_fr": "Frappé Fraise",
+            "name_ar": "Frappé Fraise",
+            "name_en": "Frappé Fraise",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Frappé Vanille",
+            "name_ar": "Frappé Vanille",
+            "name_en": "Frappé Vanille",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505980026e0c6917-ed25-4c82-b046-3c3dc95843ed.webp"
+          },
+          {
+            "name_fr": "Frappé Banane",
+            "name_ar": "Frappé Banane",
+            "name_en": "Frappé Banane",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Frappé Chocolat",
+            "name_ar": "Frappé Chocolat",
+            "name_en": "Frappé Chocolat",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505980032a7c0ad9-50a3-4c46-be5f-a4972979b01c.webp"
+          }
+        ]
+      },
+      {
+        "key": "milkshakes",
+        "label_fr": "Milkshakes",
+        "label_ar": "ميلك شيك",
+        "label_en": "Milkshakes",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/1725550597199dcd66981-3a6a-4dcc-8ae7-c2aa38208e0a.webp",
+        "items": [
+          {
+            "name_fr": "Milkshake Vanille",
+            "name_ar": "Milkshake Vanille",
+            "name_en": "Milkshake Vanille",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597199dcd66981-3a6a-4dcc-8ae7-c2aa38208e0a.webp"
+          },
+          {
+            "name_fr": "Milkshake Chocolat Banane",
+            "name_ar": "Milkshake Chocolat Banane",
+            "name_en": "Milkshake Chocolat Banane",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597195fd44fad0-9c72-47e0-a476-f95f43975c28.webp"
+          },
+          {
+            "name_fr": "Milkshake Fraise",
+            "name_ar": "Milkshake Fraise",
+            "name_en": "Milkshake Fraise",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Milkshake Chocolat",
+            "name_ar": "Milkshake Chocolat",
+            "name_en": "Milkshake Chocolat",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597786499619dd-a272-41bf-b7a7-720d6a38c754.webp"
+          },
+          {
+            "name_fr": "Milkshake Banane",
+            "name_ar": "Milkshake Banane",
+            "name_en": "Milkshake Banane",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597746d837e9a0-9d96-4fd8-a400-bbe64b3bcc68.webp"
+          },
+          {
+            "name_fr": "Milkshake Caramel",
+            "name_ar": "Milkshake Caramel",
+            "name_en": "Milkshake Caramel",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "smothies",
+        "label_fr": "Smothies",
+        "label_ar": "سموذي",
+        "label_en": "Smoothies",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/17255505979963badeec6-1e01-428e-8604-8a5e4571590d.webp",
+        "items": [
+          {
+            "name_fr": "Smoothie Pomme",
+            "name_ar": "Smoothie Pomme",
+            "name_en": "Smoothie Pomme",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505979963badeec6-1e01-428e-8604-8a5e4571590d.webp"
+          },
+          {
+            "name_fr": "Smoothie Banane",
+            "name_ar": "Smoothie Banane",
+            "name_en": "Smoothie Banane",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597994d6de89e0-5ca1-4144-8899-fc539ad49a6d.webp"
+          },
+          {
+            "name_fr": "Smoothie Ananas",
+            "name_ar": "Smoothie Ananas",
+            "name_en": "Smoothie Ananas",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597510b9592e0f-1eac-4268-87e2-4b49d00da7cc.webp"
+          },
+          {
+            "name_fr": "Smoothie Framboise",
+            "name_ar": "Smoothie Framboise",
+            "name_en": "Smoothie Framboise",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597812fe724501-8872-480d-b836-1b5fbd36bc07.webp"
+          },
+          {
+            "name_fr": "Smoothie Fruits Rouges",
+            "name_ar": "Smoothie Fruits Rouges",
+            "name_en": "Smoothie Fruits Rouges",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505977970dec5d33-b700-40e6-8107-6c10899f039e.webp"
+          },
+          {
+            "name_fr": "Smoothie Mangue",
+            "name_ar": "Smoothie Mangue",
+            "name_en": "Smoothie Mangue",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Smoothie Fraise",
+            "name_ar": "Smoothie Fraise",
+            "name_en": "Smoothie Fraise",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059811520a92cfa-daca-4a6a-8527-2049da1f9656.webp"
+          }
+        ]
+      },
+      {
+        "key": "cocktails",
+        "label_fr": "Cocktails",
+        "label_ar": "كوكتيلات وعصائر",
+        "label_en": "Cocktails",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/1725550599051da1b7f94-2c87-4275-b8ee-52e7d9f183aa.webp",
+        "items": [
+          {
+            "name_fr": "Jus De Fraise Menthe",
+            "name_ar": "Jus De Fraise Menthe",
+            "name_en": "Jus De Fraise Menthe",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550599051da1b7f94-2c87-4275-b8ee-52e7d9f183aa.webp"
+          },
+          {
+            "name_fr": "Jus De Banane",
+            "name_ar": "Jus De Banane",
+            "name_en": "Jus De Banane",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059746514faf518-d47d-444d-9eea-e06cb11aa70e.webp"
+          },
+          {
+            "name_fr": "Jus De Pomme",
+            "name_ar": "Jus De Pomme",
+            "name_en": "Jus De Pomme",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597991089be77a-1ef0-4586-95db-82b50b26e6e5.webp"
+          },
+          {
+            "name_fr": "Jus D'Orange",
+            "name_ar": "Jus D'Orange",
+            "name_en": "Jus D'Orange",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Jus De Grenade (Saison)",
+            "name_ar": "Jus De Grenade (Saison)",
+            "name_en": "Jus De Grenade (Saison)",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Jus De Citron",
+            "name_ar": "Jus De Citron",
+            "name_en": "Jus De Citron",
+            "price": 400,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597183cdbf52f9-7234-4a08-a8ff-e7114b491c77.webp"
+          },
+          {
+            "name_fr": "Cocktail De Fruit",
+            "name_ar": "Cocktail De Fruit",
+            "name_en": "Cocktail De Fruit",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505980059f5e8443-b07a-485e-9f72-98907810c887.webp"
+          },
+          {
+            "name_fr": "Jus De Fraise (Saison)",
+            "name_ar": "Jus De Fraise (Saison)",
+            "name_en": "Jus De Fraise (Saison)",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550599049db8bcd47-d581-4af1-a43f-1f3c18bea4e6.webp"
+          }
+        ]
+      },
+      {
+        "key": "mojitos",
+        "label_fr": "Mojitos",
+        "label_ar": "موهيتو",
+        "label_en": "Mojitos",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/1725550597507a27d2a77-7d88-4eec-8f41-692b9c62c859.jpeg",
+        "items": [
+          {
+            "name_fr": "Mojito Ananas",
+            "name_ar": "Mojito Ananas",
+            "name_en": "Mojito Ananas",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597507a27d2a77-7d88-4eec-8f41-692b9c62c859.jpeg"
+          },
+          {
+            "name_fr": "Mojito Fruits De La Passion",
+            "name_ar": "Mojito Fruits De La Passion",
+            "name_en": "Mojito Fruits De La Passion",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505979641d47efb7-f435-40ea-8655-a0532b501a92.webp"
+          },
+          {
+            "name_fr": "Mojito Citron Menthe",
+            "name_ar": "Mojito Citron Menthe",
+            "name_en": "Mojito Citron Menthe",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597467c02180d5-e30f-4026-895e-3467f9ac5c97.webp"
+          },
+          {
+            "name_fr": "Mojito Mangue",
+            "name_ar": "Mojito Mangue",
+            "name_en": "Mojito Mangue",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597643281b7541-41f0-463c-b19b-7b9dba492a7c.webp"
+          },
+          {
+            "name_fr": "Mojito Orange",
+            "name_ar": "Mojito Orange",
+            "name_en": "Mojito Orange",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Mojito Bleu",
+            "name_ar": "Mojito Bleu",
+            "name_en": "Mojito Bleu",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Mojito Fruits Rouges",
+            "name_ar": "Mojito Fruits Rouges",
+            "name_en": "Mojito Fruits Rouges",
+            "price": 500,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "tisanes",
+        "label_fr": "Tisanes",
+        "label_ar": "أعشاب طبيعية",
+        "label_en": "Herbal Teas",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/1725550597557528b8157-7fc6-478e-b3b4-2f5a5e4131a1.webp",
+        "items": [
+          {
+            "name_fr": "Tisane Graines de Fenouil",
+            "name_ar": "Tisane Graines de Fenouil",
+            "name_en": "Tisane Graines de Fenouil",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597557528b8157-7fc6-478e-b3b4-2f5a5e4131a1.webp"
+          },
+          {
+            "name_fr": "Tisane Verveine",
+            "name_ar": "Tisane Verveine",
+            "name_en": "Tisane Verveine",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/172555059797190c61087-d026-4739-8e22-ed0de01489d2.webp"
+          },
+          {
+            "name_fr": "Tisane Gingembre",
+            "name_ar": "Tisane Gingembre",
+            "name_en": "Tisane Gingembre",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Tisane Menthe Pouliot",
+            "name_ar": "Tisane Menthe Pouliot",
+            "name_en": "Tisane Menthe Pouliot",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "the-infusion",
+        "label_fr": "Thé Infusion",
+        "label_ar": "شاي منقوع",
+        "label_en": "Infused Tea",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/17255505975560e281b16-302d-4f1d-8687-955a0c4bc5c4.webp",
+        "items": [
+          {
+            "name_fr": "Thé Lipton",
+            "name_ar": "Thé Lipton",
+            "name_en": "Thé Lipton",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505975560e281b16-302d-4f1d-8687-955a0c4bc5c4.webp"
+          },
+          {
+            "name_fr": "Thé Citron",
+            "name_ar": "Thé Citron",
+            "name_en": "Thé Citron",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597622b2c3c5e3-5381-4418-9b10-fd9a94f29834.webp"
+          },
+          {
+            "name_fr": "Thé Fruits Des Bois",
+            "name_ar": "Thé Fruits Des Bois",
+            "name_en": "Thé Fruits Des Bois",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Thé Caramel",
+            "name_ar": "Thé Caramel",
+            "name_en": "Thé Caramel",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          }
+        ]
+      },
+      {
+        "key": "minerales-gazeuses",
+        "label_fr": "Minérales & Gazeuses",
+        "label_ar": "مشروبات غازية ومعدنية",
+        "label_en": "Soft & Sparkling",
+        "layout": "grid",
+        "image": "https://food.yassir.io/uploads/images/food/1725550597779e05be738-7920-4fe9-be59-5f7facbb2128.webp",
+        "items": [
+          {
+            "name_fr": "Eau Minérale",
+            "name_ar": "Eau Minérale",
+            "name_en": "Eau Minérale",
+            "price": 50,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Indien",
+            "name_ar": "Indien",
+            "name_en": "Indien",
+            "price": 200,
+            "description_fr": "",
+            "description_ar": "",
+            "image": null
+          },
+          {
+            "name_fr": "Canette Coca Cola",
+            "name_ar": "Canette Coca Cola",
+            "name_en": "Canette Coca Cola",
+            "price": 150,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597779e05be738-7920-4fe9-be59-5f7facbb2128.webp"
+          },
+          {
+            "name_fr": "Eau Gazeuse (ifri)",
+            "name_ar": "Eau Gazeuse (ifri)",
+            "name_en": "Eau Gazeuse (ifri)",
+            "price": 100,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/17255505978249e311afe-9cc0-491c-b052-80145456f455.webp"
+          },
+          {
+            "name_fr": "Diabolo",
+            "name_ar": "Diabolo",
+            "name_en": "Diabolo",
+            "price": 200,
+            "description_fr": "",
+            "description_ar": "",
+            "image": "https://food.yassir.io/uploads/images/food/1725550597818db792b17-86f3-49d6-8880-39cb8a05966e.webp"
           }
         ]
       }
     ]
   },
-  "gallery": [
-    {
-      "label_fr": "Espresso",
-      "label_ar": "إسبريسو",
-      "icon": "cup",
-      "cls": "big"
-    },
-    {
-      "label_fr": "Pâtisseries",
-      "label_ar": "حلويات",
-      "icon": "cake",
-      "cls": ""
-    },
-    {
-      "label_fr": "Notre terrasse",
-      "label_ar": "تراسنا",
-      "icon": "terrace",
-      "cls": ""
-    },
-    {
-      "label_fr": "Grains de spécialité",
-      "label_ar": "حبوب مختصة",
-      "icon": "beans",
-      "cls": ""
-    },
-    {
-      "label_fr": "Intérieur cosy",
-      "label_ar": "ديكور دافئ",
-      "icon": "lamp",
-      "cls": "wide"
-    },
-    {
-      "label_fr": "Douceurs",
-      "label_ar": "لذائذ",
-      "icon": "croissant",
-      "cls": ""
-    }
-  ],
   "source": {
-    "file": "sites/cafes.json",
-    "raw_name": "Café Eddy"
+    "url": "https://delivery.yassir.com/fr/restaurant/alger-centre/645a2e0479e1d3b5978e043b/caf-eddy",
+    "raw_name": "Café Eddy - Alger Centre",
+    "deduped_from_raw_items": 111,
+    "kept_items": 97
   },
-  "folder": "cafe-04-cafe-eddy"
+  "folder": "cafe-eddy"
 }
