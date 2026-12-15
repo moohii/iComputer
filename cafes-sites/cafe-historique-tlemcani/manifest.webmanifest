@@ -1,0 +1,19 @@
+{
+  "name": "Café Tantonville",
+  "short_name": "Tantonville",
+  "description": "نسخة تجريبية — مقهى تاريخي في قلب الجزائر العاصمة",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "background_color": "#0b1524",
+  "theme_color": "#1f2d3f",
+  "categories": ["food", "lifestyle"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
