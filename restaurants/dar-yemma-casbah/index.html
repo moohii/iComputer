@@ -4,89 +4,211 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dar Yemma Casbah — Menu QR</title>
+<meta name="description" content="Dar Yemma Casbah — restaurant algérien à la Casbah, Alger. Bourek, chorba, rechta, tajine, m'touwem, kebda et douceurs orientales.">
 <meta name="theme-color" content="#6B1D2F">
 <link rel="icon" href="assets/logo.svg">
-<style>
-:root{--ink:#2E141B;--ink-rgb:46,20,27;--brand:#6B1D2F;--brand-rgb:107,29,47;--accent:#D9A05B;--accent-rgb:217,160,91;--deep:#210B11;--cream:#F7E7E4;--paper:#FDF6F3;--line:rgba(46,20,27,.14);--muted:rgba(46,20,27,.62);}
-</style>
 <link rel="stylesheet" href="css/menu-modern.css">
 </head>
 <body data-wa="">
 <div class="m-app" id="top">
-<header class="m-top">
-  <a class="m-brand" href="#top">
-    <span class="m-logo">DY</span>
-    <span class="m-brand-text">
-      <span class="m-name" data-fr="Dar Yemma Casbah" data-ar="Dar Yemma Casbah">Dar Yemma Casbah</span>
-      <span class="m-sub" data-fr="Restaurant algérien · Alger" data-ar="مطعم جزائري · الجزائر">Restaurant algérien · Alger</span>
-    </span>
-  </a>
-  <div class="m-lang" role="group" aria-label="Langue / اللغة">
-    <button type="button" data-lang-btn="fr" class="active" aria-pressed="true">FR</button>
-    <button type="button" data-lang-btn="ar" aria-pressed="false">AR</button>
+<div class="m-demo-ticker" id="demoTicker" role="region" aria-label="Annonce / إعلان">
+  <div class="m-demo-ticker-viewport" id="demoTickerViewport">
+    <div class="m-demo-ticker-track" id="demoTickerTrack"></div>
   </div>
-</header>
+</div>
+<a class="home-float" href="https://icomputer.netlify.app/" aria-label="Retour à la page principale / العودة للصفحة الرئيسية" title="Accueil / الرئيسية"><img src="assets/logo1.png" alt="iComputer"></a>
 
-<section class="m-hero">
-  <div class="m-hero-art" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></div>
-  <h1 class="m-hero-name" data-fr="Dar Yemma Casbah" data-ar="Dar Yemma Casbah">Dar Yemma Casbah</h1>
-  <p class="m-hero-sub" data-fr="Restaurant algérien · Alger" data-ar="مطعم جزائري · الجزائر">Restaurant algérien · Alger</p>
-  <span class="m-status" id="statusWrap">
-  <span class="m-status-dot" id="statusDot"></span>
-  <span id="statusText" data-fr="Ouvert maintenant" data-ar="مفتوح الآن">Ouvert maintenant</span>
-</span>
-  <p class="m-review"><b dir="ltr">★ 4,5</b> <span data-fr="370 avis Google" data-ar="370 مراجعة Google">370 avis Google</span></p>
-</section>
-
-<nav class="m-chips" aria-label="Catégories">
-  <button type="button" class="m-chip active" data-filter="all" aria-pressed="true" data-fr="Tout" data-ar="الكل">Tout</button><button type="button" class="m-chip" data-filter="entrees" aria-pressed="false" data-fr="Entrées" data-ar="المقبلات">Entrées</button><button type="button" class="m-chip" data-filter="plats" aria-pressed="false" data-fr="Plats" data-ar="الأطباق">Plats</button><button type="button" class="m-chip" data-filter="desserts" aria-pressed="false" data-fr="Desserts" data-ar="الحلويات">Desserts</button>
-</nav>
-
-<main class="m-grid">
-  <article class="m-card" data-cat="entrees"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="13"/><path d="M32 18c4-4 10-4 13 0" opacity=".6"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Salade algérienne" data-ar="سلطة جزائرية">Salade algérienne</span><span class="m-card-desc" data-fr="Tomate, concombre, oignon et olives." data-ar="طماطم، خيار، بصل وزيتون.">Tomate, concombre, oignon et olives.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">400 DA</span><button type="button" class="m-add" data-add data-name-fr="Salade algérienne" data-name-ar="سلطة جزائرية" data-price="400" aria-label="Ajouter Salade algérienne">+</button></div></div></article><article class="m-card" data-cat="entrees"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="13"/><path d="M32 18c4-4 10-4 13 0" opacity=".6"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Chorba frik" data-ar="شوربة فريك">Chorba frik</span><span class="m-card-desc" data-fr="Soupe traditionnelle à la viande et au blé vert." data-ar="شوربة تقليدية باللحم والقمح الأخضر.">Soupe traditionnelle à la viande et au blé vert.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">500 DA</span><button type="button" class="m-add" data-add data-name-fr="Chorba frik" data-name-ar="شوربة فريك" data-price="500" aria-label="Ajouter Chorba frik">+</button></div></div></article><article class="m-card" data-cat="entrees"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="13"/><path d="M32 18c4-4 10-4 13 0" opacity=".6"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Bourek au fromage" data-ar="بوراك بالجبن">Bourek au fromage</span><span class="m-card-desc" data-fr="Feuille croustillante, fromage fondant." data-ar="ورقة مقرمشة وجبن ذائب.">Feuille croustillante, fromage fondant.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">300 DA</span><button type="button" class="m-add" data-add data-name-fr="Bourek au fromage" data-name-ar="بوراك بالجبن" data-price="300" aria-label="Ajouter Bourek au fromage">+</button></div></div></article><article class="m-card" data-cat="entrees"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="13"/><path d="M32 18c4-4 10-4 13 0" opacity=".6"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Hmiss" data-ar="حميس">Hmiss</span><span class="m-card-desc" data-fr="Poivrons grillés, tomate, ail et huile d&#x27;olive." data-ar="فلفل مشوي، طماطم وثوم وزيت زيتون.">Poivrons grillés, tomate, ail et huile d&#x27;olive.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">450 DA</span><button type="button" class="m-add" data-add data-name-fr="Hmiss" data-name-ar="حميس" data-price="450" aria-label="Ajouter Hmiss">+</button></div></div></article><article class="m-card" data-cat="plats"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Plat du jour" data-ar="طبق اليوم">Plat du jour</span><span class="m-card-desc" data-fr="Selon le marché, servi avec salade." data-ar="حسب السوق، يُقدّم مع سلطة.">Selon le marché, servi avec salade.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">1000 DA</span><button type="button" class="m-add" data-add data-name-fr="Plat du jour" data-name-ar="طبق اليوم" data-price="1000" aria-label="Ajouter Plat du jour">+</button></div></div></article><article class="m-card" data-cat="plats"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10 14 38h36L32 10Z"/><circle cx="32" cy="10" r="3"/><path d="M8 44h48"/><path d="M12 52h40"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Couscous traditionnel" data-ar="كسكس تقليدي">Couscous traditionnel</span><span class="m-card-desc" data-fr="Semoule fine, légumes du marché et viande au choix." data-ar="كسكس رقيق، خضار السوق ولحم حسب الاختيار.">Semoule fine, légumes du marché et viande au choix.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">1200 DA</span><button type="button" class="m-add" data-add data-name-fr="Couscous traditionnel" data-name-ar="كسكس تقليدي" data-price="1200" aria-label="Ajouter Couscous traditionnel">+</button></div></div></article><article class="m-card" data-cat="plats"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10 14 38h36L32 10Z"/><circle cx="32" cy="10" r="3"/><path d="M8 44h48"/><path d="M12 52h40"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Tajine poulet aux olives" data-ar="طاجين دجاج بالزيتون">Tajine poulet aux olives</span><span class="m-card-desc" data-fr="Poulet mijoté, olives vertes et citron confit." data-ar="دجاج مطهو ببطء مع زيتون أخضر وليمون مخلل.">Poulet mijoté, olives vertes et citron confit.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">1100 DA</span><button type="button" class="m-add" data-add data-name-fr="Tajine poulet aux olives" data-name-ar="طاجين دجاج بالزيتون" data-price="1100" aria-label="Ajouter Tajine poulet aux olives">+</button></div></div></article><article class="m-card" data-cat="plats"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10 14 38h36L32 10Z"/><circle cx="32" cy="10" r="3"/><path d="M8 44h48"/><path d="M12 52h40"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Loubia maison" data-ar="لوبيا منزلية">Loubia maison</span><span class="m-card-desc" data-fr="Haricots blancs mijotés comme à la maison." data-ar="لوبيا بيضاء مطهية على طريقة البيت.">Haricots blancs mijotés comme à la maison.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">800 DA</span><button type="button" class="m-add" data-add data-name-fr="Loubia maison" data-name-ar="لوبيا منزلية" data-price="800" aria-label="Ajouter Loubia maison">+</button></div></div></article><article class="m-card" data-cat="plats"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Kebda mchermla" data-ar="كبدة مشرملة">Kebda mchermla</span><span class="m-card-desc" data-fr="Foie de veau en sauce pimentée et cumin." data-ar="كبدة عجل في صلصة حارة بالكمون.">Foie de veau en sauce pimentée et cumin.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">900 DA</span><button type="button" class="m-add" data-add data-name-fr="Kebda mchermla" data-name-ar="كبدة مشرملة" data-price="900" aria-label="Ajouter Kebda mchermla">+</button></div></div></article><article class="m-card" data-cat="desserts"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 48h40L33 14 12 48Z"/><path d="M12 48c0 4 40 4 40 0"/><path d="M22 34h20"/><circle cx="33" cy="24" r="3"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Kalb el louz" data-ar="قلب اللوز">Kalb el louz</span><span class="m-card-desc" data-fr="Gâteau fondant au sirop d&#x27;amandes." data-ar="حلوى لوزية طرية في الشربات.">Gâteau fondant au sirop d&#x27;amandes.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">300 DA</span><button type="button" class="m-add" data-add data-name-fr="Kalb el louz" data-name-ar="قلب اللوز" data-price="300" aria-label="Ajouter Kalb el louz">+</button></div></div></article><article class="m-card" data-cat="desserts"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 48h40L33 14 12 48Z"/><path d="M12 48c0 4 40 4 40 0"/><path d="M22 34h20"/><circle cx="33" cy="24" r="3"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Zlabia" data-ar="زلابية">Zlabia</span><span class="m-card-desc" data-fr="Beignets dorés au miel." data-ar="زلابية ذهبية بالعسل.">Beignets dorés au miel.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">250 DA</span><button type="button" class="m-add" data-add data-name-fr="Zlabia" data-name-ar="زلابية" data-price="250" aria-label="Ajouter Zlabia">+</button></div></div></article><article class="m-card" data-cat="desserts"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 48h40L33 14 12 48Z"/><path d="M12 48c0 4 40 4 40 0"/><path d="M22 34h20"/><circle cx="33" cy="24" r="3"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Assida beurre et miel" data-ar="عصيدة بالزبدة والعسل">Assida beurre et miel</span><span class="m-card-desc" data-fr="Semoule chaude, beurre fondu et miel." data-ar="سميد ساخن مع زبدة ذائبة وعسل.">Semoule chaude, beurre fondu et miel.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">350 DA</span><button type="button" class="m-add" data-add data-name-fr="Assida beurre et miel" data-name-ar="عصيدة بالزبدة والعسل" data-price="350" aria-label="Ajouter Assida beurre et miel">+</button></div></div></article><article class="m-card" data-cat="desserts"><div class="m-visual" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 48h40L33 14 12 48Z"/><path d="M12 48c0 4 40 4 40 0"/><path d="M22 34h20"/><circle cx="33" cy="24" r="3"/></svg></div><div class="m-card-body"><span class="m-card-name" data-fr="Makroud" data-ar="مقروط">Makroud</span><span class="m-card-desc" data-fr="Dattes et semoule, miel et cannelle." data-ar="تمر وسميد مع عسل وقرفة.">Dattes et semoule, miel et cannelle.</span><div class="m-card-foot"><span class="m-pill" dir="ltr">250 DA</span><button type="button" class="m-add" data-add data-name-fr="Makroud" data-name-ar="مقروط" data-price="250" aria-label="Ajouter Makroud">+</button></div></div></article>
-</main>
-<div class="m-empty" id="emptyState" data-fr="Aucun plat dans cette catégorie." data-ar="لا أطباق في هذا الصنف.">Aucun plat dans cette catégorie.</div>
-
-<section class="m-contact" id="contact">
-  <div class="m-contact-card">
-    <h2 data-fr="Nous trouver" data-ar="موقعنا">Nous trouver</h2>
-    <div class="m-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span dir="auto"><a href="https://www.google.com/maps/search/?api=1&amp;query=Dar+Yemma+Casbah+6+Rue+Larbi+Triki" target="_blank" rel="noopener" data-fr="6 Rue Larbi Triki" data-ar="6 Rue Larbi Triki">6 Rue Larbi Triki</a></span></div><div class="m-contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-fr="Ouvre à 11:30" data-ar="يفتح على 11:30">Ouvre à 11:30</span></div>
-    <div class="m-contact-btns">
-
-      <a class="m-btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=Dar+Yemma+Casbah+6+Rue+Larbi+Triki" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18-6 3V6l6-3 6 3 6-3v15l-6 3-6-3Z"/><path d="M9 3v15"/><path d="M15 6v15"/></svg><span data-fr="Itinéraire" data-ar="الاتجاهات">Itinéraire</span></a>
+  <!-- ===== HOME VIEW ===== -->
+  <div class="view is-active" id="view-home">
+    <header class="m-hero">
+      <div class="m-emblem"><svg viewBox="0 0 64 64" fill="none" stroke="#D9A05B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 10v4"/><circle cx="32" cy="18" r="3"/><path d="M10 42a22 22 0 0 1 44 0H10Z"/><path d="M6 42h52"/><path d="M14 52h36"/></svg></div>
+      <h1 class="m-hero-name" data-fr="Dar Yemma Casbah" data-ar="دار يما القصبة" data-en="Dar Yemma Casbah">Dar Yemma Casbah</h1>
+      <p class="m-hero-sub" data-fr="Restaurant algérien · La Casbah, Alger" data-ar="مطعم جزائري · القصبة، الجزائر العاصمة" data-en="Algerian Restaurant · Casbah, Algiers">Restaurant algérien · La Casbah, Alger</p>
+      <a class="maps-btn" href="https://www.google.com/maps/search/?api=1&query=Dar+Yemma+Casbah+6+Rue+Larbi+Triki" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span data-fr="6 Rue Larbi Triki — Itinéraire" data-ar="6 Rue Larbi Triki — الاتجاهات" data-en="6 Rue Larbi Triki — Directions">6 Rue Larbi Triki — Itinéraire</span></a>
+      <div class="m-lang" role="group" aria-label="Langue / اللغة">
+        <button type="button" data-lang-btn="fr" class="active" aria-pressed="true">FR</button>
+        <button type="button" data-lang-btn="ar" aria-pressed="false">AR</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </header>
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="searchInput" type="search" autocomplete="off" data-ph-fr="Rechercher un plat…" data-ph-ar="ابحث عن طبق…" data-ph-en="Search a dish…" placeholder="Rechercher un plat…" aria-label="Recherche / بحث">
     </div>
+<div class="photo-strip">
+      <figure class="photo-card" tabindex="0"><img src="assets/maps/maps_03.jpg" alt="Table de plats" loading="lazy" onerror="this.parentNode.remove()"><figcaption dir="auto" data-fr="Table généreuse" data-ar="مائدة عامرة" data-en="Generous table">Table généreuse</figcaption></figure>
+      <figure class="photo-card" tabindex="0"><img src="assets/maps/maps_07.jpg" alt="Tajine poulet" loading="lazy" onerror="this.parentNode.remove()"><figcaption dir="auto" data-fr="Tajine poulet" data-ar="طاجين دجاج" data-en="Chicken tajine">Tajine poulet</figcaption></figure>
+      <figure class="photo-card" tabindex="0"><img src="assets/maps/maps_06.jpg" alt="Zellige et thé" loading="lazy" onerror="this.parentNode.remove()"><figcaption dir="auto" data-fr="Zellige &amp; thé" data-ar="زليج وشاي" data-en="Zellige &amp; tea">Zellige &amp; thé</figcaption></figure>
+    </div>
+        <nav class="m-home" aria-label="Menu">
+<button type="button" class="cat-btn" data-open="entrees" data-side="right">
+      <span class="cat-btn-label" data-fr="Entrées" data-ar="المقبلات" data-en="Starters">Entrées</span>
+      <span class="cat-btn-count" data-fr="4 articles" data-ar="4 أصناف" data-en="4 items">4 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><img src="assets/maps/maps_08.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+    </button>
+<button type="button" class="cat-btn" data-open="plats" data-side="left">
+      <span class="cat-btn-label" data-fr="Plats" data-ar="الأطباق الرئيسية" data-en="Main Courses">Plats</span>
+      <span class="cat-btn-count" data-fr="4 articles" data-ar="4 أصناف" data-en="4 items">4 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><img src="assets/maps/maps_07.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+    </button>
+<button type="button" class="cat-btn" data-open="desserts" data-side="right">
+      <span class="cat-btn-label" data-fr="Desserts" data-ar="الحلويات" data-en="Desserts">Desserts</span>
+      <span class="cat-btn-count" data-fr="1 articles" data-ar="1 أصناف" data-en="1 items">1 articles</span>
+      <span class="cat-btn-thumb" aria-hidden="true"><img src="assets/maps/maps_02.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+    </button>
+    </nav>
+    <section class="m-info">
+      <div class="hours-card">
+        <div class="hours-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg><span><a href="https://www.google.com/maps/search/?api=1&query=Dar+Yemma+Casbah+6+Rue+Larbi+Triki" target="_blank" rel="noopener">6 Rue Larbi Triki</a><small data-fr="La Casbah, Alger" data-ar="القصبة، الجزائر العاصمة" data-en="Casbah, Algiers">La Casbah, Alger</small></span></div>
+        <div class="hours-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b dir="ltr">★ 4,5</b> · <span data-fr="370 avis" data-ar="370 مراجعة" data-en="370 reviews">370 avis</span><small data-fr="Ouvre à 11:30" data-ar="يفتح على 11:30" data-en="Opens 11:30">Ouvre à 11:30</small></span></div>
+      </div>
+    </section>
   </div>
-</section>
 
-<footer class="m-footer">
-  <span data-fr="Menu QR moderne — exemple iComputer Urban Tech DZ" data-ar="قائمة QR حديثة — نموذج iComputer Urban Tech DZ">Menu QR moderne — exemple iComputer Urban Tech DZ</span>
-</footer>
+  <!-- ===== SEARCH RESULTS VIEW ===== -->
+  <section class="view cat-view" id="view-search" aria-label="Recherche">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" id="searchCount" dir="ltr">0</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Résultats" data-ar="نتائج البحث" data-en="Results">Résultats</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" id="searchQuery"></p>
+    </div>
+    <div class="search-list" id="searchResults"></div>
+    <p class="search-empty" id="searchEmpty" hidden data-fr="Aucun plat trouvé." data-ar="لا توجد نتائج." data-en="No dishes found.">Aucun plat trouvé.</p>
+  </section>
+
+  <!-- ===== CATEGORY VIEWS ===== -->
+<section class="view cat-view" id="view-entrees" data-cat="entrees" aria-label="Entrées">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">4</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Entrées" data-ar="المقبلات" data-en="Starters">Entrées</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Pour ouvrir l&#x27;appétit" data-ar="لفتح الشهية" data-en="To whet your appetite">Pour ouvrir l&#x27;appétit</p>
+    </div>
+    <div class="zz-list" dir="ltr"><article class="zz-item">
+          <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16a8 8 0 0 1-16 0Z"/><path d="M8 12c0-3 1.5-5 4-6 0 2.5 1 4 3 4.5"/></svg></span></div>
+          <div class="zz-text">
+            <h3 class="zz-name" dir="auto" data-fr="Bourek" data-ar="بوراك" data-en="Bourek">Bourek</h3>
+            <p class="zz-desc" dir="auto" data-fr="Feuille croustillante dorée, farce maison" data-ar="ورقة مقرمشة ذهبية بحشوة البيت">Feuille croustillante dorée, farce maison</p>
+            <div class="zz-foot"><span class="zz-price" dir="ltr">200 DA</span><button type="button" class="add-btn" data-add data-name-fr="Bourek" data-name-ar="بوراك" data-price="200" aria-label="Ajouter Bourek">+</button></div>
+          </div>
+        </article>
+<article class="zz-item">
+          <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16a8 8 0 0 1-16 0Z"/><path d="M8 12c0-3 1.5-5 4-6 0 2.5 1 4 3 4.5"/></svg></span><img src="assets/maps/maps_08.jpg" alt="Chorba" loading="lazy" onerror="this.remove()"></div>
+          <div class="zz-text">
+            <h3 class="zz-name" dir="auto" data-fr="Chorba" data-ar="شوربة" data-en="Chorba">Chorba</h3>
+            <p class="zz-desc" dir="auto" data-fr="Soupe traditionnelle du moment" data-ar="شوربة تقليدية">Soupe traditionnelle du moment</p>
+            <div class="zz-foot"><span class="zz-price" dir="ltr">500 DA</span><button type="button" class="add-btn" data-add data-name-fr="Chorba" data-name-ar="شوربة" data-price="500" aria-label="Ajouter Chorba">+</button></div>
+          </div>
+        </article>
+<article class="zz-item">
+          <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16a8 8 0 0 1-16 0Z"/><path d="M8 12c0-3 1.5-5 4-6 0 2.5 1 4 3 4.5"/></svg></span><img src="assets/maps/maps_03.jpg" alt="Salade" loading="lazy" onerror="this.remove()"></div>
+          <div class="zz-text">
+            <h3 class="zz-name" dir="auto" data-fr="Salade" data-ar="سلطة" data-en="Salade">Salade</h3>
+            <p class="zz-desc" dir="auto" data-fr="Salade fraîche du marché" data-ar="سلطة طازجة من السوق">Salade fraîche du marché</p>
+            <div class="zz-foot"><span class="zz-price" dir="ltr">400 DA</span><button type="button" class="add-btn" data-add data-name-fr="Salade" data-name-ar="سلطة" data-price="400" aria-label="Ajouter Salade">+</button></div>
+          </div>
+        </article>
+<article class="zz-item">
+          <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16a8 8 0 0 1-16 0Z"/><path d="M8 12c0-3 1.5-5 4-6 0 2.5 1 4 3 4.5"/></svg></span></div>
+          <div class="zz-text">
+            <h3 class="zz-name" dir="auto" data-fr="Mehajeb" data-ar="محاجب" data-en="Mehajeb">Mehajeb</h3>
+            <p class="zz-desc" dir="auto" data-fr="Galette traditionnelle farcie" data-ar="مسمن تقليدي محشو">Galette traditionnelle farcie</p>
+            <div class="zz-foot"><span class="zz-price" dir="ltr">150 DA</span><button type="button" class="add-btn" data-add data-name-fr="Mehajeb" data-name-ar="محاجب" data-price="150" aria-label="Ajouter Mehajeb">+</button></div>
+          </div>
+        </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+<section class="view cat-view" id="view-plats" data-cat="plats" aria-label="Plats">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">4</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Plats" data-ar="الأطباق الرئيسية" data-en="Main Courses">Plats</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Les plats de la maison" data-ar="أطباق البيت" data-en="House mains">Les plats de la maison</p>
+    </div>
+    <div class="zz-list" dir="ltr"><article class="zz-item">
+          <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17a9 9 0 0 1 18 0Z"/><path d="M12 8V5.5"/><circle cx="12" cy="4" r="1.3"/><path d="M2 20h20"/></svg></span><img src="assets/maps/maps_03.jpg" alt="Rechta" loading="lazy" onerror="this.remove()"></div>
+          <div class="zz-text">
+            <h3 class="zz-name" dir="auto" data-fr="Rechta" data-ar="رشتة" data-en="Rechta">Rechta</h3>
+            <p class="zz-desc" dir="auto" data-fr="Pâtes fines, sauce poulet et pois chiches" data-ar="رشتة بصلصة الدجاج والحمص">Pâtes fines, sauce poulet et pois chiches</p>
+            <div class="zz-foot"><span class="zz-price" dir="ltr">1 000 DA</span><button type="button" class="add-btn" data-add data-name-fr="Rechta" data-name-ar="رشتة" data-price="1000" aria-label="Ajouter Rechta">+</button></div>
+          </div>
+        </article>
+<article class="zz-item">
+          <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17a9 9 0 0 1 18 0Z"/><path d="M12 8V5.5"/><circle cx="12" cy="4" r="1.3"/><path d="M2 20h20"/></svg></span><img src="assets/maps/maps_07.jpg" alt="Tajine poulet" loading="lazy" onerror="this.remove()"></div>
+          <div class="zz-text">
+            <h3 class="zz-name" dir="auto" data-fr="Tajine poulet" data-ar="طاجين دجاج" data-en="Tajine poulet">Tajine poulet</h3>
+            <p class="zz-desc" dir="auto" data-fr="Poulet mijoté en sauce maison" data-ar="دجاج مطهو في صلصة البيت">Poulet mijoté en sauce maison</p>
+            <div class="zz-foot"><span class="zz-price" dir="ltr">800 DA</span><button type="button" class="add-btn" data-add data-name-fr="Tajine poulet" data-name-ar="طاجين دجاج" data-price="800" aria-label="Ajouter Tajine poulet">+</button></div>
+          </div>
+        </article>
+<article class="zz-item">
+          <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17a9 9 0 0 1 18 0Z"/><path d="M12 8V5.5"/><circle cx="12" cy="4" r="1.3"/><path d="M2 20h20"/></svg></span><img src="assets/maps/maps_08.jpg" alt="M'touwem" loading="lazy" onerror="this.remove()"></div>
+          <div class="zz-text">
+            <h3 class="zz-name" dir="auto" data-fr="M&#x27;touwem" data-ar="مثوم" data-en="M&#x27;touwem">M&#x27;touwem</h3>
+            <p class="zz-desc" dir="auto" data-fr="Viande en sauce blanche à l&#x27;ail" data-ar="لحم في صلصة بيضاء بالثوم">Viande en sauce blanche à l&#x27;ail</p>
+            <div class="zz-foot"><span class="zz-price" dir="ltr">1 000 DA</span><button type="button" class="add-btn" data-add data-name-fr="M&#x27;touwem" data-name-ar="مثوم" data-price="1000" aria-label="Ajouter M&#x27;touwem">+</button></div>
+          </div>
+        </article>
+<article class="zz-item">
+          <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17a9 9 0 0 1 18 0Z"/><path d="M12 8V5.5"/><circle cx="12" cy="4" r="1.3"/><path d="M2 20h20"/></svg></span></div>
+          <div class="zz-text">
+            <h3 class="zz-name" dir="auto" data-fr="Kebda" data-ar="كبدة" data-en="Kebda">Kebda</h3>
+            <p class="zz-desc" dir="auto" data-fr="Foie en sauce pimentée comme à la maison" data-ar="كبدة في صلصة حارة على طريقة البيت">Foie en sauce pimentée comme à la maison</p>
+            <div class="zz-foot"><span class="zz-price" dir="ltr">1 000 DA</span><button type="button" class="add-btn" data-add data-name-fr="Kebda" data-name-ar="كبدة" data-price="1000" aria-label="Ajouter Kebda">+</button></div>
+          </div>
+        </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+<section class="view cat-view" id="view-desserts" data-cat="desserts" aria-label="Desserts">
+    <div class="cat-topbar">
+      <button type="button" class="back-btn" data-go-home><span class="back-arrow" aria-hidden="true">←</span><span data-fr="Retour au menu" data-ar="عودة للقائمة الرئيسية" data-en="Back to menu">Retour au menu</span></button>
+      <span class="cat-top-count" dir="ltr">1</span>
+    </div>
+    <div class="cat-head">
+      <span class="cat-ornament" aria-hidden="true">✦ ❧ ✦</span>
+      <h2 class="cat-title" data-fr="Desserts" data-ar="الحلويات" data-en="Desserts">Desserts</h2>
+      <span class="cat-divider" aria-hidden="true"><i></i></span>
+      <p class="cat-sub" data-fr="Douceurs traditionnelles" data-ar="حلويات تقليدية" data-en="Traditional sweets">Douceurs traditionnelles</p>
+    </div>
+    <div class="zz-list" dir="ltr"><article class="zz-item">
+          <div class="zz-media"><span class="zz-ph is-placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21h16"/><path d="M5 21v-4h14v4"/><path d="M5 17c1.8 1.4 3.5-1 5.3.4s3.5 1.8 5.3.4 2.7-1 3.4-.3"/><path d="M5 13.5h14V17"/><path d="M9 9.5V12M15 9.5V12M12 7v3"/><circle cx="9" cy="8" r="1.1"/><circle cx="15" cy="8" r="1.1"/><circle cx="12" cy="5.5" r="1.1"/></svg></span><img src="assets/maps/maps_02.jpg" alt="Thé + Kalb El Louz" loading="lazy" onerror="this.remove()"></div>
+          <div class="zz-text">
+            <h3 class="zz-name" dir="auto" data-fr="Thé + Kalb El Louz" data-ar="شاي + قلب اللوز" data-en="Thé + Kalb El Louz">Thé + Kalb El Louz</h3>
+            <p class="zz-desc" dir="auto" data-fr="Thé traditionnel et kalb el louz au sirop" data-ar="شاي تقليدي وقلب اللوز في الشربات">Thé traditionnel et kalb el louz au sirop</p>
+            <div class="zz-foot"><span class="zz-price" dir="ltr">— DA</span></div>
+          </div>
+        </article>
+</div>
+    <div class="cat-nav"><button type="button" class="cat-nav-btn" data-nav="prev" data-fr="Précédent" data-ar="السابق" data-en="Previous">Précédent</button><button type="button" class="cat-nav-btn" data-nav="next" data-fr="Suivant" data-ar="التالي" data-en="Next">Suivant</button></div>
+  </section>
+
+  <footer class="m-footer">Menu QR moderne — exemple iComputer Urban Tech DZ 2027</footer>
 </div>
 
 <div class="m-cartbar" id="cartBar" role="region" aria-label="Commande / الطلب">
   <div class="m-cart-inner">
     <span class="m-cart-info"><b id="cartCount">0</b><span id="cartTotal" dir="ltr">0 DA</span></span>
-    <button type="button" class="m-cart-clear" id="cartClear" data-fr="Vider" data-ar="إفراغ">Vider</button>
-    <a class="m-cart-wa" id="cartWa" href="#" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.6-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.2 0-.3.1-.4l.4-.5c.1-.2.1-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.2 5.2 0 0 0 1.1 2.8 11.7 11.7 0 0 0 4.5 4 5.3 5.3 0 0 0 3.2.7 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.2-.3-.2-.5-.3Z"/></svg><span data-fr="Commander" data-ar="اطلب عبر واتساب">Commander</span>
-    </a>
-  </div>
-</div>
-<div class="m-sheet-backdrop" id="sheetBackdrop" role="dialog" aria-modal="true" aria-label="Détail / تفاصيل">
-  <div class="m-sheet">
-    <button type="button" class="m-sheet-close" id="sheetClose" aria-label="Fermer">✕</button>
-    <div class="m-sheet-visual" id="sheetVisual"></div>
-    <div class="m-sheet-body">
-      <h3 class="m-sheet-name" id="sheetName"></h3>
-      <p class="m-sheet-desc" id="sheetDesc"></p>
-      <button type="button" class="m-sheet-add" id="sheetAdd" data-add data-name-fr="" data-name-ar="" data-price="">
-        <span data-fr="Ajouter" data-ar="أضف">Ajouter</span> · <span id="sheetPrice" dir="ltr"></span><span aria-hidden="true">+</span>
-      </button>
-    </div>
+    <button type="button" class="m-cart-clear" id="cartClear" data-fr="Vider" data-ar="إفراغ" data-en="Clear">Vider</button>
+    <a class="m-cart-wa" id="cartWa" href="#" target="_blank" rel="noopener"><span id="cartWaLabel" data-fr="Commander" data-ar="اطلب" data-en="Order">Commander</span></a>
   </div>
 </div>
 
-<script>window.SITE_DATA = {"slug": "dar-yemma-casbah-modern", "kind": "restaurant", "name": "Dar Yemma Casbah", "nameAr": "Dar Yemma Casbah", "opens": "11:30", "closes": null, "whatsapp": null, "titleFr": "Dar Yemma Casbah — Menu QR", "titleAr": "Dar Yemma Casbah — Menu QR"};</script>
+<script>window.SITE_DATA = {"slug":"dar-yemma-casbah","kind":"restaurant","name":"Dar Yemma Casbah","nameAr":"دار يما القصبة","opens":"11:30","closes":null,"whatsapp":null,"maps":"https://www.google.com/maps/search/?api=1&query=Dar+Yemma+Casbah+6+Rue+Larbi+Triki","titleFr":"Dar Yemma Casbah — Menu QR","titleAr":"دار يما القصبة — قائمة QR","titleEn":"Dar Yemma Casbah — QR Menu"};</script>
 <script src="js/menu-modern.js"></script>
 </body>
 </html>
